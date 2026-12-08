@@ -81,6 +81,12 @@ def main():
         for fn in sorted(f for f in os.listdir(cases_dir) if f.endswith(".html")):
             urls.append(block(BASE + "/cases/" + quote(fn[:-5], safe=""), "monthly", "0.7",
                               mdate(os.path.join(cases_dir, fn))))
+    # 篇章聚合页（/chapter/*）：目录扫描，新增篇章自动进 sitemap
+    chapter_dir = os.path.join(WEB, "chapter")
+    if os.path.isdir(chapter_dir):
+        for fn in sorted(f for f in os.listdir(chapter_dir) if f.endswith(".html")):
+            urls.append(block(BASE + "/chapter/" + quote(fn[:-5], safe=""), "weekly", "0.85",
+                              mdate(os.path.join(chapter_dir, fn))))
     for fn in order:
         # P0-1：cleanUrls:true 已生效，对外 URL 一律不带 .html
         stem = fn[:-5] if fn.endswith(".html") else fn

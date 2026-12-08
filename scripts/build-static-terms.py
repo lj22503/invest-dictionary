@@ -94,6 +94,12 @@ def link(x):
     return "terms/" + js_encode(stem)
 
 
+def chapter_slug(short_name):
+    """篇章短名 → /chapter 路径段。与 build-chapter-pages.py 的 slug 同一规则：
+    "投资武器库 · 股票篇" → "投资武器库-股票篇"。"""
+    return re.sub(r"\s*·\s*", "-", short_name).strip()
+
+
 def one_liner(x, cards):
     return cards.get(x.get("filename", "")) or x.get("description") or ""
 
@@ -108,10 +114,10 @@ def dict_html(order, groups, cards):
                      % (ci + 1, esc(ch), "base" if ci % 2 == 0 else "paper"))
         parts.append('<div class="chapter__head"><div class="chapter__id">'
                      '<span class="chapter__no">%s</span>'
-                     '<h2 class="chapter__title">%s</h2>'
+                     '<h2 class="chapter__title"><a href="/chapter/%s">%s</a></h2>'
                      '<span class="chapter__count">%d 条</span>'
                      '</div></div>'
-                     % (esc(no or pad(ci + 1)), esc(name), len(entries)))
+                     % (esc(no or pad(ci + 1)), quote(chapter_slug(name), safe=SAFE), esc(name), len(entries)))
         parts.append('<div class="chapter__body" id="body-%d"><div class="chapter__grid">' % (ci + 1))
         for i, x in enumerate(entries):
             desc = one_liner(x, cards)
@@ -138,9 +144,9 @@ def index_html(order, groups, cards):
     for ci, ch in enumerate(order):
         no, name = split_chapter(ch)
         L.append('      <div class="terms-group">')
-        L.append('        <p class="terms-group__title">%s %s'
+        L.append('        <p class="terms-group__title"><a href="/chapter/%s">%s %s</a>'
                  '<span class="terms-group__n">%d</span></p>'
-                 % (esc(no), esc(name), len(groups[ch])))
+                 % (quote(chapter_slug(name), safe=SAFE), esc(no), esc(name), len(groups[ch])))
         L.append('        <p class="terms-group__list">')
         L.append('          ' + " · ".join(
             '<a href="%s">%s</a>' % (link(x), esc(x.get("title") or x.get("slug")))

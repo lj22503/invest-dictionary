@@ -29,6 +29,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, "web")
 INDEX = os.path.join(WEB, "index.html")
+DICT = os.path.join(WEB, "dictionary.html")
 DICT_JSON = os.path.join(WEB, "dictionary.json")
 TERMS = os.path.join(WEB, "terms")
 TEMP = os.path.join(WEB, "temp")
@@ -135,6 +136,66 @@ def main():
     new_ids = {x["id"] for x in new_entries}
     removed = [f'{e["id"]} {e["slug"]}' for e in old_entries if e["id"] not in new_ids]
     print(f"移除条目：{removed}")
+
+    sync_dictionary_page(djson)
+
+
+def sync_dictionary_page(djson):
+    """dictionary.html 的 ALL_ENTRIES 同步（2026-12-08 补）。
+
+    此前只同步 index.html，词库页的数组停在旧快照（1147 条），新词条在「全部词条」
+    里搜不到、也不出链接，2026-12-08 审计查出 22 个孤儿页就是这么来的。
+    词库页的条目结构更窄（id/title/chapter/card_titles[0]/file/filename），
+    已有条目整条沿用（保留人工润色），只补新条目、按 dictionary.json 顺序重排。
+    """
+    with open(DICT, encoding="utf-8") as f:
+        html = f.read()
+    head = "var ALL_ENTRIES = ["
+    i = html.find(head)
+    if i < 0:
+        print("跳过 dictionary.html：未找到 var ALL_ENTRIES")
+        return
+    j = html.find("\n];", i)
+    if j < 0:
+        print("跳过 dictionary.html：数组未闭合")
+        return
+
+    body = html[i + len(head): j]
+    old = {}
+    for line in body.split("\n"):
+        t = line.strip().rstrip(",")
+        if not t:
+            continue
+        try:
+            o = json.loads(t)
+        except ValueError:
+            print(f"跳过 dictionary.html：无法解析已有条目 {t[:50]}")
+            return
+        old[o.get("file")] = o
+
+    out = []
+    added = []
+    for e in djson:
+        fname = e.get("filename") or (e["slug"] + ".html")
+        if fname in old:
+            out.append(old[fname])
+        else:
+            ct = (e.get("card_titles") or [""])[0]
+            out.append({
+                "id": e["id"], "title": e["title"], "chapter": e.get("chapter", ""),
+                "card_titles": [ct], "file": fname, "filename": fname,
+            })
+            added.append(e["title"])
+
+    lines = [json.dumps(o, ensure_ascii=False, separators=(",", ":")) for o in out]
+    new_body = "var ALL_ENTRIES = [\n" + ",\n".join(lines) + "\n];"
+    new_html = html[:i] + new_body + html[j + len("\n];"):]
+
+    os.makedirs(TEMP, exist_ok=True)
+    shutil.copy2(DICT, os.path.join(TEMP, "dictionary.html.bak"))
+    with open(DICT, "w", encoding="utf-8") as f:
+        f.write(new_html)
+    print(f"dictionary.html 同步：{len(out)} 条（补 {len(added)} 条）{'、'.join(added) if added else ''}")
 
 if __name__ == "__main__":
     main()
