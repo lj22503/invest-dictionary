@@ -138,6 +138,32 @@ def main():
     print(f"移除条目：{removed}")
 
     sync_dictionary_page(djson)
+    sync_counts(len(djson))
+
+
+def sync_counts(n):
+    """把首页写死的词条数改成真实条数（2026-12-08 补）。
+
+    index.html 的 TDK、JSON-LD、页内引导句里散着「1142 个理财词条」「1150 个词条已全量同步」
+    这类静态数字，全部停在旧快照；正文数字错了，用户和搜索引擎读到的都是过时信息。
+    这里只改「数字 + 固定量词短语」的组合，不碰其他数字；id="statEntries" 由前端 JS
+    按数组长度渲染，无需处理。
+    """
+    patterns = [
+        r"\d{3,4}(?= 个理财词条)",
+        r"\d{3,4}(?= 个中文投资术语)",
+        r"\d{3,4}(?= 个词条已全量同步)",
+    ]
+    changed = 0
+    with open(INDEX, encoding="utf-8") as f:
+        html = f.read()
+    for p in patterns:
+        html, k = re.subn(p, str(n), html)
+        changed += k
+    if changed:
+        with open(INDEX, "w", encoding="utf-8") as f:
+            f.write(html)
+    print(f"词条数文案同步：{changed} 处 -> {n}")
 
 
 def sync_dictionary_page(djson):
