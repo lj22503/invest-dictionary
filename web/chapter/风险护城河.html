@@ -627,13 +627,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -677,7 +678,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>风险护城河</span>
     </nav>
-    <p class="ch-sec">本篇 91 个词条</p>
+    <h2 class="ch-sec">本篇 91 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E9%A3%8E%E9%99%A9%EF%BC%88%E7%B3%BB%E7%BB%9F%E6%80%A7%E9%A3%8E%E9%99%A9%20vs%20%E9%9D%9E%E7%B3%BB%E7%BB%9F%E6%80%A7%E9%A3%8E%E9%99%A9%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">风险（系统性风险 vs 非系统性风险）</span><span class="ch-hook">你买了十只基金，以为自己分散了</span></a>
       <a class="ch-item" href="/terms/%E4%BF%9D%E9%99%A9%E5%9B%9B%E5%A4%A7%E4%BB%B6%EF%BC%88%E9%87%8D%E7%96%BE%E9%99%A9%20_%20%E5%8C%BB%E7%96%97%E9%99%A9%20_%20%E5%AE%9A%E6%9C%9F%E5%AF%BF%E9%99%A9%20_%20%E6%84%8F%E5%A4%96%E9%99%A9%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">保险四大件（重疾险 / 医疗险 / 定期寿险 / 意外险）</span><span class="ch-hook">你买的保险，可能只买了&quot;半边&quot;</span></a>
@@ -771,6 +772,7 @@
       <a class="ch-item" href="/terms/%E9%A3%8E%E9%99%A9%E7%AD%89%E7%BA%A7%EF%BC%88R1-R5%EF%BC%89"><span class="ch-no">90</span><span class="ch-name">风险等级（R1-R5）</span><span class="ch-hook">五个档位怎么来的</span></a>
       <a class="ch-item" href="/terms/%E5%85%B3%E9%94%AE%E4%BA%BA%E9%A3%8E%E9%99%A9%EF%BC%88Key%20Man%20Risk%EF%BC%89"><span class="ch-no">91</span><span class="ch-name">关键人风险（Key Man Risk）</span><span class="ch-hook">这是什么：钱挂在一个人身上</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E4%B8%AA%E4%BA%BA%E8%B4%A2%E5%8A%A1%E5%BA%95%E7%9B%98"><span>← 上一篇</span>个人财务底盘</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

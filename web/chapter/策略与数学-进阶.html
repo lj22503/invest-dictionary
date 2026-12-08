@@ -195,13 +195,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -245,7 +246,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>策略与数学 · 进阶</span>
     </nav>
-    <p class="ch-sec">本篇 19 个词条</p>
+    <h2 class="ch-sec">本篇 19 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E8%83%9C%E7%8E%87%20vs%20%E8%B5%94%E7%8E%87"><span class="ch-no">01</span><span class="ch-name">胜率 vs 赔率</span><span class="ch-hook">你对9次，可能不如人家对1次</span></a>
       <a class="ch-item" href="/terms/%E9%98%BF%E5%B0%94%E6%B3%95%EF%BC%88%CE%B1%EF%BC%89%20vs%20%E8%B4%9D%E5%A1%94%EF%BC%88%CE%B2%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">阿尔法（α） vs 贝塔（β）</span><span class="ch-hook">电梯里的俯卧撑</span></a>
@@ -267,6 +268,7 @@
       <a class="ch-item" href="/terms/CAPM"><span class="ch-no">18</span><span class="ch-name">CAPM</span><span class="ch-hook">这是什么</span></a>
       <a class="ch-item" href="/terms/XIRR%EF%BC%88%E4%B8%8D%E5%AE%9A%E6%9C%9F%E7%8E%B0%E9%87%91%E6%B5%81%E7%9A%84%E5%86%85%E9%83%A8%E6%94%B6%E7%9B%8A%E7%8E%87%EF%BC%89"><span class="ch-no">19</span><span class="ch-name">XIRR（不定期现金流的内部收益率）</span><span class="ch-hook">它和 IRR 差在哪</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E7%AD%96%E7%95%A5%E4%B8%8E%E6%95%B0%E5%AD%A6"><span>← 上一篇</span>策略与数学</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

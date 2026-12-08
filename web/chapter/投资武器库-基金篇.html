@@ -453,13 +453,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -503,7 +504,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>投资武器库 · 基金篇</span>
     </nav>
-    <p class="ch-sec">本篇 62 个词条</p>
+    <h2 class="ch-sec">本篇 62 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E5%9F%BA%E9%87%91%EF%BC%88%E5%85%AC%E5%8B%9F%E5%9F%BA%E9%87%91%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">基金（公募基金）</span><span class="ch-hook">你从没打开过的那个&quot;碗&quot;</span></a>
       <a class="ch-item" href="/terms/%E8%B4%A7%E5%B8%81%E5%9F%BA%E9%87%91%EF%BC%88%E4%BD%99%E9%A2%9D%E5%AE%9D_%E9%9B%B6%E9%92%B1%E9%80%9A%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">货币基金（余额宝/零钱通）</span><span class="ch-hook">你那1283块的利息</span></a>
@@ -568,6 +569,7 @@
       <a class="ch-item" href="/terms/%E8%82%A1%E5%80%BA%E6%81%92%E5%AE%9A%E6%AF%94%E4%BE%8B%E6%8C%87%E6%95%B0%E5%9F%BA%E9%87%91"><span class="ch-no">61</span><span class="ch-name">股债恒定比例指数基金</span><span class="ch-hook">这是什么：一只自带「再平衡闹钟」的股债套餐</span></a>
       <a class="ch-item" href="/terms/%E9%A3%8E%E6%A0%BC%E6%BC%82%E7%A7%BB"><span class="ch-no">62</span><span class="ch-name">风格漂移</span><span class="ch-hook">这是什么：名字在讲 A，持仓在讲 B</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E6%8A%95%E8%B5%84%E6%AD%A6%E5%99%A8%E5%BA%93-%E5%80%BA%E5%88%B8%E4%B8%8E%E5%9B%BA%E6%94%B6%E7%AF%87"><span>← 上一篇</span>投资武器库 · 债券与固收篇</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

@@ -70,13 +70,14 @@ PAGE_CSS = """
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -279,10 +280,11 @@ def main():
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>{esc(it['name'])}</span>
     </nav>
-    <p class="ch-sec">本篇 {n} 个词条</p>
+    <h2 class="ch-sec">本篇 {n} 个词条</h2>
     <div class="ch-list">
 {chr(10).join(rows)}
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
       {chr(10).join('      ' + p for p in pager)}
     </nav>

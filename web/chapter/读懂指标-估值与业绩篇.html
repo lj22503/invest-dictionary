@@ -327,13 +327,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -377,7 +378,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>读懂指标 · 估值与业绩篇</span>
     </nav>
-    <p class="ch-sec">本篇 41 个词条</p>
+    <h2 class="ch-sec">本篇 41 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E5%B8%82%E7%9B%88%E7%8E%87%EF%BC%88PE%20_%20%E6%BB%9A%E5%8A%A8PE%20_%20%E9%9D%99%E6%80%81PE%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">市盈率（PE / 滚动PE / 静态PE）</span><span class="ch-hook">PE是橡皮尺</span></a>
       <a class="ch-item" href="/terms/%E5%B8%82%E5%87%80%E7%8E%87%EF%BC%88PB%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">市净率（PB）</span><span class="ch-hook">你花5000块买手机，会先看什么</span></a>
@@ -421,6 +422,7 @@
       <a class="ch-item" href="/terms/%E7%AE%A1%E7%90%86%E5%B1%82%E8%B4%A8%E9%87%8F"><span class="ch-no">40</span><span class="ch-name">管理层质量</span><span class="ch-hook">买股票本质是买人</span></a>
       <a class="ch-item" href="/terms/DCF%EF%BC%88%E7%8E%B0%E9%87%91%E6%B5%81%E6%8A%98%E7%8E%B0%E4%BC%B0%E5%80%BC%EF%BC%89"><span class="ch-no">41</span><span class="ch-name">DCF（现金流折现估值）</span><span class="ch-hook">它在算什么</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E6%8A%95%E8%B5%84%E6%AD%A6%E5%99%A8%E5%BA%93-%E5%85%B6%E4%BB%96%E7%B1%BB"><span>← 上一篇</span>投资武器库 · 其他类</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

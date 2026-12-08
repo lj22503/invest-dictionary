@@ -387,13 +387,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -437,7 +438,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>读懂指标 · 市场情绪与风险篇</span>
     </nav>
-    <p class="ch-sec">本篇 51 个词条</p>
+    <h2 class="ch-sec">本篇 51 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E6%88%90%E4%BA%A4%E9%87%8F%EF%BC%88%E7%BC%A9%E9%87%8F%20_%20%E6%94%BE%E9%87%8F%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">成交量（缩量 / 放量）</span><span class="ch-hook">涨了5%，但你敢高兴吗？</span></a>
       <a class="ch-item" href="/terms/%E6%8D%A2%E6%89%8B%E7%8E%87%EF%BC%88%E6%B4%BB%E8%B7%83%E5%BA%A6%E6%8C%87%E6%A0%87%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">换手率（活跃度指标）</span><span class="ch-hook">一天换了30%的主人</span></a>
@@ -491,6 +492,7 @@
       <a class="ch-item" href="/terms/%E5%AD%98%E9%87%8F%E8%B5%84%E9%87%91%E5%8D%9A%E5%BC%88"><span class="ch-no">50</span><span class="ch-name">存量资金博弈</span><span class="ch-hook">这是什么：老钱在板块之间搬家</span></a>
       <a class="ch-item" href="/terms/%E5%B8%82%E5%9C%BA%E5%B9%BF%E5%BA%A6%EF%BC%88%E6%B6%A8%E8%B7%8C%E5%AE%B6%E6%95%B0%EF%BC%89"><span class="ch-no">51</span><span class="ch-name">市场广度（涨跌家数）</span><span class="ch-hook">这是什么：几十个大家伙在投票，五千个在定输赢</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E8%AF%BB%E6%87%82%E6%8C%87%E6%A0%87-%E4%BC%B0%E5%80%BC%E4%B8%8E%E4%B8%9A%E7%BB%A9%E7%AF%87"><span>← 上一篇</span>读懂指标 · 估值与业绩篇</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

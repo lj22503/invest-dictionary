@@ -315,13 +315,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -365,7 +366,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>骗局与避坑指南</span>
     </nav>
-    <p class="ch-sec">本篇 39 个词条</p>
+    <h2 class="ch-sec">本篇 39 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E5%BA%9E%E6%B0%8F%E9%AA%97%E5%B1%80%EF%BC%88%E5%80%9F%E6%96%B0%E8%BF%98%E6%97%A7%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">庞氏骗局（借新还旧）</span><span class="ch-hook">月息8%，稳赚不赔</span></a>
       <a class="ch-item" href="/terms/%E9%9D%9E%E6%B3%95%E9%9B%86%E8%B5%84%EF%BC%88%E9%AB%98%E6%81%AF%E6%8F%BD%E5%82%A8%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">非法集资（高息揽储）</span><span class="ch-hook">年化15%，保本保息</span></a>
@@ -407,6 +408,7 @@
       <a class="ch-item" href="/terms/%E6%B4%97%E9%92%B1%20_%20%E5%B8%AE%E4%BF%A1%E7%BD%AA"><span class="ch-no">38</span><span class="ch-name">洗钱 / 帮信罪</span><span class="ch-hook">两个罪名</span></a>
       <a class="ch-item" href="/terms/%E8%B7%9F%E5%8D%95%E8%BD%AF%E4%BB%B6%20_%20EA"><span class="ch-no">39</span><span class="ch-name">跟单软件 / EA</span><span class="ch-hook">话术与套路</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E6%8A%95%E8%B5%84%E5%BF%83%E7%90%86%E4%B8%8E%E8%A1%8C%E4%B8%BA%E9%99%B7%E9%98%B1"><span>← 上一篇</span>投资心理与行为陷阱</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

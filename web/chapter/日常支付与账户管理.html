@@ -243,13 +243,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -293,7 +294,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>日常支付与账户管理</span>
     </nav>
-    <p class="ch-sec">本篇 27 个词条</p>
+    <h2 class="ch-sec">本篇 27 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%EF%BC%88%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%20_%20%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">第三方支付（微信支付 / 支付宝）</span><span class="ch-hook">你扫码付了5块买包子</span></a>
       <a class="ch-item" href="/terms/%E6%89%AB%E7%A0%81%E6%94%AF%E4%BB%98%20_%20%E5%85%8D%E5%AF%86%E6%94%AF%E4%BB%98%20_%20%E5%BF%AB%E6%8D%B7%E6%94%AF%E4%BB%98"><span class="ch-no">02</span><span class="ch-name">扫码支付 / 免密支付 / 快捷支付</span><span class="ch-hook">你这个月花了多少钱？</span></a>
@@ -323,6 +324,7 @@
       <a class="ch-item" href="/terms/%E6%94%AF%E4%BB%98%E9%99%90%E9%A2%9D%20_%20%E5%A4%A7%E9%A2%9D%E8%BD%AC%E8%B4%A6"><span class="ch-no">26</span><span class="ch-name">支付限额 / 大额转账</span><span class="ch-hook">账户上的“安全水龙头”</span></a>
       <a class="ch-item" href="/terms/%E7%AB%8B%E5%87%8F%E9%87%91"><span class="ch-no">27</span><span class="ch-name">立减金</span><span class="ch-hook">银行“撒币”，你捡不捡？</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E9%87%91%E8%9E%8D%E5%B8%82%E5%9C%BA%E9%BB%91%E8%AF%9D%E4%B8%8E%E4%BA%A4%E6%98%93%E5%9C%BA%E6%99%AF"><span>← 上一篇</span>金融市场黑话与交易场景</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

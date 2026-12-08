@@ -501,13 +501,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -551,7 +552,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>金融市场黑话与交易场景</span>
     </nav>
-    <p class="ch-sec">本篇 70 个词条</p>
+    <h2 class="ch-sec">本篇 70 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E4%B8%8A%E8%BD%A6%20_%20%E4%B8%8B%E8%BD%A6"><span class="ch-no">01</span><span class="ch-name">上车 / 下车</span><span class="ch-hook">&quot;快上车！&quot;</span></a>
       <a class="ch-item" href="/terms/%E8%B8%8F%E7%A9%BA%EF%BC%88%E7%9C%8B%E7%9D%80%E6%B6%A8%E6%B2%A1%E4%B9%B0%EF%BC%89"><span class="ch-no">02</span><span class="ch-name">踏空（看着涨没买）</span><span class="ch-hook">那笔钱，从来就不是你的</span></a>
@@ -624,6 +625,7 @@
       <a class="ch-item" href="/terms/%E6%8A%A4%E7%9B%98%E5%BC%8F%E5%9B%9E%E8%B4%AD"><span class="ch-no">69</span><span class="ch-name">护盘式回购</span><span class="ch-hook">“护盘式”回购，和普通回购不是一回事</span></a>
       <a class="ch-item" href="/terms/%E5%B0%8F%E4%BD%9C%E6%96%87"><span class="ch-no">70</span><span class="ch-name">小作文</span><span class="ch-hook">这是什么：没有出处、却刚好在你犹豫时出现的消息</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E7%AD%96%E7%95%A5%E4%B8%8E%E6%95%B0%E5%AD%A6-%E8%BF%9B%E9%98%B6"><span>← 上一篇</span>策略与数学 · 进阶</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>

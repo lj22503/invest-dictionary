@@ -657,13 +657,14 @@
 .ch-crumb a:hover { color: var(--mf-colors-text-accent-mango); }
 .ch-main { padding-block: 32px 44px; }
 .ch-sec { margin: 0 0 14px; font-size: 0.78rem; letter-spacing: .1em; font-weight: 700; color: var(--mf-colors-text-weak); }
+.ch-sec--pager { margin-top: 34px; }
 .ch-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 22px; }
 .ch-item { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 0 6px; padding: 9px 2px; border-bottom: 1px dashed var(--mf-colors-border); text-decoration: none; }
 .ch-item:hover { background: var(--mf-colors-surface-soft, rgba(0,0,0,.02)); }
 .ch-no { font-size: 0.72rem; font-variant-numeric: tabular-nums; color: var(--mf-colors-text-weak); padding-top: 3px; }
 .ch-name { font-weight: 700; color: var(--mf-colors-text-strong); font-size: 0.97rem; }
 .ch-hook { grid-column: 2; font-size: 0.82rem; color: var(--mf-colors-text-weak); line-height: 1.55; }
-.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 8px; }
+.ch-pager { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
 .ch-pager a { flex: 1 1 200px; padding: 12px 14px; border: 1px solid var(--mf-colors-border); border-radius: 10px; text-decoration: none; color: var(--mf-colors-text-strong); font-size: 0.9rem; }
 .ch-pager a:hover { border-color: var(--mf-colors-text-accent-mango); }
 .ch-pager span { display: block; font-size: 0.72rem; color: var(--mf-colors-text-weak); margin-bottom: 4px; }
@@ -707,7 +708,7 @@
     <nav class="ch-crumb" aria-label="面包屑导航">
       <a href="/">投资词典</a><span>›</span><a href="/dictionary">全部词条</a><span>›</span><span>投资武器库 · 股票篇</span>
     </nav>
-    <p class="ch-sec">本篇 96 个词条</p>
+    <h2 class="ch-sec">本篇 96 个词条</h2>
     <div class="ch-list">
       <a class="ch-item" href="/terms/%E8%82%A1%E7%A5%A8%EF%BC%88%E6%99%AE%E9%80%9A%E8%82%A1%20_%20%E4%BC%98%E5%85%88%E8%82%A1%EF%BC%89"><span class="ch-no">01</span><span class="ch-name">股票（普通股 / 优先股）</span><span class="ch-hook">你买的那串代码</span></a>
       <a class="ch-item" href="/terms/A%E8%82%A1%20_%20H%E8%82%A1%20_%20%E7%BE%8E%E8%82%A1%20_%20B%E8%82%A1"><span class="ch-no">02</span><span class="ch-name">A股 / H股 / 美股 / B股</span><span class="ch-hook">你的股票，是哪国户口？</span></a>
@@ -806,6 +807,7 @@
       <a class="ch-item" href="/terms/%E7%A8%80%E5%9C%9F%E6%B0%B8%E7%A3%81"><span class="ch-no">95</span><span class="ch-name">稀土永磁</span><span class="ch-hook">这是什么：把「磁」做到极致的那一类材料</span></a>
       <a class="ch-item" href="/terms/%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9"><span class="ch-no">96</span><span class="ch-name">商业航天</span><span class="ch-hook">这是什么：把火箭做成能反复用的运输工具，一门正在被「标准化」的生意</span></a>
     </div>
+    <h2 class="ch-sec ch-sec--pager">相邻篇章</h2>
     <nav class="ch-pager" aria-label="篇章导航">
             <a href="/chapter/%E9%A3%8E%E9%99%A9%E6%8A%A4%E5%9F%8E%E6%B2%B3"><span>← 上一篇</span>风险护城河</a>
       <a href="/dictionary"><span>全部</span>1171 个词条 · 22 个篇章</a>
