@@ -4,6 +4,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/cases/narrative",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/narrative.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%20_%20%20%E8%B4%9F%E5%80%BA",
+      "destination": "/terms/资产 _ 负债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%20_%20%20%E8%B4%9F%E5%80%BA.html",
+      "destination": "/terms/资产 _ 负债",
+      "permanent": true
+    },
+    {
       "source": "/terms/CPI",
       "destination": "/terms/通货膨胀（CPI）",
       "permanent": true

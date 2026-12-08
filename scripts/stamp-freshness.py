@@ -106,6 +106,12 @@ def add_date_modified(blk, date):
         indent = "  "
         ins = '%s"dateModified": "%s",\n' % (indent, date)
         return blk[:m.end()] + ins + blk[m.end():], True
+    # 单行 JSON-LD：{"@context": "...", "@type": ...}（早期 59 个词条页是这个写法，
+    # 上面两条多行正则都匹配不到，会静默跳过 -> 日期永远补不上）
+    m = re.search(r'\{\s*"@context"\s*:\s*"[^"]*"\s*,', blk)
+    if m and "\n" not in blk.strip():
+        ins = ' "dateModified": "%s",' % date
+        return blk[:m.end()] + ins + blk[m.end():], True
     return blk, False
 
 
