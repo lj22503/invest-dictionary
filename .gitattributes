@@ -1,0 +1,4 @@
+# 脚本必须保持 LF：本机 core.autocrlf=true，若钩子被检出成 CRLF，
+# shebang 会变成 "#!/bin/sh\r"，msys sh 直接报语法错误，提交就全被挡住了。
+scripts/git-hooks/* -text
+scripts/*.py -text

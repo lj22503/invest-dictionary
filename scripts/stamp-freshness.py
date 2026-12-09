@@ -89,12 +89,41 @@ def stamp_date(html_path):
     return ymd(mts)
 
 
+DATE_KEY_RE = re.compile(r'"dateModified"\s*:\s*"[^"]*"')
+
+
+def _collapse_dates(blk, date):
+    r"""把块里所有 dateModified 收敛成一个，并写成目标日期。
+
+    踩过的坑：早期实现只做「找不到就插一条」，判定用的是行首正则
+    （^\s*"dateModified"），单行紧凑 JSON 里键在行中间永远匹配不到，
+    于是每跑一次就多插一条。到 2026-12-09 已有 52 页堆到 5 个同名键——
+    JSON 取最后一个值，日期反而变成旧的，还会让页面无限膨胀。
+    """
+    ms = list(DATE_KEY_RE.finditer(blk))
+    if not ms:
+        return blk, False
+    # 第 2 个起：连它前面的逗号一起删掉，避免留下 ", ," 这种非法 JSON
+    spans = []
+    for m in ms[1:]:
+        j = m.start() - 1
+        while j >= 0 and blk[j] in " \t\r\n":
+            j -= 1
+        start = j if (j >= 0 and blk[j] == ",") else m.start()
+        spans.append((start, m.end()))
+    new = blk
+    for s, e in reversed(spans):
+        new = new[:s] + new[e:]
+    new = DATE_KEY_RE.sub(lambda m: '"dateModified": "%s"' % date, new, count=1)
+    return new, new != blk
+
+
 def add_date_modified(blk, date):
     """给 JSON-LD 块补/改 dateModified。保持原缩进风格。"""
-    if re.search(r'^\s*"dateModified"\s*:', blk, re.M):
-        new = re.sub(r'(^\s*"dateModified"\s*:\s*")[^"]*(")',
-                     lambda m: m.group(1) + date + m.group(2), blk, count=1, flags=re.M)
-        return new, new != blk
+    fixed, ch = _collapse_dates(blk, date)
+    if DATE_KEY_RE.search(fixed):
+        return fixed, ch
+    blk = fixed
     # 插到 "@context" 之后（多数块）或首行之后
     m = re.search(r'^((\s*)"@context"\s*:\s*"[^"]*",?\s*\n)', blk, re.M)
     if m:

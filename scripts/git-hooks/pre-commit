@@ -1,0 +1,63 @@
+#!/bin/sh
+# 词条页提交前收尾（投资词典仓库）
+#
+# 为什么要有这道钩子：每日热词 cron 会直接产出新词条页，靠 prompt 里的步骤约束
+# 不可靠（prompt 存在 Marvis 云端，本地改不到）。把收尾动作绑到 git commit 上，
+# 无论谁提交、从哪个客户端提交，都会先跑一遍：
+#   TDK 重写 → JSON-LD 修复 → dateModified 对齐 → 索引同步 → sitemap 重建
+# 新增页再按「产出前自检清单」的 10 项校验，不通过直接阻止提交。
+#
+# 临时跳过：SKIP_TERM_FINALIZE=1 git commit -m "..."
+set -u
+
+REPO=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0
+cd "$REPO" || exit 0
+
+if [ "${SKIP_TERM_FINALIZE:-0}" = "1" ]; then
+  echo "[term-hook] SKIP_TERM_FINALIZE=1，跳过收尾"
+  exit 0
+fi
+
+PY=$(command -v python 2>/dev/null || command -v python3 2>/dev/null || command -v py 2>/dev/null)
+if [ -z "$PY" ]; then
+  echo "[term-hook] 找不到 python，跳过收尾（请手动跑 scripts/finalize-terms.py --apply）"
+  exit 0
+fi
+
+# 本次要提交的词条页（先存下来：finalize 跑完后工作区会变脏，得把这几个重新暂存）
+STAGED=$(git diff --cached --name-only --diff-filter=ACM -- web/terms | grep '\.html$' || true)
+changed=$(printf '%s\n' "$STAGED" | grep -c '\.html$' || true)
+if [ "$changed" = "0" ] || [ -z "$changed" ]; then
+  exit 0
+fi
+
+echo "[term-hook] 检测到 $changed 个词条页变更，先跑收尾流水线…"
+"$PY" scripts/finalize-terms.py --apply
+code=$?
+if [ "$code" -ne 0 ]; then
+  echo "[term-hook] ⚠️ 收尾流水线未全部通过（exit $code），请看上面输出再决定是否继续"
+fi
+
+# 只把「本次涉及的词条页 + 三个被流水线改写的聚合文件」重新暂存。
+# 不要用 git add -A -- web/terms：1174 个中文名文件逐个哈希，这台机器上要 8 分钟。
+# 规律是右边用换行分隔路径，交给 git 一次加完。
+printf '%s\nweb/index.html\nweb/dictionary.html\nweb/sitemap.xml\n' "$STAGED" > /tmp/.term-hook-paths
+git add --pathspec-from-file=/tmp/.term-hook-paths >/dev/null 2>&1 || {
+  echo "[term-hook] ⚠️ 重新暂存失败，流水线的改动可能没进这次提交"
+}
+rm -f /tmp/.term-hook-paths
+
+added=$(git diff --cached --name-only --diff-filter=A -- web/terms | grep '\.html$' || true)
+if [ -n "$added" ]; then
+  echo "[term-hook] 新增页自检（10 项，不通过则阻止提交）："
+  "$PY" scripts/check-term-pages.py --added
+  if [ $? -ne 0 ]; then
+    echo ""
+    echo "[term-hook] ✗ 新增页自检未通过，提交已阻止。修好页面后重新 commit。"
+    echo "[term-hook]   确认要硬提交：SKIP_TERM_FINALIZE=1 git commit ..."
+    exit 1
+  fi
+fi
+
+echo "[term-hook] 收尾完成。"
+exit 0
