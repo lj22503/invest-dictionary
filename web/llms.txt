@@ -1,6 +1,6 @@
 # 投资词典 Invest Dictionary
 
-> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1171 个词条。
+> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1174 个词条。
 > 网址：https://dictionary.mangofolio.com
 
 ## 首页
@@ -25,7 +25,7 @@
 
     curl -s https://dictionary.mangofolio.com/api/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 
-## 词条（共 1171 条）
+## 词条（共 1174 条）
 - [货币](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E5%B8%81): 你手里攥着的100块
 - [信用](https://dictionary.mangofolio.com/terms/%E4%BF%A1%E7%94%A8): 全世界最贵的三个字
 - [M0 / M1 / M2（货币供应量）](https://dictionary.mangofolio.com/terms/M0%20_%20M1%20_%20M2%EF%BC%88%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F%EF%BC%89): 你家三个钱包，就是央行的小抄
@@ -77,7 +77,7 @@
 - [股息率](https://dictionary.mangofolio.com/terms/%E8%82%A1%E6%81%AF%E7%8E%87): 5%的股息率比存银行香多了？
 - [股本 / 流通盘（流通市值）](https://dictionary.mangofolio.com/terms/%E8%82%A1%E6%9C%AC%20_%20%E6%B5%81%E9%80%9A%E7%9B%98%EF%BC%88%E6%B5%81%E9%80%9A%E5%B8%82%E5%80%BC%EF%BC%89): 你买了1000股，占了多大的盘子？
 - [大股东 / 机构投资者 / 散户](https://dictionary.mangofolio.com/terms/%E5%A4%A7%E8%82%A1%E4%B8%9C%20_%20%E6%9C%BA%E6%9E%84%E6%8A%95%E8%B5%84%E8%80%85%20_%20%E6%95%A3%E6%88%B7): 你以为你是"韭菜"，其实你是"隐形大股东"
-- [回购（股票回购注销）](https://dictionary.mangofolio.com/terms/%E5%9B%9E%E8%B4%AD%EF%BC%88%E8%82%A1%E7%A5%A8%E5%9B%9E%E8%B4%AD%E6%B3%A8%E9%94%80%EF%BC%89): 你以为100股就是100股？
+- [回购（股票回购注销）](https://dictionary.mangofolio.com/terms/%E5%9B%9E%E8%B4%AD%EF%BC%88%E8%82%A1%E7%A5%A8%E5%9B%9E%E8%B4%AD%E6%B3%A8%E9%94%80%EF%BC%89): 你以为 100 股就是 100 股？
 - [停牌 / 退市](https://dictionary.mangofolio.com/terms/%E5%81%9C%E7%89%8C%20_%20%E9%80%80%E5%B8%82): 关灯之后
 - [债券（票面利率 / 到期收益率）](https://dictionary.mangofolio.com/terms/%E5%80%BA%E5%88%B8%EF%BC%88%E7%A5%A8%E9%9D%A2%E5%88%A9%E7%8E%87%20_%20%E5%88%B0%E6%9C%9F%E6%94%B6%E7%9B%8A%E7%8E%87%EF%BC%89): 你不是在理财，你是在放贷
 - [国债（利率债）](https://dictionary.mangofolio.com/terms/%E5%9B%BD%E5%80%BA%EF%BC%88%E5%88%A9%E7%8E%87%E5%80%BA%EF%BC%89): 最安全的投资，也可能让你亏得最沉默
@@ -100,11 +100,11 @@
 - [主动型基金 vs 被动型基金](https://dictionary.mangofolio.com/terms/%E4%B8%BB%E5%8A%A8%E5%9E%8B%E5%9F%BA%E9%87%91%20vs%20%E8%A2%AB%E5%8A%A8%E5%9E%8B%E5%9F%BA%E9%87%91): 你买的是"人"，还是"规则"？
 - [基金经理](https://dictionary.mangofolio.com/terms/%E5%9F%BA%E9%87%91%E7%BB%8F%E7%90%86): 你崇拜的那个"大神"
 - [REITs（房地产投资信托基金）](https://dictionary.mangofolio.com/terms/REITs%EF%BC%88%E6%88%BF%E5%9C%B0%E4%BA%A7%E6%8A%95%E8%B5%84%E4%BF%A1%E6%89%98%E5%9F%BA%E9%87%91%EF%BC%89): 你每个月交的房租
-- [黄金（避险资产）](https://dictionary.mangofolio.com/terms/%E9%BB%84%E9%87%91%EF%BC%88%E9%81%BF%E9%99%A9%E8%B5%84%E4%BA%A7%EF%BC%89): 一个不生利息的东西
+- [黄金（避险资产）](https://dictionary.mangofolio.com/terms/%E9%BB%84%E9%87%91%EF%BC%88%E9%81%BF%E9%99%A9%E8%B5%84%E4%BA%A7%EF%BC%89): 一个<span class="highlight">不生利息</span>的东西
 - [信托（及暴雷风险）](https://dictionary.mangofolio.com/terms/%E4%BF%A1%E6%89%98%EF%BC%88%E5%8F%8A%E6%9A%B4%E9%9B%B7%E9%A3%8E%E9%99%A9%EF%BC%89): 你买过银行理财，就等于买过信托
 - [私募股权基金（PE/VC，高风险高门槛）](https://dictionary.mangofolio.com/terms/%E7%A7%81%E5%8B%9F%E8%82%A1%E6%9D%83%E5%9F%BA%E9%87%91%EF%BC%88PE_VC%EF%BC%8C%E9%AB%98%E9%A3%8E%E9%99%A9%E9%AB%98%E9%97%A8%E6%A7%9B%EF%BC%89): 你不是"玩家"，你是"燃料"
 - [数字人民币](https://dictionary.mangofolio.com/terms/%E6%95%B0%E5%AD%97%E4%BA%BA%E6%B0%91%E5%B8%81): 你微信里的5000块钱
-- [个人养老金账户（抵税新政）](https://dictionary.mangofolio.com/terms/%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7%EF%BC%88%E6%8A%B5%E7%A8%8E%E6%96%B0%E6%94%BF%EF%BC%89): 你退休那天，社保只够吃食堂
+- [个人养老金账户（抵税新政）](https://dictionary.mangofolio.com/terms/%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7%EF%BC%88%E6%8A%B5%E7%A8%8E%E6%96%B0%E6%94%BF%EF%BC%89): 你退休那天，社保<span class="highlight">只够吃食堂</span>
 - [市盈率（PE / 滚动PE / 静态PE）](https://dictionary.mangofolio.com/terms/%E5%B8%82%E7%9B%88%E7%8E%87%EF%BC%88PE%20_%20%E6%BB%9A%E5%8A%A8PE%20_%20%E9%9D%99%E6%80%81PE%EF%BC%89): PE是橡皮尺
 - [市净率（PB）](https://dictionary.mangofolio.com/terms/%E5%B8%82%E5%87%80%E7%8E%87%EF%BC%88PB%EF%BC%89): 你花5000块买手机，会先看什么
 - [净资产收益率（ROE，巴菲特最爱的指标）](https://dictionary.mangofolio.com/terms/%E5%87%80%E8%B5%84%E4%BA%A7%E6%94%B6%E7%9B%8A%E7%8E%87%EF%BC%88ROE%EF%BC%8C%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9C%80%E7%88%B1%E7%9A%84%E6%8C%87%E6%A0%87%EF%BC%89): 你投的每一块钱，一年后生出多少钱？
@@ -142,10 +142,10 @@
 - [CPI（居民消费价格指数）](https://dictionary.mangofolio.com/terms/CPI%EF%BC%88%E5%B1%85%E6%B0%91%E6%B6%88%E8%B4%B9%E4%BB%B7%E6%A0%BC%E6%8C%87%E6%95%B0%EF%BC%89): 你外卖涨了19%，CPI说只涨了2.1%
 - [PPI（工业生产者出厂价格指数）](https://dictionary.mangofolio.com/terms/PPI%EF%BC%88%E5%B7%A5%E4%B8%9A%E7%94%9F%E4%BA%A7%E8%80%85%E5%87%BA%E5%8E%82%E4%BB%B7%E6%A0%BC%E6%8C%87%E6%95%B0%EF%BC%89): 你的烧烤人均涨了30块——PPI三个月前就给你写了预告信
 - [PMI（采购经理指数，经济体温计）](https://dictionary.mangofolio.com/terms/PMI%EF%BC%88%E9%87%87%E8%B4%AD%E7%BB%8F%E7%90%86%E6%8C%87%E6%95%B0%EF%BC%8C%E7%BB%8F%E6%B5%8E%E4%BD%93%E6%B8%A9%E8%AE%A1%EF%BC%89): GDP是后视镜，PMI是挡风玻璃
-- [社融（社会融资规模）](https://dictionary.mangofolio.com/terms/%E7%A4%BE%E8%9E%8D%EF%BC%88%E7%A4%BE%E4%BC%9A%E8%9E%8D%E8%B5%84%E8%A7%84%E6%A8%A1%EF%BC%89): 3月社融数据一出，大盘秒涨2%
+- [社融（社会融资规模）](https://dictionary.mangofolio.com/terms/%E7%A4%BE%E8%9E%8D%EF%BC%88%E7%A4%BE%E4%BC%9A%E8%9E%8D%E8%B5%84%E8%A7%84%E6%A8%A1%EF%BC%89): 这是什么：实体经济的借钱总账
 - [社零（社会消费品零售总额）](https://dictionary.mangofolio.com/terms/%E7%A4%BE%E9%9B%B6%EF%BC%88%E7%A4%BE%E4%BC%9A%E6%B6%88%E8%B4%B9%E5%93%81%E9%9B%B6%E5%94%AE%E6%80%BB%E9%A2%9D%EF%BC%89): 你每扫码一次，国家就记一笔账
 - [LPR（贷款市场报价利率）](https://dictionary.mangofolio.com/terms/LPR%EF%BC%88%E8%B4%B7%E6%AC%BE%E5%B8%82%E5%9C%BA%E6%8A%A5%E4%BB%B7%E5%88%A9%E7%8E%87%EF%BC%89): 你每个月的房贷多还300块
-- [MLF（中期借贷便利/麻辣粉）](https://dictionary.mangofolio.com/terms/MLF%EF%BC%88%E4%B8%AD%E6%9C%9F%E5%80%9F%E8%B4%B7%E4%BE%BF%E5%88%A9_%E9%BA%BB%E8%BE%A3%E7%B2%89%EF%BC%89): 你每个月还的房贷
+- [MLF（中期借贷便利/麻辣粉）](https://dictionary.mangofolio.com/terms/MLF%EF%BC%88%E4%B8%AD%E6%9C%9F%E5%80%9F%E8%B4%B7%E4%BE%BF%E5%88%A9_%E9%BA%BB%E8%BE%A3%E7%B2%89%EF%BC%89): 央行的“一年期批发价”
 - [OMO（公开市场操作 / 7天逆回购）](https://dictionary.mangofolio.com/terms/OMO%EF%BC%88%E5%85%AC%E5%BC%80%E5%B8%82%E5%9C%BA%E6%93%8D%E4%BD%9C%20_%207%E5%A4%A9%E9%80%86%E5%9B%9E%E8%B4%AD%EF%BC%89): 每天早上9:20，央行在问全市场一句话
 - [SLF（常备借贷便利/酸辣粉）](https://dictionary.mangofolio.com/terms/SLF%EF%BC%88%E5%B8%B8%E5%A4%87%E5%80%9F%E8%B4%B7%E4%BE%BF%E5%88%A9_%E9%85%B8%E8%BE%A3%E7%B2%89%EF%BC%89): 银行也会月底断粮
 - [降准（存款准备金率下调）](https://dictionary.mangofolio.com/terms/%E9%99%8D%E5%87%86%EF%BC%88%E5%AD%98%E6%AC%BE%E5%87%86%E5%A4%87%E9%87%91%E7%8E%87%E4%B8%8B%E8%B0%83%EF%BC%89): 央行拧了一下阀门
@@ -240,7 +240,7 @@
 - [资金盘（传销式理财）](https://dictionary.mangofolio.com/terms/%E8%B5%84%E9%87%91%E7%9B%98%EF%BC%88%E4%BC%A0%E9%94%80%E5%BC%8F%E7%90%86%E8%B4%A2%EF%BC%89): 你赚的第一笔利息，是你自己的本金
 - [杀熟（熟人推荐最危险）](https://dictionary.mangofolio.com/terms/%E6%9D%80%E7%86%9F%EF%BC%88%E7%86%9F%E4%BA%BA%E6%8E%A8%E8%8D%90%E6%9C%80%E5%8D%B1%E9%99%A9%EF%BC%89): 传单你不会接，熟人的话你全吞
 - [DR利率（银行间质押式回购利率）](https://dictionary.mangofolio.com/terms/DR%E5%88%A9%E7%8E%87): 你听过 LPR，但你听过 DR 吗
-- [大额存单（20万起存的VIP定期存款）](https://dictionary.mangofolio.com/terms/%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95): 存款“越存越低”的年代，它突然回来了
+- [大额存单（20万起存的VIP定期存款）](https://dictionary.mangofolio.com/terms/%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95): 门槛砍一半：20 万变 10 万，但要等到 2027 年
 - [汽车出口](https://dictionary.mangofolio.com/terms/%E6%B1%BD%E8%BD%A6%E5%87%BA%E5%8F%A3): 中国卖出去的，早就不只是衬衫换飞机
 - [存款利率上调](https://dictionary.mangofolio.com/terms/%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E4%B8%8A%E8%B0%83): 存款利率“涨”了？先看清是谁在涨
 - [非农就业](https://dictionary.mangofolio.com/terms/%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A): 每月一次的“美国就业成绩单”
@@ -252,7 +252,7 @@
 - [美国CPI](https://dictionary.mangofolio.com/terms/%E7%BE%8E%E5%9B%BDCPI): 今晚，全球都在等这个数字
 - [日元](https://dictionary.mangofolio.com/terms/%E6%97%A5%E5%85%83): 日元一涨，全球市场抖三抖
 - [恒生科技指数](https://dictionary.mangofolio.com/terms/%E6%81%92%E7%94%9F%E7%A7%91%E6%8A%80%E6%8C%87%E6%95%B0): 港股科技今天怎么了
-- [隔夜逆回购](https://dictionary.mangofolio.com/terms/%E9%9A%94%E5%A4%9C%E9%80%86%E5%9B%9E%E8%B4%AD): 央行又在月中出手了
+- [隔夜逆回购](https://dictionary.mangofolio.com/terms/%E9%9A%94%E5%A4%9C%E9%80%86%E5%9B%9E%E8%B4%AD): 月末最后一天，央行一口气放了万亿过桥钱
 - [公积金装修提取](https://dictionary.mangofolio.com/terms/%E5%85%AC%E7%A7%AF%E9%87%91%E8%A3%85%E4%BF%AE%E6%8F%90%E5%8F%96): 装修的钱，公积金也能掏了
 - [资本开支](https://dictionary.mangofolio.com/terms/%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF): 腾讯一季度花了 527.8 亿
 - [买断式逆回购](https://dictionary.mangofolio.com/terms/%E4%B9%B0%E6%96%AD%E5%BC%8F%E9%80%86%E5%9B%9E%E8%B4%AD): 今天：2000 亿元、6 个月的长钱
@@ -391,7 +391,7 @@
 - [虚拟盘](https://dictionary.mangofolio.com/terms/%E8%99%9A%E6%8B%9F%E7%9B%98): 一台“印钞机”，只印给你看
 - [钱包（冷/热）](https://dictionary.mangofolio.com/terms/%E9%92%B1%E5%8C%85%EF%BC%88%E5%86%B7_%E7%83%AD%EF%BC%89): 钱包里装的不是币，是钥匙
 - [私钥 / 助记词](https://dictionary.mangofolio.com/terms/%E7%A7%81%E9%92%A5%20_%20%E5%8A%A9%E8%AE%B0%E8%AF%8D): 一串字符，掌管你的全部数字资产
-- [美债收益率](https://dictionary.mangofolio.com/terms/%E7%BE%8E%E5%80%BA%E6%94%B6%E7%9B%8A%E7%8E%87): 又逼近5%：这次是谁推的
+- [美债收益率](https://dictionary.mangofolio.com/terms/%E7%BE%8E%E5%80%BA%E6%94%B6%E7%9B%8A%E7%8E%87): 又逼近 5%：这次是谁推的
 - [算力网](https://dictionary.mangofolio.com/terms/%E7%AE%97%E5%8A%9B%E7%BD%91): 国常会点名：算力要“组网”
 - [强制退市](https://dictionary.mangofolio.com/terms/%E5%BC%BA%E5%88%B6%E9%80%80%E5%B8%82): 又一家公司因造假被“请出场”
 - [数据产权](https://dictionary.mangofolio.com/terms/%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83): 数据也开始“办证”了
@@ -406,7 +406,7 @@
 - [养老成本](https://dictionary.mangofolio.com/terms/%E5%85%BB%E8%80%81%E6%88%90%E6%9C%AC): 什么是养老成本：退休后 25 年要花掉一大笔
 - [失业保障](https://dictionary.mangofolio.com/terms/%E5%A4%B1%E4%B8%9A%E4%BF%9D%E9%9A%9C): 什么是失业保障：失业后的三道防线
 - [黄金ETF](https://dictionary.mangofolio.com/terms/%E9%BB%84%E9%87%91ETF): 全球资金正借道 ETF 抢黄金
-- [AI泡沫](https://dictionary.mangofolio.com/terms/AI%E6%B3%A1%E6%B2%AB): AI 三巨头罕见一起喊“慢一点”
+- [AI泡沫](https://dictionary.mangofolio.com/terms/AI%E6%B3%A1%E6%B2%AB): 一句话：AI 泡沫是什么意思
 - [清欠](https://dictionary.mangofolio.com/terms/%E6%B8%85%E6%AC%A0): 今天下午三点，五个部门一起谈“欠钱不还”
 - [直接融资](https://dictionary.mangofolio.com/terms/%E7%9B%B4%E6%8E%A5%E8%9E%8D%E8%B5%84): 央行刚公布：企业借钱的通道换了一条
 - [换股吸收合并](https://dictionary.mangofolio.com/terms/%E6%8D%A2%E8%82%A1%E5%90%B8%E6%94%B6%E5%90%88%E5%B9%B6): 今天起，两家券商从 A 股“下班”了
@@ -623,7 +623,7 @@
 - [美股夜盘交易](https://dictionary.mangofolio.com/terms/%E7%BE%8E%E8%82%A1%E5%A4%9C%E7%9B%98%E4%BA%A4%E6%98%93): 美股也要开“夜市”了
 - [三方存管](https://dictionary.mangofolio.com/terms/%E4%B8%89%E6%96%B9%E5%AD%98%E7%AE%A1): 炒股的钱放哪了
 - [平仓线 / 警戒线](https://dictionary.mangofolio.com/terms/%E5%B9%B3%E4%BB%93%E7%BA%BF%20_%20%E8%AD%A6%E6%88%92%E7%BA%BF): 杠杆账户的两道红线
-- [恐贪指数](https://dictionary.mangofolio.com/terms/%E6%81%90%E8%B4%AA%E6%8C%87%E6%95%B0): 市场情绪的“体温计”
+- [恐贪指数](https://dictionary.mangofolio.com/terms/%E6%81%90%E8%B4%AA%E6%8C%87%E6%95%B0): 这是什么：市场情绪的“体温计”
 - [交易纪律](https://dictionary.mangofolio.com/terms/%E4%BA%A4%E6%98%93%E7%BA%AA%E5%BE%8B): 给交易上“规矩”
 - [慢牛 / 快牛 / 疯牛](https://dictionary.mangofolio.com/terms/%E6%85%A2%E7%89%9B%20_%20%E5%BF%AB%E7%89%9B%20_%20%E7%96%AF%E7%89%9B): 三种牛市节奏
 - [年终奖计税](https://dictionary.mangofolio.com/terms/%E5%B9%B4%E7%BB%88%E5%A5%96%E8%AE%A1%E7%A8%8E): 年终奖的两种算法
@@ -751,7 +751,7 @@
 - [共有产权房 / 保障房](https://dictionary.mangofolio.com/terms/%E5%85%B1%E6%9C%89%E4%BA%A7%E6%9D%83%E6%88%BF%20_%20%E4%BF%9D%E9%9A%9C%E6%88%BF): 半买半租的“上车梯子”
 - [学区房 / 学位房](https://dictionary.mangofolio.com/terms/%E5%AD%A6%E5%8C%BA%E6%88%BF%20_%20%E5%AD%A6%E4%BD%8D%E6%88%BF): 房子绑着学位的“入场券”
 - [征信查询渠道](https://dictionary.mangofolio.com/terms/%E5%BE%81%E4%BF%A1%E6%9F%A5%E8%AF%A2%E6%B8%A0%E9%81%93): 你的信用档案去哪查
-- [跨境理财通](https://dictionary.mangofolio.com/terms/%E8%B7%A8%E5%A2%83%E7%90%86%E8%B4%A2%E9%80%9A): 内地投资者出海买理财的“桥”
+- [跨境理财通](https://dictionary.mangofolio.com/terms/%E8%B7%A8%E5%A2%83%E7%90%86%E8%B4%A2%E9%80%9A): 内地资金出海买理财的“桥”
 - [绿鞋机制](https://dictionary.mangofolio.com/terms/%E7%BB%BF%E9%9E%8B%E6%9C%BA%E5%88%B6): 给新股“兜底”的隐形靴子
 - [科创50](https://dictionary.mangofolio.com/terms/%E7%A7%91%E5%88%9B50): 科创板里的“尖子班”
 - [永续债](https://dictionary.mangofolio.com/terms/%E6%B0%B8%E7%BB%AD%E5%80%BA): 没有到期日的“永久借条”
@@ -1197,9 +1197,12 @@
 - [商业航天](https://dictionary.mangofolio.com/terms/%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9): 这是什么：把火箭做成能反复用的运输工具，一门正在被「标准化」的生意
 - [社保基金投资管理办法](https://dictionary.mangofolio.com/terms/%E7%A4%BE%E4%BF%9D%E5%9F%BA%E9%87%91%E6%8A%95%E8%B5%84%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95): 这是什么：给「国家养老储备金」写的投资规则
 - [房地产发展新模式](https://dictionary.mangofolio.com/terms/%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%8F%91%E5%B1%95%E6%96%B0%E6%A8%A1%E5%BC%8F): 这是什么：从「加快构建」换成「平稳落地」
+- [可控核聚变](https://dictionary.mangofolio.com/terms/%E5%8F%AF%E6%8E%A7%E6%A0%B8%E8%81%9A%E5%8F%98): 这是什么：人造太阳，燃料取自海水
+- [液冷](https://dictionary.mangofolio.com/terms/%E6%B6%B2%E5%86%B7): 这是什么：把散热介质从空气换成液体
+- [货物贸易进出口](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E7%89%A9%E8%B4%B8%E6%98%93%E8%BF%9B%E5%87%BA%E5%8F%A3): 这是什么：一份每个月公布一次的「外贸成绩单」
 
 ## 词库与指南
-- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1171 个词条按篇章全部列出，支持搜索与章节筛选
+- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1174 个词条按篇章全部列出，支持搜索与章节筛选
 - [使用指南（8 个场景）](https://dictionary.mangofolio.com/guide): 8 个场景 × 提示词样例 × 对应 Skill，照抄就能用
 - [隐私政策](https://dictionary.mangofolio.com/privacy): 信息收集与使用说明
 - [用户协议](https://dictionary.mangofolio.com/terms-of-service): 服务边界与不构成投资建议的约定
