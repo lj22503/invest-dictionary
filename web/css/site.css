@@ -518,78 +518,114 @@ a:hover { color: var(--mf-colors-text-link-hover); }
   }
 }
 
-/* ===== P0-2：首页「全部词条」静态目录 =====
-   静态输出保证爬虫可见；<details> 默认折叠不干扰阅读动线。
+/* ===== 首页「22 个篇章」卡片网格 =====
+   2026-12-09：这里原来是折叠的全量词条列表，把 1174 个词条全部直链摊在
+   首页（出链 1245 条，审计阈值 300）。改成篇章摘要卡后出链约 130 条，
+   信息架构从「首页 → 词条」的星型换成「首页 → 篇章 → 词条」的三层。
    链接语法遵循全站去 .html 约定（vercel cleanUrls）。 */
-.terms-all {
-  margin-top: 8px;
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+  gap: 14px;
+}
+
+.chapter-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px 16px;
   border: 1px solid var(--mf-colors-border-weak, #ECE5D6);
   border-radius: var(--mf-radii-card, 14px);
   background: var(--mf-colors-background-surface, #FFFDF9);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.chapter-card:hover {
+  border-color: var(--mf-colors-border-strong, #D9CDB8);
+  box-shadow: 0 6px 18px -10px rgba(36, 22, 16, .28);
+  transform: translateY(-1px);
+}
+
+.chapter-card__head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chapter-card__no {
+  font-size: 0.7rem;
+  letter-spacing: .1em;
+  color: var(--mf-colors-text-accent-mango, #B45309);
+  font-variant-numeric: tabular-nums;
+}
+
+.chapter-card__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.chapter-card__title a {
+  color: var(--mf-colors-text-strong, #241610);
+  text-decoration: none;
+}
+
+.chapter-card__title a:hover { color: var(--mf-colors-text-accent-mango, #F97316); }
+
+.chapter-card__count {
+  margin-left: auto;
+  font-size: 0.74rem;
+  color: var(--mf-colors-text-weak, #6E6357);
+  font-variant-numeric: tabular-nums;
+}
+
+.chapter-card__count::after { content: " 条"; }
+
+.chapter-card__intro {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--mf-colors-text-weak, #6E6357);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
   overflow: hidden;
 }
 
-.terms-all > summary {
-  cursor: pointer;
-  list-style: none;
-  padding: 14px 18px;
-  font-size: 0.92rem;
-  color: var(--mf-colors-text-weak, #6E6357);
-  font-variant-numeric: tabular-nums;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  transition: background .18s ease;
-}
-
-.terms-all > summary::-webkit-details-marker { display: none; }
-
-.terms-all > summary::before {
-  content: "▸";
-  color: var(--mf-colors-text-accent-mango, #B45309);
-  font-size: 0.9em;
-  transition: transform .18s ease;
-}
-
-.terms-all[open] > summary::before { transform: rotate(90deg); }
-.terms-all > summary:hover { background: var(--mf-colors-background-subtle, #FAF7F3); }
-
-.terms-group { padding: 12px 18px; border-top: 1px solid var(--mf-colors-border-weak, #ECE5D6); }
-
-.terms-group__title {
-  margin-bottom: 6px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: .04em;
-  color: var(--mf-colors-text-body, #3A332C);
-}
-
-.terms-group__title a { color: inherit; text-decoration: none; }
-.terms-group__title a:hover { color: var(--mf-colors-text-accent-mango, #F97316); text-decoration: underline; text-underline-offset: 3px; }
-
-.terms-group__n {
-  margin-left: 6px;
-  font-weight: 400;
-  font-size: 0.76rem;
+.chapter-card__terms {
+  margin: auto 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--mf-colors-border-weak, #ECE5D6);
+  font-size: 0.82rem;
+  line-height: 1.9;
   color: var(--mf-colors-text-weak, #6E6357);
 }
 
-.terms-group__list {
-  font-size: 0.84rem;
-  line-height: 2.05;
-  color: var(--mf-colors-text-weak, #6E6357);
-}
-
-.terms-group__list a {
+.chapter-card__terms a {
   color: var(--mf-colors-text-link, #B45309);
   text-decoration: none;
   border-bottom: 1px solid transparent;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
-.terms-group__list a:hover,
-.terms-group__list a:focus-visible {
-  border-bottom-color: currentColor;
+.chapter-card__terms a:hover,
+.chapter-card__terms a:focus-visible { border-bottom-color: currentColor; }
+
+.chapter-card__more { display: block; margin-top: 2px; }
+
+.chapter-card__more a {
+  color: var(--mf-colors-text-weak, #6E6357);
+  font-size: 0.78rem;
+}
+
+.chapter-card__more a:hover { color: var(--mf-colors-text-accent-mango, #F97316); }
+
+@media (max-width: 560px) {
+  .chapter-grid { grid-template-columns: 1fr; }
+  .chapter-card { padding: 16px 16px 14px; }
+  .chapter-card__intro { -webkit-line-clamp: 3; }
 }
 
 /* ===== 法律页（隐私政策 / 用户协议）===== */

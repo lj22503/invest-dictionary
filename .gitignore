@@ -33,6 +33,7 @@ web/.v-*.png
 *.bak
 *.bak_*
 *.bak-*
+*.bak.*
 ENV.txt
 
 # Task 6/7 debug scripts (one-off, never used again)

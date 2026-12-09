@@ -9,6 +9,7 @@ check-consistency.py —— invest-dictionary 提交前一致性门禁
   4. sitemap 覆盖：sitemap.xml 与磁盘页面双向差集为 0
   5. 旧域名残留：web/ 下不得出现 //investbuddy.com（子站 investbuddy.mangofolio.com 合法，不计）
   6. 首页同步：index.html 内嵌 ALL_ENTRIES 与 dictionary.json 条目集合一致
+  7. 文案条数：首页/词库页里的「N 个词条」必须等于真实条数（曾漂到 1142 / 1113）
 
 用法：python scripts/check-consistency.py      # 退出码 0 = 全通过
 """
@@ -108,6 +109,15 @@ def main():
         d_set = collections.Counter(x["filename"] for x in items)
         check("首页 ALL_ENTRIES 与 dictionary 同步", a_set == d_set,
               f"ALL_ENTRIES={len(arr)} dictionary={len(items)}")
+
+    # 7. 文案条数：首页 / 词库页里的「N 个词条」必须等于真实条数
+    bad = []
+    for rel in ("index.html", "dictionary.html"):
+        t = open(os.path.join(WEB, rel), encoding="utf-8", errors="replace").read()
+        for m in re.finditer(r"(\d{2,4})\s*个(?:理财)?词条", t):
+            if int(m.group(1)) != len(pages):
+                bad.append("%s: %s" % (rel, m.group(0).strip()))
+    check("首页/词库页「N 个词条」与真实条数一致", not bad, f"bad={bad[:5]}")
 
     failed = [n for n, ok, _ in RESULTS if not ok]
     print(f"\n合计 {len(RESULTS)} 项，PASS {len(RESULTS) - len(failed)}，FAIL {len(failed)}")
