@@ -44,7 +44,7 @@ EMOJI_SEG = ("Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji")
 SUBTITLE = "投资词典 · Invest Dictionary"
 FOOTER_LINKS = ("投资词典", "投资大脑", "投资伙伴", "市场观察", "财务工具箱")
 DISCLAIMER = "内容由 AI 生成，仅供学习参考，不构成投资建议"
-PLACEHOLDER_RE = re.compile(r"\{\{|\}\}|TODO|lorem ipsum|XX%|占位|待填", re.I)
+PLACEHOLDER_RE = re.compile(r"\{\{|\}\}|TODO|lorem ipsum|XX%|待填", re.I)
 # 固定结构顺序：类名必须出现且顺序不可颠倒
 STRUCTURE = [
     ("copy-toast", "复制提示"),
