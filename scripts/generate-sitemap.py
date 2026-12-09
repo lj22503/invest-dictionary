@@ -87,6 +87,16 @@ def main():
         for fn in sorted(f for f in os.listdir(chapter_dir) if f.endswith(".html")):
             urls.append(block(BASE + "/chapter/" + quote(fn[:-5], safe=""), "weekly", "0.85",
                               mdate(os.path.join(chapter_dir, fn))))
+    # 热词归档（/hot/*）：索引页 + 每天一个日页，目录扫描
+    hot_dir = os.path.join(WEB, "hot")
+    if os.path.isdir(hot_dir):
+        idx = os.path.join(hot_dir, "index.html")
+        if os.path.exists(idx):
+            urls.append(block(BASE + "/hot", "daily", "0.8", mdate(idx)))
+        for fn in sorted((f for f in os.listdir(hot_dir)
+                          if f.endswith(".html") and f != "index.html"), reverse=True):
+            urls.append(block(BASE + "/hot/" + fn[:-5], "monthly", "0.7",
+                              mdate(os.path.join(hot_dir, fn))))
     for fn in order:
         # P0-1：cleanUrls:true 已生效，对外 URL 一律不带 .html
         stem = fn[:-5] if fn.endswith(".html") else fn
