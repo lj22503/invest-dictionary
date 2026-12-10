@@ -13,7 +13,8 @@
     "xirr": { "name": "XIRR 年化计算器", "path": "xirr.html" },
     "allocation": { "name": "资产配置优化器", "path": "allocation.html" },
     "backtest": { "name": "组合回测计算器", "path": "backtest.html" },
-    "trading-cost": { "name": "交易成本核算器", "path": "trading-cost.html" }
+    "trading-cost": { "name": "交易成本核算器", "path": "trading-cost.html" },
+    "leverage": { "name": "杠杆风险测算器", "path": "leverage.html" }
   },
   "map": {
     "房贷（商贷 / 公积金 / 组合贷）": ["mortgage"],
@@ -83,6 +84,18 @@
     "止盈（止盈线 / 分批止盈）": ["backtest"],
 
     "印花税": ["trading-cost"],
-    "佣金（手续费 / 最低5元）": ["trading-cost"]
+    "佣金（手续费 / 最低5元）": ["trading-cost"],
+
+    "爆仓 / 穿仓": ["leverage"],
+    "最大回撤（跌得最深的一次）": ["leverage"],
+    "回撤修复天数（跌下去多久能回来）": ["leverage"],
+    "凯利公式（每次下注多少合适）": ["leverage"],
+    "保证金 / 维持保证金": ["leverage"],
+    "保证金交易": ["leverage"],
+    "融资保证金比例": ["leverage"],
+    "融资 / 融券（加杠杆和做空）": ["leverage"],
+    "杠杆风险": ["leverage"],
+    "胜率 vs 赔率": ["leverage"],
+    "胜率 / 赔率": ["leverage"]
   }
 }
