@@ -1210,6 +1210,6 @@
 - [用户协议](https://dictionary.mangofolio.com/terms-of-service): 服务边界与不构成投资建议的约定
 
 ## 相关站点
-- [财务工具箱](https://invest-tools.mangofolio.app): 复利、定投、房贷、个税等免费计算器
+- [财务工具箱 FinTools](https://fintools.mangofolio.com): 复利、定投、房贷、个税等免费计算器
 
 （内容由AI生成，仅供参考）

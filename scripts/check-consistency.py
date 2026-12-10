@@ -7,7 +7,8 @@ check-consistency.py —— invest-dictionary 提交前一致性门禁
   2. 唯一性：dictionary.json 的 id / slug / filename 无重复
   3. 页内断链：terms 页内相对 .html 链接目标文件必须存在（含 / -> _ 归一化校验）
   4. sitemap 覆盖：sitemap.xml 与磁盘页面双向差集为 0
-  5. 旧域名残留：web/ 下不得出现 //investbuddy.com（子站 investbuddy.mangofolio.com 合法，不计）
+  5. 失效域名残留：web/ 下不得出现 //investbuddy.com、invest-tools.mangofolio.app
+     （后者已 NXDOMAIN，FinTools 现用 fintools.mangofolio.com；investbuddy.mangofolio.com 是合法子站，不误判）
   6. 首页同步：index.html 内嵌 ALL_ENTRIES 与 dictionary.json 条目集合一致
   7. 文案条数：首页/词库页里的「N 个词条」必须等于真实条数（曾漂到 1142 / 1113）
 
@@ -84,18 +85,25 @@ def main():
     check("sitemap 与磁盘页面双向一致", not missing and not extra,
           f"missing={len(missing)} extra={len(extra)}")
 
-    # 5. 旧域名残留（排除合法子站 investbuddy.mangofolio.com）
-    resid = []
+    # 5. 失效域名残留
+    # 2026-12-10：invest-tools.mangofolio.app 已 NXDOMAIN（DNS 查不到），
+    # FinTools 主域名迁到 fintools.mangofolio.com。此前页脚在 1170 个词条页
+    # 上一直指着死域名，站内审计查不出因为只判本站链接，人工也没人点页脚。
+    # 这里做成黑名单：以后再有域名迁移漏改，提交前就挡住。
+    DEAD_HOSTS = ["//investbuddy.com", "invest-tools.mangofolio.app"]
+    resid = collections.defaultdict(list)
     for dirpath, _, filenames in os.walk(WEB):
         for n in filenames:
-            if not n.endswith((".html", ".json", ".txt", ".xml", ".js", ".css")):
+            if ".bak" in n or not n.endswith((".html", ".json", ".txt", ".xml", ".js", ".css")):
                 continue
             p = os.path.join(dirpath, n)
             t = open(p, encoding="utf-8", errors="replace").read()
-            for m in re.finditer(r"//investbuddy\.com", t):
-                resid.append(os.path.relpath(p, ROOT))
-                break
-    check("旧域名 //investbuddy.com 残留为 0", not resid, f"files={len(resid)} {resid[:3]}")
+            for host in DEAD_HOSTS:
+                if host in t:
+                    resid[host].append(os.path.relpath(p, ROOT))
+    hit = {k: v for k, v in resid.items() if v}
+    detail = "；".join("%s 命中 %d 页" % (k, len(v)) for k, v in hit.items()) or "0"
+    check("失效域名残留为 0", not hit, detail)
 
     # 6. 首页 ALL_ENTRIES 同步
     idx = open(os.path.join(WEB, "index.html"), encoding="utf-8", errors="replace").read()

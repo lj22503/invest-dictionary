@@ -64,7 +64,7 @@ Vercel 部署（web/ 为根目录，vercel.json 已配置 cleanUrls + 安全响�
 
 1. **口径对齐实际形态**：首页静态链接是相对路径 `terms/xxx`，正则只认 `/terms/` 会误报「0 条」。
 2. **别扫全文找关键词**：CSS 注释里的基准页路径、JSON 字段 `"filename": "货币.html"`、
-   外站本来就带 `.html` 的（`invest-tools.mangofolio.app/tools/xirr.html`）全是误报源 → 只判本站。
+   外站本来就带 `.html` 的（`fintools.mangofolio.com/tools/xirr.html`）全是误报源 → 只判本站。
 3. **先解码再比对**：llms.txt 用百分号编码，不解码会得到「全通过」的假象
    （当年「758/985」的错判就是这么来的）。
 

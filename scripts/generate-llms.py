@@ -119,7 +119,7 @@ def main():
     L.append("- [用户协议](%s/terms-of-service): 服务边界与不构成投资建议的约定" % BASE)
     L.append("")
     L.append("## 相关站点")
-    L.append("- [财务工具箱](https://invest-tools.mangofolio.app): "
+    L.append("- [财务工具箱 FinTools](https://fintools.mangofolio.com): "
              "复利、定投、房贷、个税等免费计算器")
     L.append("")
     L.append("（内容由AI生成，仅供参考）")

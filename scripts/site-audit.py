@@ -88,7 +88,7 @@ TEXT_EXTS = (".html", ".css", ".js", ".json", ".txt", ".xml")
 # 误报源（都实测踩过）：
 #   ① CSS 注释里的基准页路径  web/terms/14天期逆回购.html
 #   ② JSON 数据字段          "filename": "货币.html"
-#   ③ 外站本来就带 .html      https://invest-tools.mangofolio.app/tools/xirr.html
+#   ③ 外站本来就带 .html      https://fintools.mangofolio.com/tools/xirr.html
 # 真漏网的反而是：分享链接 query 里二次编码的本站 URL（%2F 分隔），必须一并扫到。
 
 
