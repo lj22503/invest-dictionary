@@ -15,7 +15,8 @@
     "backtest": { "name": "组合回测计算器", "path": "backtest.html" },
     "trading-cost": { "name": "交易成本核算器", "path": "trading-cost.html" },
     "leverage": { "name": "杠杆风险测算器", "path": "leverage.html" },
-    "family-health": { "name": "家庭财务体检", "path": "family-health.html" }
+    "family-health": { "name": "家庭财务体检", "path": "family-health.html" },
+    "valuation": { "name": "估值换算器", "path": "valuation.html" }
   },
   "map": {
     "房贷（商贷 / 公积金 / 组合贷）": ["mortgage"],
@@ -100,6 +101,18 @@
     "胜率 / 赔率": ["leverage"],
     "负债率（资产负债率）": ["family-health"],
     "月供占收入比": ["family-health"],
-    "资产负债表": ["family-health"]
+    "资产负债表": ["family-health"],
+
+    "市盈率（PE / 滚动PE / 静态PE）": ["valuation"],
+    "市净率（PB）": ["valuation"],
+    "PEG": ["valuation"],
+    "股息率": ["valuation"],
+    "股息率策略": ["valuation"],
+    "净资产收益率（ROE，巴菲特最爱的指标）": ["valuation"],
+    "每股收益（EPS）": ["valuation"],
+    "DCF（现金流折现估值）": ["valuation"],
+    "经营现金流（比净利润更真实）": ["valuation"],
+    "净利润（归母净利润）": ["valuation"],
+    "扣非净利润（扣除非经常性损益）": ["valuation"]
   }
 }
