@@ -1,0 +1,84 @@
+{
+  "_note": "词条 → fintools 工具映射。map 的 key 必须与 dictionary.json 的 title 完全一致；脚本会校验，对不上会报错。一个词条最多挂 2 个工具，第一个为主推。",
+  "tools": {
+    "mortgage": { "name": "房贷计算器", "path": "mortgage.html" },
+    "tax": { "name": "个税计算器", "path": "tax.html" },
+    "compound": { "name": "复利计算器", "path": "compound.html" },
+    "dca": { "name": "定投计算器", "path": "dca.html" },
+    "retire": { "name": "退休规划计算器", "path": "retire.html" },
+    "swr": { "name": "4%提款率计算器", "path": "swr.html" },
+    "savings": { "name": "储蓄目标计算器", "path": "savings.html" },
+    "save-is-invest": { "name": "消费即投资计算器", "path": "save-is-invest.html" },
+    "envelope": { "name": "心理账户分配器", "path": "envelope.html" },
+    "xirr": { "name": "XIRR 年化计算器", "path": "xirr.html" },
+    "allocation": { "name": "资产配置优化器", "path": "allocation.html" },
+    "backtest": { "name": "组合回测计算器", "path": "backtest.html" }
+  },
+  "map": {
+    "房贷（商贷 / 公积金 / 组合贷）": ["mortgage"],
+    "等额本息 vs 等额本金": ["mortgage"],
+    "等额本金 vs 等额本息（提前还贷选哪个）": ["mortgage"],
+    "提前还贷（违约金 / 划算吗）": ["mortgage"],
+    "个人住房贷款": ["mortgage"],
+    "房贷利率 / 首付比例": ["mortgage"],
+    "房贷利率重定价日": ["mortgage"],
+    "LPR（贷款市场报价利率）": ["mortgage"],
+    "LPR 重定价": ["mortgage"],
+    "公积金贷款": ["mortgage"],
+    "住房公积金": ["mortgage"],
+
+    "个税汇算清缴": ["tax"],
+    "专项附加扣除": ["tax"],
+    "个税起征点（免征额）": ["tax"],
+    "个税 APP": ["tax"],
+    "个人养老金账户（抵税新政）": ["tax"],
+    "子女教育 / 继续教育 / 大病医疗 / 房贷利息 / 房租 / 赡养老人 / 婴幼儿照护": ["tax"],
+
+    "复利（单利 vs 复利）": ["compound"],
+    "复利效应": ["compound"],
+    "货币时间价值": ["compound"],
+    "72 法则": ["compound"],
+    "长期主义（用时间换复利）": ["compound"],
+
+    "定投（定期定额投资）": ["dca"],
+    "基金定投": ["dca"],
+    "智能定投 / 估值定投": ["dca"],
+    "定投止盈": ["dca"],
+    "微笑曲线": ["dca", "backtest"],
+
+    "退休收入测算": ["retire"],
+    "延迟退休": ["retire"],
+    "养老金替代率": ["retire"],
+    "财务自由（4%法则）": ["swr", "retire"],
+    "FIRE（财务独立提前退休）": ["swr"],
+
+    "应急金（备用金）": ["savings"],
+    "储蓄率": ["savings"],
+
+    "拿铁因子": ["save-is-invest"],
+    "消费主义陷阱": ["save-is-invest"],
+
+    "收入支出表（现金流表）": ["envelope"],
+
+    "年化收益率（及年化复合收益率）": ["xirr", "compound"],
+    "持有期收益率": ["xirr"],
+    "IRR（内部收益率 / 分期真实利率）": ["xirr"],
+    "XIRR（不定期现金流的内部收益率）": ["xirr"],
+    "信用卡分期手续费（实际IRR）": ["xirr"],
+    "日息 / 月息 / 年息换算（别被“日息万五”骗了）": ["xirr"],
+    "日息 / 年化真实利率": ["xirr"],
+    "年化 vs 累计": ["xirr"],
+    "保险 IRR（真实收益）": ["xirr"],
+    "年金险": ["xirr"],
+    "增额终身寿险": ["xirr"],
+
+    "资产配置（核心-卫星策略）": ["allocation"],
+    "再平衡（动态调整仓位）": ["allocation"],
+    "风险平价": ["allocation"],
+    "股债恒定比例指数基金": ["allocation"],
+
+    "网格交易": ["backtest"],
+    "金字塔加仓 / 倒金字塔加仓": ["backtest"],
+    "止盈（止盈线 / 分批止盈）": ["backtest"]
+  }
+}

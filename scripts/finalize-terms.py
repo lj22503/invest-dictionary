@@ -35,6 +35,7 @@ STEPS = [
     ("速查表重建", "build-cheatsheet.py", [], ["--apply"]),
     ("sitemap 重建", "generate-sitemap.py", None, []),
     ("短名 301 同步", "sync-short-redirects.py", [], ["--apply"]),
+    ("工具入口重挂", "link-tools.py", [], ["--apply"]),
 ]
 
 
