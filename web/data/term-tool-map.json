@@ -12,7 +12,8 @@
     "envelope": { "name": "心理账户分配器", "path": "envelope.html" },
     "xirr": { "name": "XIRR 年化计算器", "path": "xirr.html" },
     "allocation": { "name": "资产配置优化器", "path": "allocation.html" },
-    "backtest": { "name": "组合回测计算器", "path": "backtest.html" }
+    "backtest": { "name": "组合回测计算器", "path": "backtest.html" },
+    "trading-cost": { "name": "交易成本核算器", "path": "trading-cost.html" }
   },
   "map": {
     "房贷（商贷 / 公积金 / 组合贷）": ["mortgage"],
@@ -79,6 +80,9 @@
 
     "网格交易": ["backtest"],
     "金字塔加仓 / 倒金字塔加仓": ["backtest"],
-    "止盈（止盈线 / 分批止盈）": ["backtest"]
+    "止盈（止盈线 / 分批止盈）": ["backtest"],
+
+    "印花税": ["trading-cost"],
+    "佣金（手续费 / 最低5元）": ["trading-cost"]
   }
 }
