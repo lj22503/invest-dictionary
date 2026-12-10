@@ -1,3 +1,64 @@
+## 2026-12-10 · 生成器按标题拼 URL：268 条斜杠词条全在 404
+
+### 起因
+
+收尾体检时把 1175 条词条的内链和「相关词条」全跑了一遍，页面本身 0 死链。
+但顺着 `api/_term-render.js` 往下看，发现它拼 URL 的方式是：
+
+```js
+const termUrl = (title) => `${SITE}/terms/${encodeURIComponent(title)}`;
+```
+
+直接用标题拼。1175 条里有 268 条标题带斜杠（「茅指数 / 宁组合」「M0 / M1 / M2」），
+文件名规则是把「/」换成「_」。于是生成出来的地址指向不存在的地方：
+
+```
+/terms/茅指数 / 宁组合   → 404
+/terms/茅指数 _ 宁组合   → 200
+```
+
+存量页面用的是文件名规则，所以看起来一切正常；只有新生成 / 重建的页面会错。
+这也是 846 条 redirect 的来源。
+
+### 改动
+
+- **`_term-render.js` 一律读索引的 u**。索引每条都带 `u`（由 dictionary.json 的
+  filename 生成），那才是权威，不再从标题推。页内链接用相对路径，绝对 URL 只留
+  canonical / og:url / 分享。
+- **`add-term.py` 加 `norm_filename`**。新建词条时 filename 直接取标题
+  （`"%s.html" % title`），标题带斜杠就是路径分隔符，Windows 上直接
+  FileNotFoundError。归一化后和存量规则一致。
+- **related 的四种脏写法统一接住**：4188 处 related 里混着标题、文件名
+  （「停牌 _ 退市」）、带 .html 后缀、纯数字 id（「237」）。findTerm 逐层归一，
+  数字 id 渲染时过滤；查不到的名字不给 href，降级纯文本 —— 宁可少一个链接，不留 404。
+- **aliases 补 `vs` 切分**：「贪婪 vs 恐惧」这类标题，related 常写成单边
+  （「贪婪」），原规则只按 /／、 切，全落空。
+- **`check-consistency` 补两项门禁**：filename 不得含路径分隔符；dictionary 的
+  filename 必须全部落盘。另修第 3 项：此前一律跳过以「/」开头的链接，
+  导致 `/terms/xxx` 这类站内死链从来没被检查过。
+
+### 结果
+
+| 项 | 修前 | 修后 |
+|---|---|---|
+| related 能解析到词条 | 3694 / 4188 | 4055 / 4188 |
+| next 能解析到词条 | 746 / 772 | 760 / 772 |
+| 仍解析不到（渲染成纯文本，不产生 404） | 494 | 42 |
+| 门禁项 | 11 | 13（全 PASS） |
+
+线上实测 `POST /api/term-page`：标题填「资产 / 负债」→ 生成
+`/terms/资产 _ 负债`（200），相关词条里「停牌 _ 退市」按文件名命中、
+「237」被过滤、不存在的名字降级成纯文本。
+
+### 没做的事，和为什么
+
+**19 条 slug 与文件名不一致，没动。** 查下来 slug 不参与 URL 生成——
+索引 u 走 filename，sitemap 走 filename，generate-llms 标题优先用 title，
+slug 只是 fallback。所以那 19 条「DR利率（银行间质押式回购利率）」vs
+「DR利率.html」不是错误，是 slug 保留了更长的可读名。真正的危害在 add-term
+写文件名时没归一化，已经修掉，并加了门禁防复发。改数据没有收益，只会给
+add-term 的 related 校验集合带来连锁风险。
+
 # PROGRESS — invest-dictionary（投资词典）
 
 > mangofolio 生态第 3 块 · 术语平权（听得懂）。1083 个中文投资术语，"说人话不装逼"。
