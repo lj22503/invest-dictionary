@@ -167,7 +167,7 @@ def render_cards(cards):
         + "\n\n  " + '<div class="card-divider"></div>')
 
 
-def render_page(tpl, spec):
+def render_page(tpl, spec, prev_term=None):
     title = spec["title"]
     tagline = spec["tagline"]
     enc = quote(title)
@@ -223,12 +223,57 @@ def render_page(tpl, spec):
     out = re.sub(r'<div class="related-links">.*?</div>',
                  '<div class="related-links">%s</div>' % rel, out, count=1, flags=re.S)
 
-    # 翻页：上一页留空（新词条按字典序插在末尾），下一页回目录
-    out = re.sub(r'<nav class="term-pager">.*?</nav>',
-                 '<nav class="term-pager"><span class="pager-disabled">← 暂无上篇</span>'
-                 '<a href="/" class="pager-next" title="返回目录">返回目录 →</a></nav>',
+    # 翻页：新词条追加在 dictionary.json 末尾，所以「上一篇」是追加前的那一条。
+    # 以前这里写死成「暂无上篇 / 返回目录」，结果每新建一条都留下：
+    #   - 新页的上一篇空缺（明明有）
+    #   - 上一页的下一篇指向首页（读者翻不过去）
+    # 2026-12-10 改成按 prev_term 生成，并由主流程回改上一页的 next。
+    if prev_term:
+        prev_title, prev_stem = prev_term
+        prev_frag = '<a href="%s" class="pager-prev" title="%s">← %s</a>' % (
+            quote(prev_stem, safe=""), esc(prev_title), esc(prev_title))
+    else:
+        prev_frag = '<span class="pager-prev pager-disabled">← 已是第一篇</span>'
+    nav = ('<nav class="term-pager">%s'
+           '<span class="pager-next pager-disabled">已是最后一篇 →</span></nav>') % prev_frag
+    out = re.sub(r'<nav class="term-pager">.*?</nav>', lambda m: nav,
                  out, count=1, flags=re.S)
     return out
+
+
+def patch_next_link(path, title, stem):
+    """把某一页的「下一篇」改成指向新词条 —— 新建后回改上一篇用。
+
+    nav 里永远是「prev 在前、next 在后」，所以从 pager-next 所在标签的开头
+    截到 nav 结束、换成新片段即可，不用管 prev 是什么形态。
+    返回 True/False 表示是否改成功（改不动就返回 False，由调用方提示）。
+    """
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8", newline="") as f:
+        page = f.read()
+    m = re.search(r'(<nav class="term-pager">)([\s\S]*?)(</nav>)', page)
+    if not m:
+        return False
+    inner = m.group(2)
+    # nav 里 prev 永远在前、next 在后，但 next 的形态至少有三种：
+    #   <a ... class="pager-next">标题 →</a>
+    #   <span class="pager-next pager-disabled">已是最后一篇 →</span>
+    #   <span class="pager-disabled">已是最新词条</span>   ← 旧版 add-term 留下的占位符
+    # 所以不按 pager-next 定位，改成「保住 prev 那一段，后面的全换掉」。
+    prev_m = re.search(r'<a[^>]*pager-prev[^>]*>[\s\S]*?</a>', inner) \
+        or re.search(r'<span[^>]*pager-prev[^>]*>[\s\S]*?</span>', inner)
+    if prev_m:
+        keep = inner[:prev_m.end()]
+    else:
+        # 连 prev 都没有：整段都当占位符
+        keep = inner[:inner.find("<")] if inner.find("<") > 0 else ""
+    frag = '<a href="%s" class="pager-next" title="%s">%s →</a>' % (
+        quote(stem, safe=""), html_mod.escape(title), html_mod.escape(title))
+    page = page.replace(m.group(0), m.group(1) + keep + frag + m.group(3), 1)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(page)
+    return True
 
 
 # ---------- 主流程 ----------
@@ -258,7 +303,10 @@ def load_dict():
 
 
 def add_term(md_path, chapter, dry=False, force=False):
-    rel_path = os.path.relpath(md_path, ROOT)
+    try:
+        rel_path = os.path.relpath(md_path, ROOT)
+    except ValueError:  # Windows 上跨盘符（C: -> D:）会抛这个
+        rel_path = os.path.basename(md_path)
     with open(md_path, encoding="utf-8") as f:
         text = f.read()
 
@@ -284,7 +332,13 @@ def add_term(md_path, chapter, dry=False, force=False):
     if bad:
         raise SystemExit("%s：关联词条在 dictionary.json 里不存在 -> %s" % (rel_path, "、".join(bad)))
 
-    html_page = render_page(open(DEFAULT_TPL, encoding="utf-8").read(), spec)
+    # 新建时：dictionary.json 里最后一条就是「上一篇」（新词条会 append 到末尾）
+    prev_term = None
+    if not exist and data:
+        last = data[-1]
+        prev_term = (last["title"], last["filename"][:-5])
+
+    html_page = render_page(open(DEFAULT_TPL, encoding="utf-8").read(), spec, prev_term)
     html_path = os.path.join(TERMS, "%s.html" % norm_filename(title))
 
     if dry:
@@ -297,6 +351,16 @@ def add_term(md_path, chapter, dry=False, force=False):
 
     with open(html_path, "w", encoding="utf-8", newline="") as f:
         f.write(html_page)
+
+    # 回改上一篇的「下一篇」：不补这一步，上一篇会一直停在「返回目录」，
+    # 读者从那里翻不到刚建好的这条。
+    if prev_term:
+        ok = patch_next_link(os.path.join(TERMS, prev_term[1] + ".html"),
+                             title, norm_filename(title))
+        if ok:
+            print("    ~ %s 的下一篇 -> %s" % (prev_term[0], title))
+        else:
+            print("  ! 上一篇的下一篇补不上（nav 形态变了）：%s" % prev_term[1])
 
     if exist:
         entry = exist[0]

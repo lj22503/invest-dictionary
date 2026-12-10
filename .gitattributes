@@ -2,3 +2,13 @@
 # shebang 会变成 "#!/bin/sh\r"，msys sh 直接报语法错误，提交就全被挡住了。
 scripts/git-hooks/* -text
 scripts/*.py -text
+
+# 词条页与文档一律 LF：2026-12-10 一次提交触发 finalize 流水线后，81 个内容
+# 完全没变的词条页被标成「已修改」——因为某个子脚本用默认 newline 写文件，
+# Windows 上把 LF 全换成了 CRLF。仓库里存的是 LF，工作区却是 CRLF，
+# git status 就炸出一堆假 diff，真正的改动被淹掉。
+web/terms/*.html text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+web/*.html text eol=lf
+web/js/*.js text eol=lf
