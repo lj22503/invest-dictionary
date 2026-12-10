@@ -14,7 +14,8 @@
     "allocation": { "name": "资产配置优化器", "path": "allocation.html" },
     "backtest": { "name": "组合回测计算器", "path": "backtest.html" },
     "trading-cost": { "name": "交易成本核算器", "path": "trading-cost.html" },
-    "leverage": { "name": "杠杆风险测算器", "path": "leverage.html" }
+    "leverage": { "name": "杠杆风险测算器", "path": "leverage.html" },
+    "family-health": { "name": "家庭财务体检", "path": "family-health.html" }
   },
   "map": {
     "房贷（商贷 / 公积金 / 组合贷）": ["mortgage"],
@@ -54,13 +55,13 @@
     "财务自由（4%法则）": ["swr", "retire"],
     "FIRE（财务独立提前退休）": ["swr"],
 
-    "应急金（备用金）": ["savings"],
-    "储蓄率": ["savings"],
+    "应急金（备用金）": ["family-health", "savings"],
+    "储蓄率": ["family-health", "savings"],
 
     "拿铁因子": ["save-is-invest"],
     "消费主义陷阱": ["save-is-invest"],
 
-    "收入支出表（现金流表）": ["envelope"],
+    "收入支出表（现金流表）": ["family-health", "envelope"],
 
     "年化收益率（及年化复合收益率）": ["xirr", "compound"],
     "持有期收益率": ["xirr"],
@@ -96,6 +97,9 @@
     "融资 / 融券（加杠杆和做空）": ["leverage"],
     "杠杆风险": ["leverage"],
     "胜率 vs 赔率": ["leverage"],
-    "胜率 / 赔率": ["leverage"]
+    "胜率 / 赔率": ["leverage"],
+    "负债率（资产负债率）": ["family-health"],
+    "月供占收入比": ["family-health"],
+    "资产负债表": ["family-health"]
   }
 }
