@@ -7,8 +7,9 @@ check-consistency.py —— invest-dictionary 提交前一致性门禁
   2. 唯一性：dictionary.json 的 id / slug / filename 无重复
   3. 页内断链：terms 页内相对 .html 链接目标文件必须存在（含 / -> _ 归一化校验）
   4. sitemap 覆盖：sitemap.xml 与磁盘页面双向差集为 0
-  5. 失效域名残留：web/ 下不得出现 //investbuddy.com、invest-tools.mangofolio.app
-     （后者已 NXDOMAIN，FinTools 现用 fintools.mangofolio.com；investbuddy.mangofolio.com 是合法子站，不误判）
+  5. 失效域名残留：web/ 下不得出现 DEAD_HOSTS 里的死域名
+     （invest-tools.mangofolio.app、investbuddy.mangofolio.com 均已 NXDOMAIN；
+     现役：dictionary / brain / buddy / forge / fintools.mangofolio.com）
   6. 首页同步：index.html 内嵌 ALL_ENTRIES 与 dictionary.json 条目集合一致
   7. 文案条数：首页/词库页里的「N 个词条」必须等于真实条数（曾漂到 1142 / 1113）
 
@@ -86,11 +87,17 @@ def main():
           f"missing={len(missing)} extra={len(extra)}")
 
     # 5. 失效域名残留
-    # 2026-12-10：invest-tools.mangofolio.app 已 NXDOMAIN（DNS 查不到），
-    # FinTools 主域名迁到 fintools.mangofolio.com。此前页脚在 1170 个词条页
-    # 上一直指着死域名，站内审计查不出因为只判本站链接，人工也没人点页脚。
-    # 这里做成黑名单：以后再有域名迁移漏改，提交前就挡住。
-    DEAD_HOSTS = ["//investbuddy.com", "invest-tools.mangofolio.app"]
+    # 2026-12-10：一次查出两个死域名，都是域名迁移后页脚没跟着改：
+    #   ① invest-tools.mangofolio.app  → FinTools 已迁 fintools.mangofolio.com
+    #   ② investbuddy.mangofolio.com   → Buddy 已迁 buddy.mangofolio.com
+    # 两者 nslookup 均为 Non-existent domain。页脚在 1170+ 个词条页上各挂一个，
+    # 站内审计查不出（只判本站链接），也没人点页脚验，只能靠黑名单挡住。
+    #
+    # 现役产品域名（页脚五个入口，2026-12-10 实测全 200）：
+    #   dictionary.mangofolio.com / brain.mangofolio.com / buddy.mangofolio.com
+    #   forge.mangofolio.com / fintools.mangofolio.com
+    # 以后再加产品或迁移域名，先在这里登记，再把旧域名加进 DEAD_HOSTS。
+    DEAD_HOSTS = ["//investbuddy.com", "invest-tools.mangofolio.app", "investbuddy.mangofolio.com"]
     resid = collections.defaultdict(list)
     for dirpath, _, filenames in os.walk(WEB):
         for n in filenames:

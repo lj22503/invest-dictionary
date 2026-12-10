@@ -32,7 +32,8 @@ Vercel 部署（web/ 为根目录，vercel.json 已配置 cleanUrls + 安全响�
 - **三种上架形态**（包结构不同，别混）：① WorkBuddy 市场技能 = 一个技能一个包，包根是 `SKILL.md`，由 `scripts/build-workbuddy.py` 生成到 `dist/workbuddy/`；② SkillHub = 直接发布 `skill/skills/<name>` 目录，由 `scripts/publish-skillhub.py`；③ 专家 = `.codebuddy-plugin/plugin.json` + `agents/mango.md` + `skills/` 副本，本地在 `$WORKBUDDY_CONFIG_DIR/plugins/marketplaces/my-experts/plugins/mango/`，改完 skill 要跑 `scripts/sync-expert.py` 再打包
 - `docs/` — PROJECT_GOALS.md（目标清单）、PITFALLS.md（坑点）、design-tokens.md（令牌速查）、HANDOFF.md（接手说明）、BRAND_AUDIT_2026-09-19.md、superpowers/（spec 与 plan）
 - **slug 归一化**：词条名中 `/`、`*`、`>` 一律替换为 `_`（文件名）；所有链接（相关词条、首页卡片）必须用归一化文件名
-- **域名**：正式域名 dictionary.mangofolio.com；禁止旧域名 `investbuddy.com` 残留。扫描范围含 canonical / og:url / sitemap / robots **及页内所有绝对 URL（社交分享、复制链接等）**；匹配模式用 `//investbuddy.com`，避免误伤合法子站 `investbuddy.mangofolio.com`
+- **域名**：正式域名 dictionary.mangofolio.com；禁止旧域名 `investbuddy.com` 残留。扫描范围含 canonical / og:url / sitemap / robots **及页内所有绝对 URL（社交分享、复制链接等）**；匹配模式用 `//investbuddy.com`，避免误伤合法子站名
+- **现役产品域名（2026-12-10 全部实测 200，页脚五个入口）**：`dictionary.mangofolio.com` / `brain.mangofolio.com` / `buddy.mangofolio.com` / `forge.mangofolio.com` / `fintools.mangofolio.com`。**两个已死域名不得再出现**：`invest-tools.mangofolio.app`（FinTools 旧域名）、`investbuddy.mangofolio.com`（Buddy 旧域名），nslookup 均为 Non-existent domain。死域名清单在 `scripts/check-consistency.py` 的 `DEAD_HOSTS`，提交前会挡住
 - 词条质量标准：说人话（一句话定义）、有场景、讲坑点、能搜索
 
 ## 历史回填闸门（2026-10-31 新增，硬规则）
