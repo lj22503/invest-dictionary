@@ -1,3 +1,62 @@
+## 2026-12-10 · 翻页链路：1175 页全量核对，12 页是断的
+
+### 起因
+
+上一轮修完「生成器按标题拼 URL」后，我留了一句「pager 没有实际点开线上确认，
+是最没把握的一处」。用户说「你这个得检查下」，于是全量查。
+
+### 查出来的三件事
+
+**1）12 页翻页残缺（真问题）**
+- 10 页只有「上一篇」段，没有「下一篇」段：中央银行票据、净回笼、服务贸易、
+  融资保证金比例、碳边境调节机制、商业航天、半导体周期、房地产发展新模式…
+- 公募基金自购：两个 `<span class="pager-placeholder"></span>` 空占位，连 prev 都没有
+- 货物贸易进出口：next 指向首页（「返回目录」），但它后面还有「海南自贸港封关」
+
+**2）根因在 add-term.py**
+新建词条的 pager 是写死的字面量：
+```
+<span class="pager-disabled">← 暂无上篇</span>
+<a href="/" class="pager-next" title="返回目录">返回目录 →</a>
+```
+即「新词条一律当最后一篇、上一篇空缺」。所以每建一条留下两条断链：
+新页的 prev 丢了，原最后一页的 next 永远停在「返回目录」。
+海南那条就是典型——加它时补了自己的 prev，没人回头改货物贸易进出口那页。
+
+**3）`.gitattributes` 早就该加 eol=lf**
+第一次提交触发 pre-commit 钩子（`finalize-terms.py` 流水线），
+某个子脚本用默认 `open(..., "w")` 写文件，Windows 上把 LF 全换成 CRLF。
+结果 **81 个内容一个字节都没变的词条页被标成「已修改」**，git status 一片红。
+真正改动被淹在里面，我自己也差点看错。
+
+### 改动
+
+- `add-term.py`：`render_page` 接收 `prev_term`，按字典顺序生成真实 prev；
+  新建后调 `patch_next_link` 回改上一篇的 next。改法是「保住 prev 段、
+  其余整段换掉」，兼容三种 next 形态（`<a class="pager-next">`、
+  `<span class="pager-next pager-disabled">`、`<span class="pager-disabled">已是最新词条</span>`）
+- `add-term.py` 顺带修跨盘崩溃：md 在 C:、仓库在 D: 时 `os.path.relpath` 抛 ValueError
+- 存量 12 页按 `dictionary.json` 顺序重算补齐（先验证已有 prev 与顺序一致，
+  11 页一致，只有公募基金自购是全空的）
+- `.gitattributes` 加 `text eol=lf`（词条页 / md / json / 顶层 html / js）
+
+### 验证
+
+- 1175 页全量扫 pager：断链 0，结构残缺 0（每页都有 prev 段 + next 段）
+- 新建流程实测：造一条临时词条 → 新页 prev 指向「海南自贸港封关」、
+  next 是「已是最后一篇」；海南页 next 从「已是最新词条」变成新词条。测完已回滚
+- 门禁 13 项全 PASS
+- 线上抽查 8 页、15 个 pager 链接：全部 200
+
+### 沉淀下来的两条规矩
+
+1. **写词条页的脚本一律 `newline="\n"`**。这台机器 `core.autocrlf=true`，
+   用默认 `open(w)` 写出来的就是 CRLF，而仓库里存的是 LF —— 每跑一次收尾
+   流水线就制造几十个假 diff。
+2. **`git add -A web` 在这个仓库不要用**。1175 个中文名文件逐个哈希，
+   这台机器要 8 分钟，很容易被工具超时杀掉并留下 `index.lock`。
+   要么精确定文件列表，要么后台跑。
+
 ## 2026-12-10 · 生成器按标题拼 URL：268 条斜杠词条全在 404
 
 ### 起因
