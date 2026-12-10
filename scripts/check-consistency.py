@@ -12,6 +12,8 @@ check-consistency.py —— invest-dictionary 提交前一致性门禁
      现役：dictionary / brain / buddy / forge / fintools.mangofolio.com）
   6. 首页同步：index.html 内嵌 ALL_ENTRIES 与 dictionary.json 条目集合一致
   7. 文案条数：首页/词库页里的「N 个词条」必须等于真实条数（曾漂到 1142 / 1113）
+  8. filename 不含路径分隔符（add-term 曾拿标题当文件名，带斜杠直接崩）
+  9. dictionary 的 filename 必须全部落盘（索引 u / sitemap 都由它推导）
 
 用法：python scripts/check-consistency.py      # 退出码 0 = 全通过
 """
@@ -62,9 +64,16 @@ def main():
         t = open(os.path.join(TERMS, f), encoding="utf-8", errors="replace").read()
         for m in re.finditer(r'href="([^"]+)"', t):
             h = html.unescape(m.group(1))
-            if h.startswith(("http", "#", "mailto", "javascript", "/", "..")) or "'" in h:
+            if h.startswith(("http", "#", "mailto", "javascript", "..")) or "'" in h:
+                continue
+            # 2026-12-10：此前一律跳过以「/」开头的链接，导致 /terms/xxx 这类站内
+            # 绝对路径的死链从来没被检查过。除 /terms/ 之外的站内绝对路径（首页锚点等）
+            # 仍然跳过。
+            if h.startswith("/") and not h.startswith("/terms/"):
                 continue
             tg = unquote(h.split("#")[0].split("?")[0])
+            if tg.startswith("/terms/"):
+                tg = tg[len("/terms/"):]
             if not tg:
                 continue
             # P0-1 后站内链接已去 .html 后缀：补回后缀再做存在性判断，
@@ -133,6 +142,17 @@ def main():
             if int(m.group(1)) != len(pages):
                 bad.append("%s: %s" % (rel, m.group(0).strip()))
     check("首页/词库页「N 个词条」与真实条数一致", not bad, f"bad={bad[:5]}")
+
+    # 8. 文件名不得含路径分隔符
+    # 2026-12-10：add-term.py 曾直接拿标题当文件名，标题带斜杠（「资产 / 负债」）
+    # 时在 Windows 上直接 FileNotFoundError，在类 Unix 上会写成子目录。
+    bad_fn = [x["filename"] for x in items if "/" in x["filename"] or "\\" in x["filename"]]
+    check("filename 不含路径分隔符", not bad_fn, f"bad={bad_fn[:3]}")
+
+    # 9. dictionary 里的 filename 必须在磁盘上存在
+    # 索引 u 与 sitemap 全部由 filename 推导，filename 漂了就是全站 404。
+    missing_fn = [x["filename"] for x in items if not os.path.exists(os.path.join(TERMS, x["filename"]))]
+    check("dictionary filename 全部落盘", not missing_fn, f"missing={missing_fn[:3]}")
 
     failed = [n for n, ok, _ in RESULTS if not ok]
     print(f"\n合计 {len(RESULTS)} 项，PASS {len(RESULTS) - len(failed)}，FAIL {len(failed)}")

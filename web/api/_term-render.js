@@ -37,12 +37,29 @@ const inline = (s) => esc(s)
   .replace(/\*\*([^*]+)\*\*/g, '<span class="highlight">$1</span>')
   .replace(/__([^_]+)__/g, '<span class="tag">$1</span>');
 
-const termUrl = (title) => `${SITE}/terms/${encodeURIComponent(title)}`;
+// 词条链接一律走索引里的 u（由 dictionary.json 的 filename 生成），不要用标题拼 URL。
+// 1175 条里有 268 条标题带「/」（「茅指数 / 宁组合」），文件名把「/」换成「_」，
+// 按标题拼出来的是 /terms/茅指数 / 宁组合 —— 404。索引的 u 才是权威。
+export const pathOf = (title) => {
+  const hit = findTerm(title);
+  if (hit) return hit.u;
+  // 索引里没有（新建词条未重建索引）时退回文件名规则
+  return `/terms/${encodeURIComponent(String(title).trim().replace(/\//g, '_'))}`;
+};
+const urlOf = (title) => `${SITE}${pathOf(title)}`;
 
 function findTerm(title) {
   if (!title) return null;
-  const t = String(title).trim();
-  return INDEX.find((x) => x.t === t) || INDEX.find((x) => x.t.replace(/\s/g, '') === t.replace(/\s/g, '')) || null;
+  // related 字段里混着几种写法：标题、文件名、带 .html 的文件名、纯数字 id。
+  // 统一在这里归一，别让它们变成 404（数字 id 没有对应条目，调用方会降级成纯文本）。
+  const t = String(title).trim().replace(/\.html$/i, '');
+  return INDEX.find((x) => x.t === t)
+    || INDEX.find((x) => x.t.replace(/\s/g, '') === t.replace(/\s/g, ''))
+    || INDEX.find((x) => (x.a || []).includes(t))
+    // related 里有 240 处写的是「文件名形式」（「停牌 _ 退市」「汇率（人民币升值_贬值）」），
+    // 不是标题。索引的 u 就是 /terms/ + 文件名，解码后能对上。
+    || INDEX.find((x) => decodeURIComponent(x.u.replace('/terms/', '')) === t)
+    || null;
 }
 
 function chapterOf(title) {
@@ -53,7 +70,8 @@ function chapterOf(title) {
 }
 
 function neighbors(title) {
-  const i = INDEX.findIndex((x) => x.t === title);
+  const hit = findTerm(title);
+  const i = INDEX.findIndex((x) => x.t === (hit ? hit.t : title));
   if (i < 0) return { prev: null, next: null, siblings: [] };
   const cur = INDEX[i];
   const siblings = INDEX.filter((x) => x.c === cur.c && x.t !== cur.t).slice(0, 3);
@@ -109,17 +127,25 @@ function renderPaper(d) {
 }
 
 function renderRelated(d, sib) {
-  const list = (d.related && d.related.length ? d.related : sib.siblings.map((x) => x.t)).slice(0, 5);
+  const raw = (d.related && d.related.length ? d.related : sib.siblings.map((x) => x.t));
+  // related 里混着纯数字（生成时把 id 塞进来了，「237」「734」），那不是词条，
+  // 显示出来只会让读者看到「· 237」。
+  const list = raw.filter((t) => !/^\d+$/.test(String(t).trim())).slice(0, 5);
   if (!list.length) return '<span>投资词典</span>';
-  return list.map((t) => `<a href="/terms/${encodeURIComponent(t)}">${esc(t)}</a>`).join(' · ');
+  return list.map((t) => {
+    const hit = findTerm(t);
+    const label = String(t).trim().replace(/\.html$/i, '');
+    // 查不到就不给 href：宁可少一个链接，也不要在页面上留一条 404
+    return hit ? `<a href="${hit.u}">${esc(label)}</a>` : `<span>${esc(label)}</span>`;
+  }).join(' · ');
 }
 
 function renderPager(sib) {
   const prev = sib.prev
-    ? `<a href="/terms/${encodeURIComponent(sib.prev.t)}" class="pager-prev" title="${esc(sib.prev.t)}">← ${esc(sib.prev.t)}</a>`
+    ? `<a href="${pathOf(sib.prev.t)}" class="pager-prev" title="${esc(sib.prev.t)}">← ${esc(sib.prev.t)}</a>`
     : '<span class="pager-prev pager-disabled">← 已是第一篇</span>';
   const next = sib.next
-    ? `<a href="/terms/${encodeURIComponent(sib.next.t)}" class="pager-next" title="${esc(sib.next.t)}">${esc(sib.next.t)} →</a>`
+    ? `<a href="${pathOf(sib.next.t)}" class="pager-next" title="${esc(sib.next.t)}">${esc(sib.next.t)} →</a>`
     : '<span class="pager-next pager-disabled">已是最后一篇 →</span>';
   return `<nav class="term-pager">${prev}${next}</nav>`;
 }
@@ -169,7 +195,7 @@ export function renderTermPage(payload) {
     cards: payload.cards || [],
     date: payload.date || new Date().toISOString().slice(0, 10),
   };
-  const url = termUrl(d.title);
+  const url = urlOf(d.title);
   const sib = neighbors(d.title);
 
   const headTitle = `${d.title}是什么意思？小白也能看懂的理财术语解释 - 投资词典`;

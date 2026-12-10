@@ -71,6 +71,7 @@ def aliases(title):
 
     「CPI（居民消费价格指数）」→ ['CPI', '居民消费价格指数']
     「降息 / 加息」            → ['降息', '加息']
+    「贪婪 vs 恐惧（市场两大驱动力）」→ ['贪婪', '恐惧', '市场两大驱动力']
     「M0 / M1 / M2（货币供应量）」→ ['M0', 'M1', 'M2', '货币供应量']
     """
     out = set()
@@ -79,7 +80,9 @@ def aliases(title):
         if inner:
             out.add(inner)
     main = re.sub(r"[（(][^）)]*[）)]", "", title)
-    for part in re.split(r"[/／、]", main):
+    # 2026-12-10：「贪婪 vs 恐惧」「等额本金 vs 等额本息」这类标题，related 里
+    # 常被写成单边（「贪婪」「恐惧」），原规则只按 /／、 切，全落空。
+    for part in re.split(r"[/／、]|\s+vs\.?\s+", main):
         part = part.strip()
         if part:
             out.add(part)

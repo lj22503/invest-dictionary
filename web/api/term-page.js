@@ -11,7 +11,7 @@
 // 想要便于解析的形态，加 ?format=json，返回 { ok, url, bytes, html }。
 //
 // 字段说明见 _term-render.js 顶部注释。
-import { renderTermPage, validate } from './_term-render.js';
+import { renderTermPage, validate, urlOf } from './_term-render.js';
 
 export const config = { runtime: 'edge' };
 
@@ -53,7 +53,7 @@ export default async function handler(req) {
   if (errs.length) return json({ ok: false, error: '参数不完整', errors: errs }, 400);
 
   const html = renderTermPage(payload);
-  const url = `${SITE}/terms/${encodeURIComponent(String(payload.title).trim())}`;
+  const url = urlOf(payload.title);
 
   if (new URL(req.url).searchParams.get('format') === 'json') {
     return json({ ok: true, url, bytes: new TextEncoder().encode(html).length, html });

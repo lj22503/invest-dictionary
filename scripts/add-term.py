@@ -53,6 +53,17 @@ SITE = "https://dictionary.mangofolio.com"
 
 NUM_CIRCLED = ["①", "②", "③", "④"]
 
+def norm_filename(title):
+    """标题 → 词条文件名（不含 .html）。斜杠一律换成下划线。
+
+    文件系统里「/」是路径分隔符，标题带斜杠（「资产 / 负债」「M0 / M1 / M2」）
+    直接拼文件名会写成子目录，Windows 上更会直接 FileNotFoundError。
+    存量 268 条斜杠词条全部是这个规则，新建必须跟上，否则 slug 与 filename 从此分裂、
+    所有按 slug 拼出来的 URL 都是 404。
+    """
+    return title.strip().replace("/", "_").replace("\\", "_")
+
+
 
 # ---------- md 解析 ----------
 
@@ -274,7 +285,7 @@ def add_term(md_path, chapter, dry=False, force=False):
         raise SystemExit("%s：关联词条在 dictionary.json 里不存在 -> %s" % (rel_path, "、".join(bad)))
 
     html_page = render_page(open(DEFAULT_TPL, encoding="utf-8").read(), spec)
-    html_path = os.path.join(TERMS, "%s.html" % title)
+    html_path = os.path.join(TERMS, "%s.html" % norm_filename(title))
 
     if dry:
         print("  [dry] 将生成 %s（%d 卡，关联 %d 条）"
@@ -299,7 +310,7 @@ def add_term(md_path, chapter, dry=False, force=False):
         "card_titles": [c[0] for c in spec["cards"][:4]],
         "related": spec["related"],
         "next": "",
-        "filename": "%s.html" % title,
+        "filename": "%s.html" % norm_filename(title),
     })
     write_dict(data)
     print("  + %s  id=%s  %s" % (title, entry["id"], chapter))
