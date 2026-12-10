@@ -46,7 +46,7 @@ export const pathOf = (title) => {
   // 索引里没有（新建词条未重建索引）时退回文件名规则
   return `/terms/${encodeURIComponent(String(title).trim().replace(/\//g, '_'))}`;
 };
-const urlOf = (title) => `${SITE}${pathOf(title)}`;
+export const urlOf = (title) => `${SITE}${pathOf(title)}`;
 
 function findTerm(title) {
   if (!title) return null;
