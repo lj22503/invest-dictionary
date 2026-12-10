@@ -70,6 +70,7 @@ def main():
 
     urls = [block(BASE + "/", "weekly", "1.0", mdate(os.path.join(WEB, "index.html"))),
             block(BASE + "/dictionary", "weekly", "0.9", mdate(os.path.join(WEB, "dictionary.html"))),
+            block(BASE + "/cheatsheet", "weekly", "0.9", mdate(os.path.join(WEB, "cheatsheet.html"))),
             block(BASE + "/guide", "monthly", "0.7", mdate(os.path.join(WEB, "guide.html"))),
             block(BASE + "/about", "yearly", "0.5", mdate(os.path.join(WEB, "about.html"))),
             block(BASE + "/privacy", "yearly", "0.2", mdate(os.path.join(WEB, "privacy.html"))),

@@ -30,6 +30,9 @@ STEPS = [
     ("JSON-LD 合法性", "fix-broken-jsonld.py", [], ["--apply"]),
     ("TDK 重写", "fix-term-tdk.py", [], ["--apply"]),
     ("索引同步", "sync_all_entries.py", None, []),
+    ("manifest 计数", "update-manifest-count.py", None, []),
+    ("llms.txt 重建", "generate-llms.py", None, []),
+    ("速查表重建", "build-cheatsheet.py", [], ["--apply"]),
     ("sitemap 重建", "generate-sitemap.py", None, []),
 ]
 

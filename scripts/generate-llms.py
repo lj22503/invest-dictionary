@@ -111,6 +111,8 @@ def main():
     L.append("## 词库与指南")
     L.append("- [全部词条（词库）](%s/dictionary): %d 个词条按篇章全部列出，"
              "支持搜索与章节筛选" % (BASE, n))
+    L.append("- [理财术语速查表](%s/cheatsheet): %d 个词条排成一张表，"
+             "每个一句话，支持即时筛选" % (BASE, n))
     L.append("- [使用指南（8 个场景）](%s/guide): 8 个场景 × 提示词样例 × 对应 Skill，"
              "照抄就能用" % BASE)
     L.append("- [隐私政策](%s/privacy): 信息收集与使用说明" % BASE)

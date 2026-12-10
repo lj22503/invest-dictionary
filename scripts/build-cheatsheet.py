@@ -47,6 +47,10 @@ _cp = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_cp)
 SITE_HEADER = _cp.SITE_HEADER
 SITE_FOOTER = _cp.SITE_FOOTER
+# 当前页在导航里要高亮，跟 /dictionary 的写法一致
+SITE_HEADER = SITE_HEADER.replace(
+    '<a href="/cheatsheet">速查表</a>',
+    '<a href="/cheatsheet" class="is-active" aria-current="page">速查表</a>')
 
 QUOTE_PRE = re.compile(r"^\s*一句话[^：:]{0,8}[：:]\s*")
 MAX_LINE = 62
@@ -105,7 +109,8 @@ CSS = """
 @media (max-width: 680px) {
   .cheat-page .site-nav > a[href="/#daily-hot"],
   .cheat-page .site-nav > a[href="/#skills"],
-  .cheat-page .site-nav > a[href="/#howto"] { display: none; }
+  .cheat-page .site-nav > a[href="/#howto"],
+  .cheat-page .site-nav > a[href="/guide"] { display: none; }
   .cheat-tbl, .cheat-tbl tbody, .cheat-tbl tr, .cheat-tbl td { display: block; width: auto; }
   .cheat-tbl col { display: none; }
   .cheat-tbl tr { padding: 8px 0; border-bottom: 1px dashed var(--mf-colors-border-weak, #ECE5D6); }
@@ -297,4 +302,12 @@ def main():
     nbytes = len(html.encode("utf-8"))
     print("     页面体积 %d 字节（原 %d）" % (nbytes, old))
     if apply:
-        with open(OUT, "w", e
+        with open(OUT, "w", encoding="utf-8", newline="\n") as f:
+            f.write(html)
+        print("     已写入 %s" % OUT)
+    else:
+        print("     加 --apply 落盘")
+
+
+if __name__ == "__main__":
+    main()

@@ -175,10 +175,13 @@ def index_html(order, groups, cards, meta):
     L.append('      <div class="sec-head__main">')
     L.append('        <h2 class="sec-title">%d 个篇章 · 按主题查词</h2>' % len(order))
     L.append('        <p>%d 个词条按主题分成 %d 篇。每篇先列几个入门词，点篇章名看全篇；'
-             '要一次浏览全部，去<a href="/dictionary">完整词库</a>。</p>'
+             '要一次浏览全部，去<a href="/dictionary">完整词库</a>；'
+             '只想扫一遍看个大概，用<a href="/cheatsheet">速查表</a>。</p>'
              % (total, len(order)))
     L.append('      </div>')
-    L.append('      <div class="sec-head__aside"><a href="/dictionary">打开完整词库 →</a></div>')
+    L.append('      <div class="sec-head__aside">'
+             '<a href="/cheatsheet">速查表 →</a> · '
+             '<a href="/dictionary">完整词库 →</a></div>')
     L.append('    </div>')
     L.append('    <div class="chapter-grid">')
     for ci, ch in enumerate(order):
