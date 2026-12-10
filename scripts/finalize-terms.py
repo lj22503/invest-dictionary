@@ -34,6 +34,7 @@ STEPS = [
     ("llms.txt 重建", "generate-llms.py", None, []),
     ("速查表重建", "build-cheatsheet.py", [], ["--apply"]),
     ("sitemap 重建", "generate-sitemap.py", None, []),
+    ("短名 301 同步", "sync-short-redirects.py", [], ["--apply"]),
 ]
 
 

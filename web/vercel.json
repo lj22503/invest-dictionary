@@ -172,6 +172,4066 @@
       "source": "/index.html%2523(.*)",
       "destination": "/dictionary",
       "permanent": true
+    },
+    {
+      "source": "/terms/ADR",
+      "destination": "/terms/ADR（美国存托凭证）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ADR.html",
+      "destination": "/terms/ADR（美国存托凭证）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/AI%E8%8D%90%E8%82%A1",
+      "destination": "/terms/AI荐股 _ 直播荐股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/AI%E8%8D%90%E8%82%A1.html",
+      "destination": "/terms/AI荐股 _ 直播荐股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/A%E7%B1%BB",
+      "destination": "/terms/A类 _ C类基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/A%E7%B1%BB.html",
+      "destination": "/terms/A类 _ C类基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/A%E8%82%A1",
+      "destination": "/terms/A股 _ H股 _ 美股 _ B股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/A%E8%82%A1.html",
+      "destination": "/terms/A股 _ H股 _ 美股 _ B股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/CPO",
+      "destination": "/terms/CPO（共封装光学）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/CPO.html",
+      "destination": "/terms/CPO（共封装光学）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/DCF",
+      "destination": "/terms/DCF（现金流折现估值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/DCF.html",
+      "destination": "/terms/DCF（现金流折现估值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ETF",
+      "destination": "/terms/ETF（交易型开放式指数基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ETF.html",
+      "destination": "/terms/ETF（交易型开放式指数基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ETF%E6%8A%98%E6%BA%A2%E4%BB%B7",
+      "destination": "/terms/ETF折溢价（溢价率与折价率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ETF%E6%8A%98%E6%BA%A2%E4%BB%B7.html",
+      "destination": "/terms/ETF折溢价（溢价率与折价率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FIRE",
+      "destination": "/terms/FIRE（财务独立提前退休）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FIRE.html",
+      "destination": "/terms/FIRE（财务独立提前退休）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FOF",
+      "destination": "/terms/FOF（基金中的基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FOF.html",
+      "destination": "/terms/FOF（基金中的基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FOMO",
+      "destination": "/terms/FOMO（害怕踏空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FOMO.html",
+      "destination": "/terms/FOMO（害怕踏空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FaceTime",
+      "destination": "/terms/FaceTime _ AI换脸诈骗",
+      "permanent": true
+    },
+    {
+      "source": "/terms/FaceTime.html",
+      "destination": "/terms/FaceTime _ AI换脸诈骗",
+      "permanent": true
+    },
+    {
+      "source": "/terms/GDP",
+      "destination": "/terms/GDP（名义GDP vs 实际GDP）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/GDP.html",
+      "destination": "/terms/GDP（名义GDP vs 实际GDP）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/Gas%20%E8%B4%B9",
+      "destination": "/terms/Gas费",
+      "permanent": true
+    },
+    {
+      "source": "/terms/Gas%20%E8%B4%B9.html",
+      "destination": "/terms/Gas费",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ICO",
+      "destination": "/terms/ICO _ IDO _ IEO",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ICO.html",
+      "destination": "/terms/ICO _ IDO _ IEO",
+      "permanent": true
+    },
+    {
+      "source": "/terms/IRR",
+      "destination": "/terms/IRR（内部收益率 _ 分期真实利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/IRR.html",
+      "destination": "/terms/IRR（内部收益率 _ 分期真实利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/KDJ",
+      "destination": "/terms/KDJ _ RSI",
+      "permanent": true
+    },
+    {
+      "source": "/terms/KDJ.html",
+      "destination": "/terms/KDJ _ RSI",
+      "permanent": true
+    },
+    {
+      "source": "/terms/K%E5%9E%8B%E5%88%86%E5%8C%96",
+      "destination": "/terms/K型分化（K型复苏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/K%E5%9E%8B%E5%88%86%E5%8C%96.html",
+      "destination": "/terms/K型分化（K型复苏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/K%E7%BA%BF",
+      "destination": "/terms/K线 _ 蜡烛图",
+      "permanent": true
+    },
+    {
+      "source": "/terms/K%E7%BA%BF.html",
+      "destination": "/terms/K线 _ 蜡烛图",
+      "permanent": true
+    },
+    {
+      "source": "/terms/LOF",
+      "destination": "/terms/LOF（上市开放式基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/LOF.html",
+      "destination": "/terms/LOF（上市开放式基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/LPR",
+      "destination": "/terms/LPR（贷款市场报价利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/LPR.html",
+      "destination": "/terms/LPR（贷款市场报价利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/M0",
+      "destination": "/terms/M0 _ M1 _ M2（货币供应量）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/M0.html",
+      "destination": "/terms/M0 _ M1 _ M2（货币供应量）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/MLCC",
+      "destination": "/terms/MLCC（多层陶瓷电容器）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/MLCC.html",
+      "destination": "/terms/MLCC（多层陶瓷电容器）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/MLF",
+      "destination": "/terms/MLF（中期借贷便利_麻辣粉）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/MLF.html",
+      "destination": "/terms/MLF（中期借贷便利_麻辣粉）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/NFC",
+      "destination": "/terms/NFC _ 刷脸支付",
+      "permanent": true
+    },
+    {
+      "source": "/terms/NFC.html",
+      "destination": "/terms/NFC _ 刷脸支付",
+      "permanent": true
+    },
+    {
+      "source": "/terms/OMO",
+      "destination": "/terms/OMO（公开市场操作 _ 7天逆回购）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/OMO.html",
+      "destination": "/terms/OMO（公开市场操作 _ 7天逆回购）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PMI",
+      "destination": "/terms/PMI（采购经理指数，经济体温计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PMI.html",
+      "destination": "/terms/PMI（采购经理指数，经济体温计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PPI",
+      "destination": "/terms/PPI（工业生产者出厂价格指数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PPI.html",
+      "destination": "/terms/PPI（工业生产者出厂价格指数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PSL",
+      "destination": "/terms/PSL（抵押补充贷款）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/PSL.html",
+      "destination": "/terms/PSL（抵押补充贷款）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/QDII%E5%9F%BA%E9%87%91",
+      "destination": "/terms/QDII基金（投资海外）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/QDII%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/QDII基金（投资海外）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/QFII",
+      "destination": "/terms/QFII _ 外资",
+      "permanent": true
+    },
+    {
+      "source": "/terms/QFII.html",
+      "destination": "/terms/QFII _ 外资",
+      "permanent": true
+    },
+    {
+      "source": "/terms/REITs",
+      "destination": "/terms/REITs（房地产投资信托基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/REITs.html",
+      "destination": "/terms/REITs（房地产投资信托基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ROIC",
+      "destination": "/terms/ROIC（投入资本回报率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ROIC.html",
+      "destination": "/terms/ROIC（投入资本回报率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ST%E8%82%A1",
+      "destination": "/terms/ST股 _ST股（退市风险警示）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/ST%E8%82%A1.html",
+      "destination": "/terms/ST股 _ST股（退市风险警示）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/T%2B0",
+      "destination": "/terms/T+0 _ T+1（何时能卖出）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/T%2B0.html",
+      "destination": "/terms/T+0 _ T+1（何时能卖出）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/Tokenomics",
+      "destination": "/terms/Tokenomics _ 代币经济",
+      "permanent": true
+    },
+    {
+      "source": "/terms/Tokenomics.html",
+      "destination": "/terms/Tokenomics _ 代币经济",
+      "permanent": true
+    },
+    {
+      "source": "/terms/VIX",
+      "destination": "/terms/VIX（恐慌指数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/VIX.html",
+      "destination": "/terms/VIX（恐慌指数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/VaR",
+      "destination": "/terms/VaR（在险价值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/VaR.html",
+      "destination": "/terms/VaR（在险价值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/XIRR",
+      "destination": "/terms/XIRR（不定期现金流的内部收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/XIRR.html",
+      "destination": "/terms/XIRR（不定期现金流的内部收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E2%85%A1%E7%B1%BB%E6%88%B7",
+      "destination": "/terms/Ⅱ类户 _ Ⅲ类户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E2%85%A1%E7%B1%BB%E6%88%B7.html",
+      "destination": "/terms/Ⅱ类户 _ Ⅲ类户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%8A%E8%BD%A6",
+      "destination": "/terms/上车 _ 下车",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%8A%E8%BD%A6.html",
+      "destination": "/terms/上车 _ 下车",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%8D%E8%89%AF%E7%8E%87",
+      "destination": "/terms/不良率 _ 拨备覆盖率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%8D%E8%89%AF%E7%8E%87.html",
+      "destination": "/terms/不良率 _ 拨备覆盖率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%93%E6%88%B7",
+      "destination": "/terms/专户 _ 集合资管",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%93%E6%88%B7.html",
+      "destination": "/terms/专户 _ 集合资管",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%93%E9%A1%B9%E5%80%BA",
+      "destination": "/terms/专项债（地方基建的钱从哪来）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%93%E9%A1%B9%E5%80%BA.html",
+      "destination": "/terms/专项债（地方基建的钱从哪来）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A",
+      "destination": "/terms/业绩预告 _ 业绩快报",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A.html",
+      "destination": "/terms/业绩预告 _ 业绩快报",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%A7%E8%91%AC%E8%B4%B9",
+      "destination": "/terms/丧葬费 _ 抚恤金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%A7%E8%91%AC%E8%B4%B9.html",
+      "destination": "/terms/丧葬费 _ 抚恤金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7",
+      "destination": "/terms/个人养老金账户（抵税新政）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%91%E8%B4%A6%E6%88%B7.html",
+      "destination": "/terms/个人养老金账户（抵税新政）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E4%BA%BA%E8%B4%A6%E6%88%B7%E5%85%BB%E8%80%81%E9%87%91",
+      "destination": "/terms/个人账户养老金（累计制）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E4%BA%BA%E8%B4%A6%E6%88%B7%E5%85%BB%E8%80%81%E9%87%91.html",
+      "destination": "/terms/个人账户养老金（累计制）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E7%A8%8E%E8%B5%B7%E5%BE%81%E7%82%B9",
+      "destination": "/terms/个税起征点（免征额）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E7%A8%8E%E8%B5%B7%E5%BE%81%E7%82%B9.html",
+      "destination": "/terms/个税起征点（免征额）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E8%82%A1",
+      "destination": "/terms/个股 _ ETF _ 股指期权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%AA%E8%82%A1.html",
+      "destination": "/terms/个股 _ ETF _ 股指期权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%BB%E5%8A%9B",
+      "destination": "/terms/主力 _ 庄家（操纵市场）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%BB%E5%8A%9B.html",
+      "destination": "/terms/主力 _ 庄家（操纵市场）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%BB%E6%9D%BF",
+      "destination": "/terms/主板 _ 创业板 _ 科创板 _ 北交所",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%B8%BB%E6%9D%BF.html",
+      "destination": "/terms/主板 _ 创业板 _ 科创板 _ 北交所",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%92%E5%8A%A9%E5%85%BB%E8%80%81",
+      "destination": "/terms/互助养老 _ 抱团养老 _ 候鸟养老",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%92%E5%8A%A9%E5%85%BB%E8%80%81.html",
+      "destination": "/terms/互助养老 _ 抱团养老 _ 候鸟养老",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%92%E6%8D%A2%E4%BE%BF%E5%88%A9",
+      "destination": "/terms/互换便利（SFISF）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%92%E6%8D%A2%E4%BE%BF%E5%88%A9.html",
+      "destination": "/terms/互换便利（SFISF）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%A4%E6%98%93%E6%89%80",
+      "destination": "/terms/交易所（CEX_DEX）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%A4%E6%98%93%E6%89%80.html",
+      "destination": "/terms/交易所（CEX_DEX）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%BA%E5%8F%A3%E7%BA%A2%E5%88%A9",
+      "destination": "/terms/人口红利 _ 工程师红利",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BA%BA%E5%8F%A3%E7%BA%A2%E5%88%A9.html",
+      "destination": "/terms/人口红利 _ 工程师红利",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A3%E8%A1%A8%E6%80%A7%E5%81%8F%E5%B7%AE",
+      "destination": "/terms/代表性偏差（以貌取股）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A3%E8%A1%A8%E6%80%A7%E5%81%8F%E5%B7%AE.html",
+      "destination": "/terms/代表性偏差（以貌取股）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A5%E6%88%BF%E5%85%BB%E8%80%81",
+      "destination": "/terms/以房养老（倒按揭）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A5%E6%88%BF%E5%85%BB%E8%80%81.html",
+      "destination": "/terms/以房养老（倒按揭）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A5%E8%B4%B7%E5%85%BB%E8%B4%B7",
+      "destination": "/terms/以贷养贷（借新还旧的死循环）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%A5%E8%B4%B7%E5%85%BB%E8%B4%B7.html",
+      "destination": "/terms/以贷养贷（借新还旧的死循环）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%B7%E6%A0%BC%E9%94%9A%E7%82%B9",
+      "destination": "/terms/价格锚点 _ 促销套路",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BB%B7%E6%A0%BC%E9%94%9A%E7%82%B9.html",
+      "destination": "/terms/价格锚点 _ 促销套路",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BC%81%E4%B8%9A%E5%80%BA",
+      "destination": "/terms/企业债 _ 公司债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BC%81%E4%B8%9A%E5%80%BA.html",
+      "destination": "/terms/企业债 _ 公司债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BC%81%E4%B8%9A%E5%B9%B4%E9%87%91",
+      "destination": "/terms/企业年金 _ 职业年金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BC%81%E4%B8%9A%E5%B9%B4%E9%87%91.html",
+      "destination": "/terms/企业年金 _ 职业年金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BD%A3%E9%87%91",
+      "destination": "/terms/佣金（手续费 _ 最低5元）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BD%A3%E9%87%91.html",
+      "destination": "/terms/佣金（手续费 _ 最低5元）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E5%8D%95%E5%A4%B1%E6%95%88",
+      "destination": "/terms/保单失效 _ 复效",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E5%8D%95%E5%A4%B1%E6%95%88.html",
+      "destination": "/terms/保单失效 _ 复效",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E5%8D%95%E8%B4%B7%E6%AC%BE",
+      "destination": "/terms/保单贷款 _ 减额交清",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E5%8D%95%E8%B4%B7%E6%AC%BE.html",
+      "destination": "/terms/保单贷款 _ 减额交清",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E8%AF%81%E9%87%91",
+      "destination": "/terms/保证金 _ 维持保证金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E8%AF%81%E9%87%91.html",
+      "destination": "/terms/保证金 _ 维持保证金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%20IRR",
+      "destination": "/terms/保险 IRR（真实收益）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%20IRR.html",
+      "destination": "/terms/保险 IRR（真实收益）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%E5%9B%9B%E5%A4%A7%E4%BB%B6",
+      "destination": "/terms/保险四大件（重疾险 _ 医疗险 _ 定期寿险 _ 意外险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%E5%9B%9B%E5%A4%A7%E4%BB%B6.html",
+      "destination": "/terms/保险四大件（重疾险 _ 医疗险 _ 定期寿险 _ 意外险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%E5%A2%9E%E5%80%BC%E6%9C%8D%E5%8A%A1",
+      "destination": "/terms/保险增值服务（绿通）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%9D%E9%99%A9%E5%A2%9E%E5%80%BC%E6%9C%8D%E5%8A%A1.html",
+      "destination": "/terms/保险增值服务（绿通）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0",
+      "destination": "/terms/信息不对称（凭什么是你先亏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AF%B9%E7%A7%B0.html",
+      "destination": "/terms/信息不对称（凭什么是你先亏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%81%AF%E8%8C%A7%E6%88%BF",
+      "destination": "/terms/信息茧房 _ 回音室",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%81%AF%E8%8C%A7%E6%88%BF.html",
+      "destination": "/terms/信息茧房 _ 回音室",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%89%98",
+      "destination": "/terms/信托（及暴雷风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E6%89%98.html",
+      "destination": "/terms/信托（及暴雷风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%85%8D%E6%81%AF%E6%9C%9F",
+      "destination": "/terms/信用卡免息期（最长_最短）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%85%8D%E6%81%AF%E6%9C%9F.html",
+      "destination": "/terms/信用卡免息期（最长_最短）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%88%86%E6%9C%9F%E6%89%8B%E7%BB%AD%E8%B4%B9",
+      "destination": "/terms/信用卡分期手续费（实际IRR）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E5%88%86%E6%9C%9F%E6%89%8B%E7%BB%AD%E8%B4%B9.html",
+      "destination": "/terms/信用卡分期手续费（实际IRR）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E7%A7%AF%E5%88%86",
+      "destination": "/terms/信用卡积分 _ 返现",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E7%A7%AF%E5%88%86.html",
+      "destination": "/terms/信用卡积分 _ 返现",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E8%B4%A6%E5%8D%95%E6%97%A5",
+      "destination": "/terms/信用卡账单日 _ 还款日",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E5%8D%A1%E8%B4%A6%E5%8D%95%E6%97%A5.html",
+      "destination": "/terms/信用卡账单日 _ 还款日",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E8%AF%84%E5%88%86",
+      "destination": "/terms/信用评分 _ 征信",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E4%BF%A1%E7%94%A8%E8%AF%84%E5%88%86.html",
+      "destination": "/terms/信用评分 _ 征信",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%88%B8",
+      "destination": "/terms/债券（票面利率 _ 到期收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%88%B8.html",
+      "destination": "/terms/债券（票面利率 _ 到期收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%8A%A1%E9%9B%AA%E7%90%83",
+      "destination": "/terms/债务雪球 _ 雪崩还款法",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%8A%A1%E9%9B%AA%E7%90%83.html",
+      "destination": "/terms/债务雪球 _ 雪崩还款法",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%B8%82%E9%9D%9E%E9%93%B6%E5%A4%A7%E9%A2%9D%E8%B5%8E%E5%9B%9E%E4%BA%92%E6%8D%A2%E4%BE%BF%E5%88%A9",
+      "destination": "/terms/债市非银大额赎回互换便利（BNSF）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%80%BA%E5%B8%82%E9%9D%9E%E9%93%B6%E5%A4%A7%E9%A2%9D%E8%B5%8E%E5%9B%9E%E4%BA%92%E6%8D%A2%E4%BE%BF%E5%88%A9.html",
+      "destination": "/terms/债市非银大额赎回互换便利（BNSF）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E4%BA%A4%E6%98%93%E6%89%80",
+      "destination": "/terms/假交易所 _ 搬砖套利骗局",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E4%BA%A4%E6%98%93%E6%89%80.html",
+      "destination": "/terms/假交易所 _ 搬砖套利骗局",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E5%B8%81",
+      "destination": "/terms/假币 _ 假理财 _ 假保单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E5%B8%81.html",
+      "destination": "/terms/假币 _ 假理财 _ 假保单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E7%AA%81%E7%A0%B4",
+      "destination": "/terms/假突破 _ 真突破",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%87%E7%AA%81%E7%A0%B4.html",
+      "destination": "/terms/假突破 _ 真突破",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%9A%E7%A9%BA",
+      "destination": "/terms/做空（沽空_卖空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%81%9A%E7%A9%BA.html",
+      "destination": "/terms/做空（沽空_卖空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%82%A8%E8%93%84%E5%9B%BD%E5%80%BA",
+      "destination": "/terms/储蓄国债（凭证式_电子式）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%82%A8%E8%93%84%E5%9B%BD%E5%80%BA.html",
+      "destination": "/terms/储蓄国债（凭证式_电子式）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%83%E5%AE%87%E5%AE%99",
+      "destination": "/terms/元宇宙 _ Web3",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%83%E5%AE%87%E5%AE%99.html",
+      "destination": "/terms/元宇宙 _ Web3",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%89%E4%BC%8F",
+      "destination": "/terms/光伏（装机超越煤电）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%89%E4%BC%8F.html",
+      "destination": "/terms/光伏（装机超越煤电）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%8D%E8%B5%94%E9%A2%9D",
+      "destination": "/terms/免赔额 _ 等待期 _ 保障期限",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%8D%E8%B5%94%E9%A2%9D.html",
+      "destination": "/terms/免赔额 _ 等待期 _ 保障期限",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B1%E6%9C%89%E4%BA%A7%E6%9D%83%E6%88%BF",
+      "destination": "/terms/共有产权房 _ 保障房",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B1%E6%9C%89%E4%BA%A7%E6%9D%83%E6%88%BF.html",
+      "destination": "/terms/共有产权房 _ 保障房",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B1%E8%AF%86%E6%9C%BA%E5%88%B6",
+      "destination": "/terms/共识机制（PoW _ PoS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B1%E8%AF%86%E6%9C%BA%E5%88%B6.html",
+      "destination": "/terms/共识机制（PoW _ PoS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B3%E7%A8%8E",
+      "destination": "/terms/关税（贸易壁垒）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B3%E7%A8%8E.html",
+      "destination": "/terms/关税（贸易壁垒）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B3%E9%94%AE%E4%BA%BA%E9%A3%8E%E9%99%A9",
+      "destination": "/terms/关键人风险（Key Man Risk）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%B3%E9%94%AE%E4%BA%BA%E9%A3%8E%E9%99%A9.html",
+      "destination": "/terms/关键人风险（Key Man Risk）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%BB%E8%80%81%E7%90%86%E8%B4%A2",
+      "destination": "/terms/养老理财 _ 养老储蓄",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%85%BB%E8%80%81%E7%90%86%E8%B4%A2.html",
+      "destination": "/terms/养老理财 _ 养老储蓄",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%86%8D%E5%B9%B3%E8%A1%A1",
+      "destination": "/terms/再平衡（动态调整仓位）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%86%8D%E5%B9%B3%E8%A1%A1.html",
+      "destination": "/terms/再平衡（动态调整仓位）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%86%92%E5%85%85%E5%85%AC%E6%A3%80%E6%B3%95",
+      "destination": "/terms/冒充公检法 _ 冒充客服",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%86%92%E5%85%85%E5%85%AC%E6%A3%80%E6%B3%95.html",
+      "destination": "/terms/冒充公检法 _ 冒充客服",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E4%BB%B7",
+      "destination": "/terms/净价 _ 全价",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E4%BB%B7.html",
+      "destination": "/terms/净价 _ 全价",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E5%88%A9%E6%B6%A6",
+      "destination": "/terms/净利润（归母净利润）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E5%88%A9%E6%B6%A6.html",
+      "destination": "/terms/净利润（归母净利润）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E8%B5%84%E4%BA%A7%E6%94%B6%E7%9B%8A%E7%8E%87",
+      "destination": "/terms/净资产收益率（ROE，巴菲特最爱的指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%80%E8%B5%84%E4%BA%A7%E6%94%B6%E7%9B%8A%E7%8E%87.html",
+      "destination": "/terms/净资产收益率（ROE，巴菲特最爱的指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%AF%E5%88%A9%E5%85%AC%E5%BC%8F",
+      "destination": "/terms/凯利公式（每次下注多少合适）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%AF%E5%88%A9%E5%85%AC%E5%BC%8F.html",
+      "destination": "/terms/凯利公式（每次下注多少合适）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%BA%E5%8F%A3",
+      "destination": "/terms/出口 _ 进口",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%87%BA%E5%8F%A3.html",
+      "destination": "/terms/出口 _ 进口",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E5%8F%89",
+      "destination": "/terms/分叉 _ 减半",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E5%8F%89.html",
+      "destination": "/terms/分叉 _ 减半",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E6%AD%A7%E8%BD%AC%E4%B8%80%E8%87%B4",
+      "destination": "/terms/分歧转一致 _ 弱转强",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E6%AD%A7%E8%BD%AC%E4%B8%80%E8%87%B4.html",
+      "destination": "/terms/分歧转一致 _ 弱转强",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E7%BA%A2",
+      "destination": "/terms/分红（派息 _ 送股 _ 转增）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%86%E7%BA%A2.html",
+      "destination": "/terms/分红（派息 _ 送股 _ 转增）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%9A%E6%80%A7%E5%85%91%E4%BB%98",
+      "destination": "/terms/刚性兑付（及其被打破）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%9A%E6%80%A7%E5%85%91%E4%BB%98.html",
+      "destination": "/terms/刚性兑付（及其被打破）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%A9%E7%8E%87",
+      "destination": "/terms/利率（基准利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%A9%E7%8E%87.html",
+      "destination": "/terms/利率（基准利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%B7%E6%B5%81%E6%B0%B4",
+      "destination": "/terms/刷流水 _ 跑分",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%88%B7%E6%B5%81%E6%B0%B4.html",
+      "destination": "/terms/刷流水 _ 跑分",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%89%B2%E8%82%89",
+      "destination": "/terms/割肉（亏损卖出）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%89%B2%E8%82%89.html",
+      "destination": "/terms/割肉（亏损卖出）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8A%B3%E5%8A%A1%E6%8A%A5%E9%85%AC",
+      "destination": "/terms/劳务报酬 _ 稿酬",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8A%B3%E5%8A%A1%E6%8A%A5%E9%85%AC.html",
+      "destination": "/terms/劳务报酬 _ 稿酬",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%97%E4%B8%8A%E8%B5%84%E9%87%91",
+      "destination": "/terms/北上资金（沪深港通_聪明钱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%97%E4%B8%8A%E8%B5%84%E9%87%91.html",
+      "destination": "/terms/北上资金（沪深港通_聪明钱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%97%E5%90%91%E8%B5%84%E9%87%91",
+      "destination": "/terms/北向资金 _ 南向资金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%97%E5%90%91%E8%B5%84%E9%87%91.html",
+      "destination": "/terms/北向资金 _ 南向资金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%AE%E4%B9%8F%E6%84%9F",
+      "destination": "/terms/匮乏感 _ 稀缺心态（越穷越短视）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%AE%E4%B9%8F%E6%84%9F.html",
+      "destination": "/terms/匮乏感 _ 稀缺心态（越穷越短视）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D",
+      "destination": "/terms/医保（职工_居民）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D.html",
+      "destination": "/terms/医保（职工_居民）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D%E6%8A%A5%E9%94%80",
+      "destination": "/terms/医保报销（起付线 _ 封顶线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D%E6%8A%A5%E9%94%80.html",
+      "destination": "/terms/医保报销（起付线 _ 封顶线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D%E6%96%AD%E7%BC%B4",
+      "destination": "/terms/医保断缴 _ 补缴",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8C%BB%E4%BF%9D%E6%96%AD%E7%BC%B4.html",
+      "destination": "/terms/医保断缴 _ 补缴",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8D%81%E5%AD%97%E6%98%9F",
+      "destination": "/terms/十字星 _ 长上影 _ 长下影（K线形态读法）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8D%81%E5%AD%97%E6%98%9F.html",
+      "destination": "/terms/十字星 _ 长上影 _ 长下影（K线形态读法）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8D%83%E9%97%AE",
+      "destination": "/terms/千问（Qwen）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8D%83%E9%97%AE.html",
+      "destination": "/terms/千问（Qwen）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%8C%E5%BE%AA%E7%8E%AF",
+      "destination": "/terms/双循环 _ 内循环 _ 外循环",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%8C%E5%BE%AA%E7%8E%AF.html",
+      "destination": "/terms/双循环 _ 内循环 _ 外循环",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%8D%E8%AF%88APP",
+      "destination": "/terms/反诈APP（96110）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%8D%E8%AF%88APP.html",
+      "destination": "/terms/反诈APP（96110）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%91%E7%A5%A8",
+      "destination": "/terms/发票 _ 报销",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%91%E7%A5%A8.html",
+      "destination": "/terms/发票 _ 报销",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%AF%E8%BD%AC%E5%80%BA",
+      "destination": "/terms/可转债（下有保底，上不封顶）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%AF%E8%BD%AC%E5%80%BA.html",
+      "destination": "/terms/可转债（下有保底，上不封顶）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%B0%E7%A7%AF%E7%94%B5%E6%B6%A8%E4%BB%B7",
+      "destination": "/terms/台积电涨价（晶圆代工）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%8F%B0%E7%A7%AF%E7%94%B5%E6%B6%A8%E4%BB%B7.html",
+      "destination": "/terms/台积电涨价（晶圆代工）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%91%98%E5%B7%A5%E6%8C%81%E8%82%A1",
+      "destination": "/terms/员工持股 _ 股权激励",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%91%98%E5%B7%A5%E6%8C%81%E8%82%A1.html",
+      "destination": "/terms/员工持股 _ 股权激励",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%91%A8%E6%9C%9F%E8%82%A1",
+      "destination": "/terms/周期股 _ 防御股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%91%A8%E6%9C%9F%E8%82%A1.html",
+      "destination": "/terms/周期股 _ 防御股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%9E%E6%92%A4%E4%BF%AE%E5%A4%8D%E5%A4%A9%E6%95%B0",
+      "destination": "/terms/回撤修复天数（跌下去多久能回来）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%9E%E6%92%A4%E4%BF%AE%E5%A4%8D%E5%A4%A9%E6%95%B0.html",
+      "destination": "/terms/回撤修复天数（跌下去多久能回来）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%9E%E8%B4%AD",
+      "destination": "/terms/回购（股票回购注销）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%9E%E8%B4%AD.html",
+      "destination": "/terms/回购（股票回购注销）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%A0%E5%AD%90%E6%8A%95%E8%B5%84",
+      "destination": "/terms/因子投资（价值_质量_小市值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%A0%E5%AD%90%E6%8A%95%E8%B5%84.html",
+      "destination": "/terms/因子投资（价值_质量_小市值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BA%E6%94%B6%2B",
+      "destination": "/terms/固收+（稳健型产品）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BA%E6%94%B6%2B.html",
+      "destination": "/terms/固收+（稳健型产品）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BD%E5%80%BA",
+      "destination": "/terms/国债（利率债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BD%E5%80%BA.html",
+      "destination": "/terms/国债（利率债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BD%E5%AE%B6%E9%98%9F",
+      "destination": "/terms/国家队（证金 _ 汇金 _ 社保）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9B%BD%E5%AE%B6%E9%98%9F.html",
+      "destination": "/terms/国家队（证金 _ 汇金 _ 社保）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%86%E5%BC%A7%E5%BA%95",
+      "destination": "/terms/圆弧底（慢牛底部形态）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%86%E5%BC%A7%E5%BA%95.html",
+      "destination": "/terms/圆弧底（慢牛底部形态）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E6%96%B9%E6%83%A0%E6%B0%91%E4%BF%9D",
+      "destination": "/terms/地方惠民保（沪惠保_穗岁康）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E6%96%B9%E6%83%A0%E6%B0%91%E4%BF%9D.html",
+      "destination": "/terms/地方惠民保（沪惠保_穗岁康）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C%E5%80%BA",
+      "destination": "/terms/地方政府债 _ 城投债（信用债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C%E5%80%BA.html",
+      "destination": "/terms/地方政府债 _ 城投债（信用债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E9%87%8F%E5%9C%B0%E4%BB%B7",
+      "destination": "/terms/地量地价（没人买卖的底部）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%B0%E9%87%8F%E5%9C%B0%E4%BB%B7.html",
+      "destination": "/terms/地量地价（没人买卖的底部）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9D%87%E7%BA%BF",
+      "destination": "/terms/均线（MA_金叉死叉）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9D%87%E7%BA%BF.html",
+      "destination": "/terms/均线（MA_金叉死叉）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E7%A1%80%E8%B4%A7%E5%B8%81",
+      "destination": "/terms/基础货币 _ 高能货币",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E7%A1%80%E8%B4%A7%E5%B8%81.html",
+      "destination": "/terms/基础货币 _ 高能货币",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91",
+      "destination": "/terms/基金（公募基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/基金（公募基金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%85%AC%E5%8F%B8",
+      "destination": "/terms/基金公司 _ 托管行 _ 销售机构",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%85%AC%E5%8F%B8.html",
+      "destination": "/terms/基金公司 _ 托管行 _ 销售机构",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%87%80%E5%80%BC",
+      "destination": "/terms/基金净值（单位_累计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%87%80%E5%80%BC.html",
+      "destination": "/terms/基金净值（单位_累计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%8F%91%E8%A1%8C%E8%A7%84%E6%A8%A1",
+      "destination": "/terms/基金发行规模（情绪指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E5%8F%91%E8%A1%8C%E8%A7%84%E6%A8%A1.html",
+      "destination": "/terms/基金发行规模（情绪指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E8%AF%84%E7%BA%A7",
+      "destination": "/terms/基金评级（晨星）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9F%BA%E9%87%91%E8%AF%84%E7%BA%A7.html",
+      "destination": "/terms/基金评级（晨星）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A1%AB%E6%9D%83",
+      "destination": "/terms/填权 _ 贴权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A1%AB%E6%9D%83.html",
+      "destination": "/terms/填权 _ 贴权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%84%E7%BD%AE%E6%95%88%E5%BA%94",
+      "destination": "/terms/处置效应（卖盈持亏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%84%E7%BD%AE%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/处置效应（卖盈持亏）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%8D%E5%88%A9",
+      "destination": "/terms/复利（单利 vs 复利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%8D%E5%88%A9.html",
+      "destination": "/terms/复利（单利 vs 复利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87",
+      "destination": "/terms/夏普比率（性价比：每承担1份风险换多少收益）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87.html",
+      "destination": "/terms/夏普比率（性价比：每承担1份风险换多少收益）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E5%AE%97%E4%BA%A4%E6%98%93",
+      "destination": "/terms/大宗交易（折价_溢价意味着什么）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E5%AE%97%E4%BA%A4%E6%98%93.html",
+      "destination": "/terms/大宗交易（折价_溢价意味着什么）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E7%9B%98%E8%82%A1",
+      "destination": "/terms/大盘股 _ 小盘股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E7%9B%98%E8%82%A1.html",
+      "destination": "/terms/大盘股 _ 小盘股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E8%82%A1%E4%B8%9C",
+      "destination": "/terms/大股东 _ 机构投资者 _ 散户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A7%E8%82%A1%E4%B8%9C.html",
+      "destination": "/terms/大股东 _ 机构投资者 _ 散户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A9%E9%87%8F%E5%A4%A9%E4%BB%B7",
+      "destination": "/terms/天量天价（情绪顶点的信号）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%A9%E9%87%8F%E5%A4%A9%E4%BB%B7.html",
+      "destination": "/terms/天量天价（情绪顶点的信号）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%AE%E8%A1%8C%E5%BE%81%E4%BF%A1",
+      "destination": "/terms/央行征信 _ 百行征信 _ 朴道征信",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%AE%E8%A1%8C%E5%BE%81%E4%BF%A1.html",
+      "destination": "/terms/央行征信 _ 百行征信 _ 朴道征信",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%B4%E8%82%A9%E9%A1%B6",
+      "destination": "/terms/头肩顶 _ 双底 _ W底 _ M头",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A4%B4%E8%82%A9%E9%A1%B6.html",
+      "destination": "/terms/头肩顶 _ 双底 _ W底 _ M头",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%97%E5%88%A9",
+      "destination": "/terms/套利（无风险套利_价差套利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%97%E5%88%A9.html",
+      "destination": "/terms/套利（无风险套利_价差套利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%97%E7%89%A2%E7%9B%98",
+      "destination": "/terms/套牢盘 _ 获利盘 _ 抛压",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%97%E7%89%A2%E7%9B%98.html",
+      "destination": "/terms/套牢盘 _ 获利盘 _ 抛压",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%BD%E6%88%BF%E5%AD%90",
+      "destination": "/terms/好房子（住宅新标准）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A5%BD%E6%88%BF%E5%AD%90.html",
+      "destination": "/terms/好房子（住宅新标准）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A9%9A%E5%89%8D%E8%B4%A2%E4%BA%A7",
+      "destination": "/terms/婚前财产 _ 婚后共同财产",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%A9%9A%E5%89%8D%E8%B4%A2%E4%BA%A7.html",
+      "destination": "/terms/婚前财产 _ 婚后共同财产",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%90%E5%A5%B3%E6%95%99%E8%82%B2",
+      "destination": "/terms/子女教育 _ 继续教育 _ 大病医疗 _ 房贷利息 _ 房租 _ 赡养老人 _ 婴幼儿照护",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%90%E5%A5%B3%E6%95%99%E8%82%B2.html",
+      "destination": "/terms/子女教育 _ 继续教育 _ 大病医疗 _ 房贷利息 _ 房租 _ 赡养老人 _ 婴幼儿照护",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87",
+      "destination": "/terms/存储芯片（内存 _ 闪存）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87.html",
+      "destination": "/terms/存储芯片（内存 _ 闪存）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E6%AC%BE%E4%BF%9D%E9%99%A9",
+      "destination": "/terms/存款保险（50万赔付）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E6%AC%BE%E4%BF%9D%E9%99%A9.html",
+      "destination": "/terms/存款保险（50万赔付）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E8%B4%A7",
+      "destination": "/terms/存货 _ 应收账款",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%98%E8%B4%A7.html",
+      "destination": "/terms/存货 _ 应收账款",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A3%E8%8A%82%E6%80%A7%E5%9B%A0%E7%B4%A0",
+      "destination": "/terms/季节性因素（春节错位 _ 年末效应）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A3%E8%8A%82%E6%80%A7%E5%9B%A0%E7%B4%A0.html",
+      "destination": "/terms/季节性因素（春节错位 _ 年末效应）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E5%BE%84",
+      "destination": "/terms/学习路径（入门→进阶）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E5%BE%84.html",
+      "destination": "/terms/学习路径（入门→进阶）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A6%E5%8C%BA%E6%88%BF",
+      "destination": "/terms/学区房 _ 学位房",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AD%A6%E5%8C%BA%E6%88%BF.html",
+      "destination": "/terms/学区房 _ 学位房",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%9A%E6%8A%95",
+      "destination": "/terms/定投（定期定额投资）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%9A%E6%8A%95.html",
+      "destination": "/terms/定投（定期定额投资）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%A1%E8%AE%A1%E6%84%8F%E8%A7%81",
+      "destination": "/terms/审计意见（非标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%A1%E8%AE%A1%E6%84%8F%E8%A7%81.html",
+      "destination": "/terms/审计意见（非标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%B6%E5%BA%AD%E9%A2%84%E7%AE%97",
+      "destination": "/terms/家庭预算（50_30_20）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AE%B6%E5%BA%AD%E9%A2%84%E7%AE%97.html",
+      "destination": "/terms/家庭预算（50_30_20）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AF%BC%E5%B8%88",
+      "destination": "/terms/导师 _ 托",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%AF%BC%E5%B8%88.html",
+      "destination": "/terms/导师 _ 托",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B1%B1%E9%A1%B6",
+      "destination": "/terms/山顶 _ 半山腰（高位黑话）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B1%B1%E9%A1%B6.html",
+      "destination": "/terms/山顶 _ 半山腰（高位黑话）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B7%A5%E8%B5%84%E5%A2%9E%E9%80%9F",
+      "destination": "/terms/工资增速 _ 居民收入",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B7%A5%E8%B5%84%E5%A2%9E%E9%80%9F.html",
+      "destination": "/terms/工资增速 _ 居民收入",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B7%A6%E4%BE%A7%E4%BA%A4%E6%98%93",
+      "destination": "/terms/左侧交易 _ 右侧交易",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B7%A6%E4%BE%A7%E4%BA%A4%E6%98%93.html",
+      "destination": "/terms/左侧交易 _ 右侧交易",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E4%BB%B7%E5%8D%95%20vs%20%E9%99%90%E4%BB%B7%E5%8D%95",
+      "destination": "/terms/市价单 vs 限价单（滑点是什么）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E4%BB%B7%E5%8D%95%20vs%20%E9%99%90%E4%BB%B7%E5%8D%95.html",
+      "destination": "/terms/市价单 vs 限价单（滑点是什么）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%80%BC",
+      "destination": "/terms/市值 _ 总市值",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%80%BC.html",
+      "destination": "/terms/市值 _ 总市值",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%87%80%E7%8E%87",
+      "destination": "/terms/市净率（PB）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%87%80%E7%8E%87.html",
+      "destination": "/terms/市净率（PB）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%8D%A0%E7%8E%87",
+      "destination": "/terms/市占率 _ 渗透率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%8D%A0%E7%8E%87.html",
+      "destination": "/terms/市占率 _ 渗透率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%9C%BA%E5%B9%BF%E5%BA%A6",
+      "destination": "/terms/市场广度（涨跌家数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E5%9C%BA%E5%B9%BF%E5%BA%A6.html",
+      "destination": "/terms/市场广度（涨跌家数）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E7%9B%88%E7%8E%87",
+      "destination": "/terms/市盈率（PE _ 滚动PE _ 静态PE）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E7%9B%88%E7%8E%87.html",
+      "destination": "/terms/市盈率（PE _ 滚动PE _ 静态PE）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E9%94%80%E7%8E%87",
+      "destination": "/terms/市销率（PS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%82%E9%94%80%E7%8E%87.html",
+      "destination": "/terms/市销率（PS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%8C%E8%85%8A%E5%AD%97%E6%AF%8D",
+      "destination": "/terms/希腊字母（Delta_Gamma_Theta_Vega）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B8%8C%E8%85%8A%E5%AD%97%E6%AF%8D.html",
+      "destination": "/terms/希腊字母（Delta_Gamma_Theta_Vega）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B3%E4%BB%93%E7%BA%BF",
+      "destination": "/terms/平仓线 _ 警戒线",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B3%E4%BB%93%E7%BA%BF.html",
+      "destination": "/terms/平仓线 _ 警戒线",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E5%8C%96%E6%94%B6%E7%9B%8A%E7%8E%87",
+      "destination": "/terms/年化收益率（及年化复合收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E5%8C%96%E6%94%B6%E7%9B%8A%E7%8E%87.html",
+      "destination": "/terms/年化收益率（及年化复合收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E5%8C%96%E6%B3%A2%E5%8A%A8%E7%8E%87",
+      "destination": "/terms/年化波动率（标准差）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E5%8C%96%E6%B3%A2%E5%8A%A8%E7%8E%87.html",
+      "destination": "/terms/年化波动率（标准差）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E8%B4%B9",
+      "destination": "/terms/年费 _ 睡眠卡",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%B9%B4%E8%B4%B9.html",
+      "destination": "/terms/年费 _ 睡眠卡",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BA%93%E5%AD%98%E5%91%A8%E6%9C%9F",
+      "destination": "/terms/库存周期（基钦周期）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BA%93%E5%AD%98%E5%91%A8%E6%9C%9F.html",
+      "destination": "/terms/库存周期（基钦周期）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BA%9E%E6%B0%8F%E9%AA%97%E5%B1%80",
+      "destination": "/terms/庞氏骗局（借新还旧）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BA%9E%E6%B0%8F%E9%AA%97%E5%B1%80.html",
+      "destination": "/terms/庞氏骗局（借新还旧）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BB%B6%E8%BF%9F%E6%BB%A1%E8%B6%B3",
+      "destination": "/terms/延迟满足（棉花糖实验）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BB%B6%E8%BF%9F%E6%BB%A1%E8%B6%B3.html",
+      "destination": "/terms/延迟满足（棉花糖实验）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BB%BA%E4%BB%93",
+      "destination": "/terms/建仓 _ 加仓 _ 减仓 _ 调仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BB%BA%E4%BB%93.html",
+      "destination": "/terms/建仓 _ 加仓 _ 减仓 _ 调仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BC%80%E6%88%B7",
+      "destination": "/terms/开户 _ 销户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BC%80%E6%88%B7.html",
+      "destination": "/terms/开户 _ 销户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%92%E5%9B%A0%E5%81%8F%E5%B7%AE",
+      "destination": "/terms/归因偏差 _ 自利偏差",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%92%E5%9B%A0%E5%81%8F%E5%B7%AE.html",
+      "destination": "/terms/归因偏差 _ 自利偏差",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%A9%E7%A4%BC",
+      "destination": "/terms/彩礼 _ 婚嫁金规划",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%A9%E7%A4%BC.html",
+      "destination": "/terms/彩礼 _ 婚嫁金规划",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%B1%E5%93%8D%E5%8A%9B%E5%85%AD%E5%A4%A7%E5%8E%9F%E5%88%99",
+      "destination": "/terms/影响力六大原则（互惠 _ 承诺 _ 社会认同 _ 权威 _ 喜好 _ 稀缺）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%BD%B1%E5%93%8D%E5%8A%9B%E5%85%AD%E5%A4%A7%E5%8E%9F%E5%88%99.html",
+      "destination": "/terms/影响力六大原则（互惠 _ 承诺 _ 社会认同 _ 权威 _ 喜好 _ 稀缺）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%83%85%E7%BB%AA%E4%BB%B7%E5%80%BC",
+      "destination": "/terms/情绪价值 _ 悦己消费",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%83%85%E7%BB%AA%E4%BB%B7%E5%80%BC.html",
+      "destination": "/terms/情绪价值 _ 悦己消费",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%85%A2%E7%89%9B",
+      "destination": "/terms/慢牛 _ 快牛 _ 疯牛",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%85%A2%E7%89%9B.html",
+      "destination": "/terms/慢牛 _ 快牛 _ 疯牛",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%87%92%E4%BA%BA%E7%BB%8F%E6%B5%8E",
+      "destination": "/terms/懒人经济 _ 单身经济 _ 银发经济 _ 她经济 _ 宠物经济 _ 谷子经济",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%87%92%E4%BA%BA%E7%BB%8F%E6%B5%8E.html",
+      "destination": "/terms/懒人经济 _ 单身经济 _ 银发经济 _ 她经济 _ 宠物经济 _ 谷子经济",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E4%BA%A4%E9%87%8F",
+      "destination": "/terms/成交量（缩量 _ 放量）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E4%BA%A4%E9%87%8F.html",
+      "destination": "/terms/成交量（缩量 _ 放量）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E9%95%BF%E6%8A%95%E8%B5%84",
+      "destination": "/terms/成长投资（买的是明天的故事）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E9%95%BF%E6%8A%95%E8%B5%84.html",
+      "destination": "/terms/成长投资（买的是明天的故事）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E9%95%BF%E8%82%A1",
+      "destination": "/terms/成长股 _ 价值股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%90%E9%95%BF%E8%82%A1.html",
+      "destination": "/terms/成长股 _ 价值股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E4%BA%A7%E4%BA%A4%E6%98%93%E7%A8%8E%E8%B4%B9",
+      "destination": "/terms/房产交易税费（契税_增值税_个税）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E4%BA%A7%E4%BA%A4%E6%98%93%E7%A8%8E%E8%B4%B9.html",
+      "destination": "/terms/房产交易税费（契税_增值税_个税）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E4%BA%A7%E7%A8%8E",
+      "destination": "/terms/房产税（持有环节的税）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E4%BA%A7%E7%A8%8E.html",
+      "destination": "/terms/房产税（持有环节的税）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E8%B4%B7",
+      "destination": "/terms/房贷（商贷 _ 公积金 _ 组合贷）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E8%B4%B7.html",
+      "destination": "/terms/房贷（商贷 _ 公积金 _ 组合贷）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E8%B4%B7%E5%88%A9%E7%8E%87",
+      "destination": "/terms/房贷利率 _ 首付比例",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%88%BF%E8%B4%B7%E5%88%A9%E7%8E%87.html",
+      "destination": "/terms/房贷利率 _ 首付比例",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%89%93%E6%9D%BF",
+      "destination": "/terms/打板 _ 连板 _ 炸板 _ 天地板",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%89%93%E6%9D%BF.html",
+      "destination": "/terms/打板 _ 连板 _ 炸板 _ 天地板",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%89%AB%E7%A0%81%E6%94%AF%E4%BB%98",
+      "destination": "/terms/扫码支付 _ 免密支付 _ 快捷支付",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%89%AB%E7%A0%81%E6%94%AF%E4%BB%98.html",
+      "destination": "/terms/扫码支付 _ 免密支付 _ 快捷支付",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%84%E5%BA%95",
+      "destination": "/terms/抄底（接飞刀）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%84%E5%BA%95.html",
+      "destination": "/terms/抄底（接飞刀）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%95%E8%B5%84%E4%BD%93%E7%B3%BB",
+      "destination": "/terms/投资体系 _ 交易体系",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%95%E8%B5%84%E4%BD%93%E7%B3%BB.html",
+      "destination": "/terms/投资体系 _ 交易体系",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%9A%E5%85%BB%E6%AF%94",
+      "destination": "/terms/抚养比 _ 赡养率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8A%9A%E5%85%BB%E6%AF%94.html",
+      "destination": "/terms/抚养比 _ 赡养率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8B%89%E9%AB%98",
+      "destination": "/terms/拉高 _ 砸盘 _ 护盘 _ 洗盘",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8B%89%E9%AB%98.html",
+      "destination": "/terms/拉高 _ 砸盘 _ 护盘 _ 洗盘",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8C%A4%E5%85%91",
+      "destination": "/terms/挤兑（银行挤兑）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8C%A4%E5%85%91.html",
+      "destination": "/terms/挤兑（银行挤兑）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8D%9F%E5%A4%B1%E5%8E%8C%E6%81%B6",
+      "destination": "/terms/损失厌恶（亏1块的痛 _ 赚1块的乐）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8D%9F%E5%A4%B1%E5%8E%8C%E6%81%B6.html",
+      "destination": "/terms/损失厌恶（亏1块的痛 _ 赚1块的乐）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8D%A2%E6%89%8B%E7%8E%87",
+      "destination": "/terms/换手率（活跃度指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8D%A2%E6%89%8B%E7%8E%87.html",
+      "destination": "/terms/换手率（活跃度指标）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8E%A5%E7%9B%98%E4%BE%A0",
+      "destination": "/terms/接盘侠（高位接盘）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8E%A5%E7%9B%98%E4%BE%A0.html",
+      "destination": "/terms/接盘侠（高位接盘）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8F%90%E5%89%8D%E8%BF%98%E8%B4%B7",
+      "destination": "/terms/提前还贷（违约金 _ 划算吗）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%8F%90%E5%89%8D%E8%BF%98%E8%B4%B7.html",
+      "destination": "/terms/提前还贷（违约金 _ 划算吗）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%91%98%E5%B8%BD",
+      "destination": "/terms/摘帽 _ 戴帽",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%91%98%E5%B8%BD.html",
+      "destination": "/terms/摘帽 _ 戴帽",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%92%A4%E5%8D%95",
+      "destination": "/terms/撤单 _ 废单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%92%A4%E5%8D%95.html",
+      "destination": "/terms/撤单 _ 废单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%AF%E4%BB%98%E9%99%90%E9%A2%9D",
+      "destination": "/terms/支付限额 _ 大额转账",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%AF%E4%BB%98%E9%99%90%E9%A2%9D.html",
+      "destination": "/terms/支付限额 _ 大额转账",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%AF%E6%92%91%E4%BD%8D",
+      "destination": "/terms/支撑位 _ 压力位",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%AF%E6%92%91%E4%BD%8D.html",
+      "destination": "/terms/支撑位 _ 压力位",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%B6%E5%85%A5%E6%94%AF%E5%87%BA%E8%A1%A8",
+      "destination": "/terms/收入支出表（现金流表）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%B6%E5%85%A5%E6%94%AF%E5%87%BA%E8%A1%A8.html",
+      "destination": "/terms/收入支出表（现金流表）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BE%E9%87%8F",
+      "destination": "/terms/放量 _ 缩量",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BE%E9%87%8F.html",
+      "destination": "/terms/放量 _ 缩量",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BE%E9%87%8F%E4%B8%8A%E6%B6%A8",
+      "destination": "/terms/放量上涨 _ 缩量下跌",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BE%E9%87%8F%E4%B8%8A%E6%B6%A8.html",
+      "destination": "/terms/放量上涨 _ 缩量下跌",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BF%E7%AD%96%E5%BA%95",
+      "destination": "/terms/政策底 _ 市场底（双底）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%94%BF%E7%AD%96%E5%BA%95.html",
+      "destination": "/terms/政策底 _ 市场底（双底）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%99%E8%82%B2%E9%87%91",
+      "destination": "/terms/教育金（规划）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%99%E8%82%B2%E9%87%91.html",
+      "destination": "/terms/教育金（规划）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%99%E8%82%B2%E9%87%91%E4%BF%9D%E9%99%A9",
+      "destination": "/terms/教育金保险 _ 婚嫁金保险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%99%E8%82%B2%E9%87%91%E4%BF%9D%E9%99%A9.html",
+      "destination": "/terms/教育金保险 _ 婚嫁金保险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%B0%E5%AD%97%E8%97%8F%E5%93%81",
+      "destination": "/terms/数字藏品 _ 数交所",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%B0%E5%AD%97%E8%97%8F%E5%93%81.html",
+      "destination": "/terms/数字藏品 _ 数交所",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83",
+      "destination": "/terms/数据中心（IDC）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.html",
+      "destination": "/terms/数据中心（IDC）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%96%AD%E4%BE%9B",
+      "destination": "/terms/断供（及法拍房）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%96%AD%E4%BE%9B.html",
+      "destination": "/terms/断供（及法拍房）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%96%B0%E8%82%A1",
+      "destination": "/terms/新股（IPO _ 打新）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%96%B0%E8%82%A1.html",
+      "destination": "/terms/新股（IPO _ 打新）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%85%E6%B8%B8%E9%99%A9",
+      "destination": "/terms/旅游险 _ 航延险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%85%E6%B8%B8%E9%99%A9.html",
+      "destination": "/terms/旅游险 _ 航延险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%A0%E9%A3%8E%E9%99%A9%E5%88%A9%E7%8E%87",
+      "destination": "/terms/无风险利率（十年期国债收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%A0%E9%A3%8E%E9%99%A9%E5%88%A9%E7%8E%87.html",
+      "destination": "/terms/无风险利率（十年期国债收益率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%A5%E5%8E%86%E6%95%88%E5%BA%94",
+      "destination": "/terms/日历效应（春节 _ 年末）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%A5%E5%8E%86%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/日历效应（春节 _ 年末）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%B6%E9%97%B4%E5%81%8F%E5%A5%BD",
+      "destination": "/terms/时间偏好 _ 双曲贴现",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%97%B6%E9%97%B4%E5%81%8F%E5%A5%BD.html",
+      "destination": "/terms/时间偏好 _ 双曲贴现",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%99%BA%E8%83%BD%E5%AE%9A%E6%8A%95",
+      "destination": "/terms/智能定投 _ 估值定投",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%99%BA%E8%83%BD%E5%AE%9A%E6%8A%95.html",
+      "destination": "/terms/智能定投 _ 估值定投",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%80%E4%BD%8E%E8%BF%98%E6%AC%BE%E9%A2%9D",
+      "destination": "/terms/最低还款额（及其利息陷阱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%80%E4%BD%8E%E8%BF%98%E6%AC%BE%E9%A2%9D.html",
+      "destination": "/terms/最低还款额（及其利息陷阱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4",
+      "destination": "/terms/最大回撤（跌得最深的一次）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4.html",
+      "destination": "/terms/最大回撤（跌得最深的一次）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%8C%87%E5%8D%87%E8%B4%B4%E6%B0%B4",
+      "destination": "/terms/期指升贴水 _ 基差",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%8C%87%E5%8D%87%E8%B4%B4%E6%B0%B4.html",
+      "destination": "/terms/期指升贴水 _ 基差",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83",
+      "destination": "/terms/期权（看涨期权 _ 看跌期权）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83.html",
+      "destination": "/terms/期权（看涨期权 _ 看跌期权）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83%E5%88%B0%E6%9C%9F%E6%97%A5",
+      "destination": "/terms/期权到期日 _ 行权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83%E5%88%B0%E6%9C%9F%E6%97%A5.html",
+      "destination": "/terms/期权到期日 _ 行权",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83%E5%AE%9A%E4%BB%B7",
+      "destination": "/terms/期权定价 _ Black-Scholes",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E6%9D%83%E5%AE%9A%E4%BB%B7.html",
+      "destination": "/terms/期权定价 _ Black-Scholes",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E7%8E%B0%E5%A5%97%E5%88%A9",
+      "destination": "/terms/期现套利 _ 跨期套利 _ 蝶式套利",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E7%8E%B0%E5%A5%97%E5%88%A9.html",
+      "destination": "/terms/期现套利 _ 跨期套利 _ 蝶式套利",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E8%B4%A7",
+      "destination": "/terms/期货（股指期货_商品期货）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9C%9F%E8%B4%A7.html",
+      "destination": "/terms/期货（股指期货_商品期货）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E4%BC%B0%E5%80%BC",
+      "destination": "/terms/杀估值 _ 杀业绩 _ 杀逻辑",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E4%BC%B0%E5%80%BC.html",
+      "destination": "/terms/杀估值 _ 杀业绩 _ 杀逻辑",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E7%86%9F",
+      "destination": "/terms/杀熟（熟人推荐最危险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E7%86%9F.html",
+      "destination": "/terms/杀熟（熟人推荐最危险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E7%8C%AA%E7%9B%98",
+      "destination": "/terms/杀猪盘（情感+投资诈骗）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%80%E7%8C%AA%E7%9B%98.html",
+      "destination": "/terms/杀猪盘（情感+投资诈骗）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%83%E8%AF%81",
+      "destination": "/terms/权证（港股常见）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%9D%83%E8%AF%81.html",
+      "destination": "/terms/权证（港股常见）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A0%87%E6%99%AE500",
+      "destination": "/terms/标普500 _ 纳斯达克 _ 道琼斯",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A0%87%E6%99%AE500.html",
+      "destination": "/terms/标普500 _ 纳斯达克 _ 道琼斯",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A1%86%E6%9E%B6%E6%95%88%E5%BA%94",
+      "destination": "/terms/框架效应（换个说法，换个决定）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A1%86%E6%9E%B6%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/框架效应（换个说法，换个决定）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A3%98%E8%BD%AE%E6%95%88%E5%BA%94",
+      "destination": "/terms/棘轮效应（由俭入奢易）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%A3%98%E8%BD%AE%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/棘轮效应（由俭入奢易）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AD%A2%E6%8D%9F",
+      "destination": "/terms/止损（止损线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AD%A2%E6%8D%9F.html",
+      "destination": "/terms/止损（止损线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AD%A2%E7%9B%88",
+      "destination": "/terms/止盈（止盈线 _ 分批止盈）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AD%A2%E7%9B%88.html",
+      "destination": "/terms/止盈（止盈线 _ 分批止盈）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%8D%E5%AD%90%E5%9F%BA%E9%87%91",
+      "destination": "/terms/母子基金 _ 伞形基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%8D%E5%AD%90%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/母子基金 _ 伞形基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%8F%E8%82%A1%E6%94%B6%E7%9B%8A",
+      "destination": "/terms/每股收益（EPS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%8F%E8%82%A1%E6%94%B6%E7%9B%8A.html",
+      "destination": "/terms/每股收益（EPS）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%94%E7%89%B9%E5%B8%81ETF",
+      "destination": "/terms/比特币ETF（现货_期货）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%94%E7%89%B9%E5%B8%81ETF.html",
+      "destination": "/terms/比特币ETF（现货_期货）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%9B%E5%88%A9%E7%8E%87",
+      "destination": "/terms/毛利率 _ 净利率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%AF%9B%E5%88%A9%E7%8E%87.html",
+      "destination": "/terms/毛利率 _ 净利率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B1%87%E7%8E%87",
+      "destination": "/terms/汇率（人民币升值_贬值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B1%87%E7%8E%87.html",
+      "destination": "/terms/汇率（人民币升值_贬值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B2%AA%E8%82%A1%E9%80%9A",
+      "destination": "/terms/沪股通 _ 深股通（北向资金通道）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B2%AA%E8%82%A1%E9%80%9A.html",
+      "destination": "/terms/沪股通 _ 深股通（北向资金通道）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B2%B9%E4%BB%B7",
+      "destination": "/terms/油价（原油价格）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B2%B9%E4%BB%B7.html",
+      "destination": "/terms/油价（原油价格）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B4%97%E9%92%B1",
+      "destination": "/terms/洗钱 _ 帮信罪",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B4%97%E9%92%B1.html",
+      "destination": "/terms/洗钱 _ 帮信罪",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B5%81%E5%8A%A8%E6%AF%94%E7%8E%87",
+      "destination": "/terms/流动比率 _ 速动比率（短期偿债能力）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B5%81%E5%8A%A8%E6%AF%94%E7%8E%87.html",
+      "destination": "/terms/流动比率 _ 速动比率（短期偿债能力）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E6%81%AF%E9%9D%A2",
+      "destination": "/terms/消息面 _ 政策面 _ 资金面 _ 情绪面",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E6%81%AF%E9%9D%A2.html",
+      "destination": "/terms/消息面 _ 政策面 _ 资金面 _ 情绪面",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E8%B4%B9%E9%87%91%E8%9E%8D%E5%85%AC%E5%8F%B8",
+      "destination": "/terms/消费金融公司（微粒贷_招联_捷信）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E8%B4%B9%E9%87%91%E8%9E%8D%E5%85%AC%E5%8F%B8.html",
+      "destination": "/terms/消费金融公司（微粒贷_招联_捷信）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%A8%E5%81%9C%E6%9D%BF",
+      "destination": "/terms/涨停板 _ 跌停板",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%A8%E5%81%9C%E6%9D%BF.html",
+      "destination": "/terms/涨停板 _ 跌停板",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B7%B1V",
+      "destination": "/terms/深V _ 反弹 _ 反转 _ 企稳",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B7%B1V.html",
+      "destination": "/terms/深V _ 反弹 _ 反转 _ 企稳",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B7%B7%E5%B8%81%E5%99%A8",
+      "destination": "/terms/混币器 _ 暗网风险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B7%B7%E5%B8%81%E5%99%A8.html",
+      "destination": "/terms/混币器 _ 暗网风险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B8%AF%E5%8F%A3%E8%B4%B9",
+      "destination": "/terms/港口费（船舶港口费）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B8%AF%E5%8F%A3%E8%B4%B9.html",
+      "destination": "/terms/港口费（船舶港口费）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B8%B8%E8%B5%84",
+      "destination": "/terms/游资（热钱 _ 短线资金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B8%B8%E8%B5%84.html",
+      "destination": "/terms/游资（热钱 _ 短线资金）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%BB%A1%E4%BA%8C%E5%94%AF%E4%B8%80",
+      "destination": "/terms/满二唯一 _ 满五唯一",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%BB%A1%E4%BA%8C%E5%94%AF%E4%B8%80.html",
+      "destination": "/terms/满二唯一 _ 满五唯一",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%BB%A1%E4%BB%93",
+      "destination": "/terms/满仓 _ 清仓 _ 半仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%BB%A1%E4%BB%93.html",
+      "destination": "/terms/满仓 _ 清仓 _ 半仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%82%B9%E5%BF%83%E5%80%BA",
+      "destination": "/terms/点心债 _ 美元债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%82%B9%E5%BF%83%E5%80%BA.html",
+      "destination": "/terms/点心债 _ 美元债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%88%86%E4%BB%93",
+      "destination": "/terms/爆仓 _ 穿仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%88%86%E4%BB%93.html",
+      "destination": "/terms/爆仓 _ 穿仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%9B%E5%B8%82",
+      "destination": "/terms/牛市 _ 熊市 _ 震荡市",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%9B%E5%B8%82.html",
+      "destination": "/terms/牛市 _ 熊市 _ 震荡市",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%A9%E4%B8%9A%E8%B4%B9",
+      "destination": "/terms/物业费 _ 维修基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%A9%E4%B8%9A%E8%B4%B9.html",
+      "destination": "/terms/物业费 _ 维修基金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%B9%E5%88%AB%E6%8F%90%E6%AC%BE%E6%9D%83",
+      "destination": "/terms/特别提款权SDR",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%89%B9%E5%88%AB%E6%8F%90%E6%AC%BE%E6%9D%83.html",
+      "destination": "/terms/特别提款权SDR",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8A%B9%E8%B1%AB%E6%9C%9F",
+      "destination": "/terms/犹豫期 _ 宽限期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8A%B9%E8%B1%AB%E6%9C%9F.html",
+      "destination": "/terms/犹豫期 _ 宽限期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8B%84%E5%BE%B7%E7%BD%97%E6%95%88%E5%BA%94",
+      "destination": "/terms/狄德罗效应 _ 鸟笼效应",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8B%84%E5%BE%B7%E7%BD%97%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/狄德罗效应 _ 鸟笼效应",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8E%B0%E9%87%91%E4%BB%B7%E5%80%BC",
+      "destination": "/terms/现金价值（退保能拿回多少）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%8E%B0%E9%87%91%E4%BB%B7%E5%80%BC.html",
+      "destination": "/terms/现金价值（退保能拿回多少）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%94%A8%E7%94%B5%E9%87%8F",
+      "destination": "/terms/用电量 _ 铁路货运量（克强指数三大件）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%94%A8%E7%94%B5%E9%87%8F.html",
+      "destination": "/terms/用电量 _ 铁路货运量（克强指数三大件）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%94%B3%E8%B4%AD",
+      "destination": "/terms/申购 _ 认购",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%94%B3%E8%B4%AD.html",
+      "destination": "/terms/申购 _ 认购",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%99%BD%E6%88%B7",
+      "destination": "/terms/白户 _ 花户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%99%BD%E6%88%B7.html",
+      "destination": "/terms/白户 _ 花户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%99%BD%E9%93%B6",
+      "destination": "/terms/白银 _ 铂金 _ 钯金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%99%BD%E9%93%B6.html",
+      "destination": "/terms/白银 _ 铂金 _ 钯金",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%98%E5%8F%A3",
+      "destination": "/terms/盘口 _ 五档",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%98%E5%8F%A3.html",
+      "destination": "/terms/盘口 _ 五档",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%AE%E6%A0%87%E6%97%A5%E6%9C%9F",
+      "destination": "/terms/目标日期 _ 目标风险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%AE%E6%A0%87%E6%97%A5%E6%9C%9F.html",
+      "destination": "/terms/目标日期 _ 目标风险",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%B8%E5%85%B3%E6%80%A7%E7%B3%BB%E6%95%B0",
+      "destination": "/terms/相关性系数（资产同涨同跌还是跷跷板）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9B%B8%E5%85%B3%E6%80%A7%E7%B3%BB%E6%95%B0.html",
+      "destination": "/terms/相关性系数（资产同涨同跌还是跷跷板）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9F%AD%E8%9E%8D",
+      "destination": "/terms/短融 _ 超短融",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9F%AD%E8%9E%8D.html",
+      "destination": "/terms/短融 _ 超短融",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9F%BF%E9%9A%BE",
+      "destination": "/terms/矿难 _ 显卡价格",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%9F%BF%E9%9A%BE.html",
+      "destination": "/terms/矿难 _ 显卡价格",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A1%AE%E8%AE%A4%E5%81%8F%E8%AF%AF",
+      "destination": "/terms/确认偏误（只看自己想看的）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A1%AE%E8%AE%A4%E5%81%8F%E8%AF%AF.html",
+      "destination": "/terms/确认偏误（只看自己想看的）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E5%85%BB%E8%80%81%E9%87%91",
+      "destination": "/terms/社保养老金（现收现付制）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E5%85%BB%E8%80%81%E9%87%91.html",
+      "destination": "/terms/社保养老金（现收现付制）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E5%8D%A1",
+      "destination": "/terms/社保卡 _ 医保码",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E5%8D%A1.html",
+      "destination": "/terms/社保卡 _ 医保码",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E6%96%AD%E7%BC%B4%E5%BD%B1%E5%93%8D",
+      "destination": "/terms/社保断缴影响（买房_摇号）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E6%96%AD%E7%BC%B4%E5%BD%B1%E5%93%8D.html",
+      "destination": "/terms/社保断缴影响（买房_摇号）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%9F%BA%E6%95%B0",
+      "destination": "/terms/社保缴费基数 _ 缴费比例",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E4%BF%9D%E7%BC%B4%E8%B4%B9%E5%9F%BA%E6%95%B0.html",
+      "destination": "/terms/社保缴费基数 _ 缴费比例",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E8%9E%8D",
+      "destination": "/terms/社融（社会融资规模）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E8%9E%8D.html",
+      "destination": "/terms/社融（社会融资规模）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E9%9B%B6",
+      "destination": "/terms/社零（社会消费品零售总额）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A4%BE%E9%9B%B6.html",
+      "destination": "/terms/社零（社会消费品零售总额）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A6%80%E8%B5%8B%E6%95%88%E5%BA%94",
+      "destination": "/terms/禀赋效应（我的东西更值钱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A6%80%E8%B5%8B%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/禀赋效应（我的东西更值钱）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81",
+      "destination": "/terms/离岸人民币 _ 在岸人民币",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A6%BB%E5%B2%B8%E4%BA%BA%E6%B0%91%E5%B8%81.html",
+      "destination": "/terms/离岸人民币 _ 在岸人民币",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%81%E5%8B%9F%E8%82%A1%E6%9D%83%E5%9F%BA%E9%87%91",
+      "destination": "/terms/私募股权基金（PE_VC，高风险高门槛）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%81%E5%8B%9F%E8%82%A1%E6%9D%83%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/私募股权基金（PE_VC，高风险高门槛）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%81%E9%92%A5",
+      "destination": "/terms/私钥 _ 助记词",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%81%E9%92%A5.html",
+      "destination": "/terms/私钥 _ 助记词",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%91%E5%88%9B%E9%97%A8%E6%A7%9B",
+      "destination": "/terms/科创门槛（50万_2年）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A7%91%E5%88%9B%E9%97%A8%E6%A7%9B.html",
+      "destination": "/terms/科创门槛（50万_2年）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A8%B3%E5%AE%9A%E5%B8%81",
+      "destination": "/terms/稳定币（USDT_USDC）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%A8%B3%E5%AE%9A%E5%B8%81.html",
+      "destination": "/terms/稳定币（USDT_USDC）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98",
+      "destination": "/terms/第三方支付（微信支付 _ 支付宝）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98.html",
+      "destination": "/terms/第三方支付（微信支付 _ 支付宝）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%89%E5%BE%85%E6%9C%9F",
+      "destination": "/terms/等待期 _ 观察期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%89%E5%BE%85%E6%9C%9F.html",
+      "destination": "/terms/等待期 _ 观察期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%89%E9%A2%9D%E6%9C%AC%E9%87%91%20vs%20%E7%AD%89%E9%A2%9D%E6%9C%AC%E6%81%AF",
+      "destination": "/terms/等额本金 vs 等额本息（提前还贷选哪个）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%89%E9%A2%9D%E6%9C%AC%E9%87%91%20vs%20%E7%AD%89%E9%A2%9D%E6%9C%AC%E6%81%AF.html",
+      "destination": "/terms/等额本金 vs 等额本息（提前还贷选哪个）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%96%E7%95%A5%E6%8C%87%E6%95%B0",
+      "destination": "/terms/策略指数 _ Smart Beta",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AD%96%E7%95%A5%E6%8C%87%E6%95%B0.html",
+      "destination": "/terms/策略指数 _ Smart Beta",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AE%B1%E4%BD%93",
+      "destination": "/terms/箱体 _ 通道",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%AE%B1%E4%BD%93.html",
+      "destination": "/terms/箱体 _ 通道",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%B2%AE%E4%BB%B7",
+      "destination": "/terms/粮价（全球食品价格）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%B2%AE%E4%BB%B7.html",
+      "destination": "/terms/粮价（全球食品价格）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%B4%AF%E8%BF%9B%E7%A8%8E%E7%8E%87",
+      "destination": "/terms/累进税率 _ 速算扣除数",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%B4%AF%E8%BF%9B%E7%A8%8E%E7%8E%87.html",
+      "destination": "/terms/累进税率 _ 速算扣除数",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BA%AA%E5%BF%B5%E5%B8%81",
+      "destination": "/terms/纪念币 _ 收藏品",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BA%AA%E5%BF%B5%E5%B8%81.html",
+      "destination": "/terms/纪念币 _ 收藏品",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E5%B8%B8%E9%A1%B9%E7%9B%AE",
+      "destination": "/terms/经常项目 _ 资本项目",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E5%B8%B8%E9%A1%B9%E7%9B%AE.html",
+      "destination": "/terms/经常项目 _ 资本项目",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E6%B5%8E%E5%91%A8%E6%9C%9F",
+      "destination": "/terms/经济周期（复苏 _ 繁荣 _ 衰退 _ 萧条）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E6%B5%8E%E5%91%A8%E6%9C%9F.html",
+      "destination": "/terms/经济周期（复苏 _ 繁荣 _ 衰退 _ 萧条）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E8%90%A5%E7%8E%B0%E9%87%91%E6%B5%81",
+      "destination": "/terms/经营现金流（比净利润更真实）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E8%90%A5%E7%8E%B0%E9%87%91%E6%B5%81.html",
+      "destination": "/terms/经营现金流（比净利润更真实）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E8%90%A5%E8%B4%B7",
+      "destination": "/terms/经营贷 _ 消费贷（及违规挪用风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BB%8F%E8%90%A5%E8%B4%B7.html",
+      "destination": "/terms/经营贷 _ 消费贷（及违规挪用风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BC%A9%E8%A1%A8",
+      "destination": "/terms/缩表（美联储缩表）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BC%A9%E8%A1%A8.html",
+      "destination": "/terms/缩表（美联储缩表）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BD%91%E7%AD%BE",
+      "destination": "/terms/网签 _ 过户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BD%91%E7%AD%BE.html",
+      "destination": "/terms/网签 _ 过户",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8A%E7%BE%A4%E6%95%88%E5%BA%94",
+      "destination": "/terms/羊群效应（跟风）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8A%E7%BE%A4%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/羊群效应（跟风）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8E%E5%85%83%E9%9C%B8%E6%9D%83",
+      "destination": "/terms/美元霸权 _ 去美元化",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8E%E5%85%83%E9%9C%B8%E6%9D%83.html",
+      "destination": "/terms/美元霸权 _ 去美元化",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8E%E8%81%94%E5%82%A8%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81",
+      "destination": "/terms/美联储会议纪要（FOMC Minutes）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E7%BE%8E%E8%81%94%E5%82%A8%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.html",
+      "destination": "/terms/美联储会议纪要（FOMC Minutes）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%80%81%E7%A0%B4%E5%B0%8F",
+      "destination": "/terms/老破小 _ 次新房 _ 笋盘",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%80%81%E7%A0%B4%E5%B0%8F.html",
+      "destination": "/terms/老破小 _ 次新房 _ 笋盘",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E5%80%BA%E6%80%A7%E4%BB%B7%E6%AF%94",
+      "destination": "/terms/股债性价比（ERP）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E5%80%BA%E6%80%A7%E4%BB%B7%E6%AF%94.html",
+      "destination": "/terms/股债性价比（ERP）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E6%9C%AC",
+      "destination": "/terms/股本 _ 流通盘（流通市值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E6%9C%AC.html",
+      "destination": "/terms/股本 _ 流通盘（流通市值）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E7%A5%A8",
+      "destination": "/terms/股票（普通股 _ 优先股）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%82%A1%E7%A5%A8.html",
+      "destination": "/terms/股票（普通股 _ 优先股）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%83%9C%E7%8E%87",
+      "destination": "/terms/胜率 _ 赔率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%83%9C%E7%8E%87.html",
+      "destination": "/terms/胜率 _ 赔率",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%83%BD%E5%8A%9B%E5%9C%88",
+      "destination": "/terms/能力圈（只投你懂的东西）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%83%BD%E5%8A%9B%E5%9C%88.html",
+      "destination": "/terms/能力圈（只投你懂的东西）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8A%B1%E5%91%97",
+      "destination": "/terms/花呗 _ 借呗 _ 白条",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8A%B1%E5%91%97.html",
+      "destination": "/terms/花呗 _ 借呗 _ 白条",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+      "destination": "/terms/英伟达（AI芯片巨头）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8B%B1%E4%BC%9F%E8%BE%BE.html",
+      "destination": "/terms/英伟达（AI芯片巨头）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8C%85%E6%8C%87%E6%95%B0",
+      "destination": "/terms/茅指数 _ 宁组合",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8C%85%E6%8C%87%E6%95%B0.html",
+      "destination": "/terms/茅指数 _ 宁组合",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8D%90%E8%82%A1%E7%BE%A4",
+      "destination": "/terms/荐股群 _ 喊单带单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%8D%90%E8%82%A1%E7%BE%A4.html",
+      "destination": "/terms/荐股群 _ 喊单带单",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%90%A5%E6%94%B6",
+      "destination": "/terms/营收（营业收入）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%90%A5%E6%94%B6.html",
+      "destination": "/terms/营收（营业收入）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%93%9D%E7%AD%B9%E8%82%A1",
+      "destination": "/terms/蓝筹股 _ 白马股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%93%9D%E7%AD%B9%E8%82%A1.html",
+      "destination": "/terms/蓝筹股 _ 白马股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%8D%E8%B5%84",
+      "destination": "/terms/融资 _ 融券（加杠杆和做空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%8D%E8%B5%84.html",
+      "destination": "/terms/融资 _ 融券（加杠杆和做空）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%8D%E8%B5%84%E4%BD%99%E9%A2%9D",
+      "destination": "/terms/融资余额 _ 融券余量（市场情绪温度计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%8D%E8%B5%84%E4%BD%99%E9%A2%9D.html",
+      "destination": "/terms/融资余额 _ 融券余量（市场情绪温度计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "destination": "/terms/螺纹钢 _ 铁矿石",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%9E%BA%E7%BA%B9%E9%92%A2.html",
+      "destination": "/terms/螺纹钢 _ 铁矿石",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A2%AB%E5%8A%A8%E6%94%B6%E5%85%A5",
+      "destination": "/terms/被动收入（睡后收入）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A2%AB%E5%8A%A8%E6%94%B6%E5%85%A5.html",
+      "destination": "/terms/被动收入（睡后收入）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A2%AB%E5%A5%97",
+      "destination": "/terms/被套（套牢）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A2%AB%E5%A5%97.html",
+      "destination": "/terms/被套（套牢）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A7%84%E6%A8%A1%E6%95%88%E5%BA%94",
+      "destination": "/terms/规模效应 _ 网络效应 _ 转换成本",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%A7%84%E6%A8%A1%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/规模效应 _ 网络效应 _ 转换成本",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%AF%81%E5%88%B8%E7%A7%81%E5%8B%9F",
+      "destination": "/terms/证券私募（阳光私募）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%AF%81%E5%88%B8%E7%A7%81%E5%8B%9F.html",
+      "destination": "/terms/证券私募（阳光私募）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%AF%B1%E5%A4%9A",
+      "destination": "/terms/诱多 _ 诱空",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%AF%B1%E5%A4%9A.html",
+      "destination": "/terms/诱多 _ 诱空",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%9F%E5%80%BA",
+      "destination": "/terms/负债（良性负债 vs 恶性负债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%9F%E5%80%BA.html",
+      "destination": "/terms/负债（良性负债 vs 恶性负债）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%9F%E5%80%BA%E7%8E%87",
+      "destination": "/terms/负债率（资产负债率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%9F%E5%80%BA%E7%8E%87.html",
+      "destination": "/terms/负债率（资产负债率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1",
+      "destination": "/terms/财务自由（4%法则）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E5%8A%A1%E8%87%AA%E7%94%B1.html",
+      "destination": "/terms/财务自由（4%法则）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E6%8A%A5",
+      "destination": "/terms/财报（季报 _ 业绩报告）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E6%8A%A5.html",
+      "destination": "/terms/财报（季报 _ 业绩报告）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E6%94%BF%E8%B5%A4%E5%AD%97",
+      "destination": "/terms/财政赤字 _ 赤字率（3%警戒线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A2%E6%94%BF%E8%B5%A4%E5%AD%97.html",
+      "destination": "/terms/财政赤字 _ 赤字率（3%警戒线）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A6%E5%8D%95%E6%97%A5",
+      "destination": "/terms/账单日 _ 还款日 _ 免息期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A6%E5%8D%95%E6%97%A5.html",
+      "destination": "/terms/账单日 _ 还款日 _ 免息期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F",
+      "destination": "/terms/货币供应量（M0_ M1_ M2）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F.html",
+      "destination": "/terms/货币供应量（M0_ M1_ M2）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E5%9F%BA%E9%87%91",
+      "destination": "/terms/货币基金（余额宝_零钱通）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/货币基金（余额宝_零钱通）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E5%B9%BB%E8%A7%89",
+      "destination": "/terms/货币幻觉（名义 vs 实际）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%A7%E5%B8%81%E5%B9%BB%E8%A7%89.html",
+      "destination": "/terms/货币幻觉（名义 vs 实际）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%AA%E5%A9%AA%20vs%20%E6%81%90%E6%83%A7",
+      "destination": "/terms/贪婪 vs 恐惧（市场两大驱动力）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%AA%E5%A9%AA%20vs%20%E6%81%90%E6%83%A7.html",
+      "destination": "/terms/贪婪 vs 恐惧（市场两大驱动力）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0",
+      "destination": "/terms/贵州茅台（增收不增利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0.html",
+      "destination": "/terms/贵州茅台（增收不增利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%B9%E5%89%8D",
+      "destination": "/terms/费前 _ 费后收益",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B4%B9%E5%89%8D.html",
+      "destination": "/terms/费前 _ 费后收益",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%E8%B4%9F%E5%80%BA%E7%8E%87",
+      "destination": "/terms/资产负债率（公司负债水平）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%E8%B4%9F%E5%80%BA%E7%8E%87.html",
+      "destination": "/terms/资产负债率（公司负债水平）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%E9%85%8D%E7%BD%AE",
+      "destination": "/terms/资产配置（核心-卫星策略）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E4%BA%A7%E9%85%8D%E7%BD%AE.html",
+      "destination": "/terms/资产配置（核心-卫星策略）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E9%87%91%E7%9B%98",
+      "destination": "/terms/资金盘（传销式理财）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%84%E9%87%91%E7%9B%98.html",
+      "destination": "/terms/资金盘（传销式理财）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%8E%E5%9B%9E%E8%A7%84%E5%88%99",
+      "destination": "/terms/赎回规则（T+N）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%8E%E5%9B%9E%E8%A7%84%E5%88%99.html",
+      "destination": "/terms/赎回规则（T+N）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%9B%E9%81%93",
+      "destination": "/terms/赛道 _ 景气度",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B5%9B%E9%81%93.html",
+      "destination": "/terms/赛道 _ 景气度",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%85%E5%82%A8%E7%8E%87",
+      "destination": "/terms/超储率（超额准备金率，资金面温度计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%85%E5%82%A8%E7%8E%87.html",
+      "destination": "/terms/超储率（超额准备金率，资金面温度计）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%85%E9%A2%9D%E6%94%B6%E7%9B%8A",
+      "destination": "/terms/超额收益（跑赢基准的部分）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%85%E9%A2%9D%E6%94%B6%E7%9B%8A.html",
+      "destination": "/terms/超额收益（跑赢基准的部分）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%8B%E5%8A%BF%E7%BA%BF",
+      "destination": "/terms/趋势线 _ 颈线",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B6%8B%E5%8A%BF%E7%BA%BF.html",
+      "destination": "/terms/趋势线 _ 颈线",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B7%9F%E5%8D%95%E8%BD%AF%E4%BB%B6",
+      "destination": "/terms/跟单软件 _ EA",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B7%9F%E5%8D%95%E8%BD%AF%E4%BB%B6.html",
+      "destination": "/terms/跟单软件 _ EA",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B8%8F%E7%A9%BA",
+      "destination": "/terms/踏空（看着涨没买）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%B8%8F%E7%A9%BA.html",
+      "destination": "/terms/踏空（看着涨没买）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%A6%E8%B4%B7",
+      "destination": "/terms/车贷 _ 装修贷",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%A6%E8%B4%B7.html",
+      "destination": "/terms/车贷 _ 装修贷",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%A6%E9%99%A9",
+      "destination": "/terms/车险（交强险 _ 商业险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%A6%E9%99%A9.html",
+      "destination": "/terms/车险（交强险 _ 商业险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AC%E5%80%BA%E4%B8%8B%E4%BF%AE",
+      "destination": "/terms/转债下修 _ 回售",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AC%E5%80%BA%E4%B8%8B%E4%BF%AE.html",
+      "destination": "/terms/转债下修 _ 回售",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AE%E5%8A%A8",
+      "destination": "/terms/轮动 _ 高低切",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AE%E5%8A%A8.html",
+      "destination": "/terms/轮动 _ 高低切",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AF%E7%9D%80%E9%99%86",
+      "destination": "/terms/软着陆 _ 硬着陆",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%AF%E7%9D%80%E9%99%86.html",
+      "destination": "/terms/软着陆 _ 硬着陆",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%BB%E4%BB%93",
+      "destination": "/terms/轻仓 _ 重仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BD%BB%E4%BB%93.html",
+      "destination": "/terms/轻仓 _ 重仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1",
+      "destination": "/terms/过度自信（频繁交易）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1.html",
+      "destination": "/terms/过度自信（频繁交易）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%B7%E4%BD%A0%E5%9F%BA%E9%87%91",
+      "destination": "/terms/迷你基金（5000万成立门槛）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%B7%E4%BD%A0%E5%9F%BA%E9%87%91.html",
+      "destination": "/terms/迷你基金（5000万成立门槛）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%80%E7%A8%8E",
+      "destination": "/terms/退税 _ 补税",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%80%E7%A8%8E.html",
+      "destination": "/terms/退税 _ 补税",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%86%E5%90%91%E6%80%9D%E7%BB%B4",
+      "destination": "/terms/逆向思维（别人恐惧我贪婪）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%86%E5%90%91%E6%80%9D%E7%BB%B4.html",
+      "destination": "/terms/逆向思维（别人恐惧我贪婪）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%9A%E8%83%80%E4%BA%A4%E6%98%93",
+      "destination": "/terms/通胀交易 _ 复苏交易",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%9A%E8%83%80%E4%BA%A4%E6%98%93.html",
+      "destination": "/terms/通胀交易 _ 复苏交易",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%BE%E6%9C%9F",
+      "destination": "/terms/逾期 _ 连三累六",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%80%BE%E6%9C%9F.html",
+      "destination": "/terms/逾期 _ 连三累六",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%81%97%E4%BA%A7%E7%A8%8E",
+      "destination": "/terms/遗产税（国内暂无，富人会考虑）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%81%97%E4%BA%A7%E7%A8%8E.html",
+      "destination": "/terms/遗产税（国内暂无，富人会考虑）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%81%97%E5%98%B1",
+      "destination": "/terms/遗嘱 _ 遗赠",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%81%97%E5%98%B1.html",
+      "destination": "/terms/遗嘱 _ 遗赠",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%85%8D%E5%94%AE",
+      "destination": "/terms/配售（新股配售）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%85%8D%E5%94%AE.html",
+      "destination": "/terms/配售（新股配售）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%8D%E7%96%BE%E9%99%A9%E4%BF%9D%E9%A2%9D",
+      "destination": "/terms/重疾险保额（30万_50万）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%8D%E7%96%BE%E9%99%A9%E4%BF%9D%E9%A2%9D.html",
+      "destination": "/terms/重疾险保额（30万_50万）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%8F%E5%8C%96%E5%AE%BD%E6%9D%BE",
+      "destination": "/terms/量化宽松（QE _ 放水）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%8F%E5%8C%96%E5%AE%BD%E6%9D%BE.html",
+      "destination": "/terms/量化宽松（QE _ 放水）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E5%AD%97%E5%A1%94%E5%8A%A0%E4%BB%93",
+      "destination": "/terms/金字塔加仓 _ 倒金字塔加仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E5%AD%97%E5%A1%94%E5%8A%A0%E4%BB%93.html",
+      "destination": "/terms/金字塔加仓 _ 倒金字塔加仓",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E6%9C%AC%E4%BD%8D",
+      "destination": "/terms/金本位 _ 布雷顿森林体系",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E6%9C%AC%E4%BD%8D.html",
+      "destination": "/terms/金本位 _ 布雷顿森林体系",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E8%9E%8D%E5%80%BA",
+      "destination": "/terms/金融债 _ 政策性金融债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%87%91%E8%9E%8D%E5%80%BA.html",
+      "destination": "/terms/金融债 _ 政策性金融债",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%92%B1%E5%8C%85",
+      "destination": "/terms/钱包（冷_热）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%92%B1%E5%8C%85.html",
+      "destination": "/terms/钱包（冷_热）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%92%B1%E8%8D%92",
+      "destination": "/terms/钱荒 _ 流动性紧张",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%92%B1%E8%8D%92.html",
+      "destination": "/terms/钱荒 _ 流动性紧张",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%9C%E4%BB%B7",
+      "destination": "/terms/铜价（铜博士）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%9C%E4%BB%B7.html",
+      "destination": "/terms/铜价（铜博士）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%B6%E8%81%94",
+      "destination": "/terms/银联 _ 网联",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%B6%E8%81%94.html",
+      "destination": "/terms/银联 _ 网联",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%B6%E8%A1%8C%E7%90%86%E8%B4%A2",
+      "destination": "/terms/银行理财（净值型 _ 预期收益型）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%93%B6%E8%A1%8C%E7%90%86%E8%B4%A2.html",
+      "destination": "/terms/银行理财（净值型 _ 预期收益型）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%94%9A%E5%AE%9A%E6%95%88%E5%BA%94",
+      "destination": "/terms/锚定效应（被成本价“焊死”）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%94%9A%E5%AE%9A%E6%95%88%E5%BA%94.html",
+      "destination": "/terms/锚定效应（被成本价“焊死”）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E5%91%A8%E6%9C%9F",
+      "destination": "/terms/长周期 _ 短周期（康波 vs 基钦）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E5%91%A8%E6%9C%9F.html",
+      "destination": "/terms/长周期 _ 短周期（康波 vs 基钦）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E6%9C%9F%E4%B8%BB%E4%B9%89",
+      "destination": "/terms/长期主义（用时间换复利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E6%9C%9F%E4%B8%BB%E4%B9%89.html",
+      "destination": "/terms/长期主义（用时间换复利）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E7%A7%9F%E5%85%AC%E5%AF%93",
+      "destination": "/terms/长租公寓 _ 租金贷",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%95%BF%E7%A7%9F%E5%85%AC%E5%AF%93.html",
+      "destination": "/terms/长租公寓 _ 租金贷",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%97%A8%E8%AF%8A%E7%BB%9F%E7%AD%B9",
+      "destination": "/terms/门诊统筹 _ 住院报销",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%97%A8%E8%AF%8A%E7%BB%9F%E7%AD%B9.html",
+      "destination": "/terms/门诊统筹 _ 住院报销",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%98%B4%E8%B7%8C",
+      "destination": "/terms/阴跌 _ 急跌",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%98%B4%E8%B7%8C.html",
+      "destination": "/terms/阴跌 _ 急跌",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%98%BF%E5%B0%94%E6%B3%95",
+      "destination": "/terms/阿尔法（α） vs 贝塔（β）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%98%BF%E5%B0%94%E6%B3%95.html",
+      "destination": "/terms/阿尔法（α） vs 贝塔（β）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%90%E8%B4%AD",
+      "destination": "/terms/限购 _ 限贷 _ 限售",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%90%E8%B4%AD.html",
+      "destination": "/terms/限购 _ 限贷 _ 限售",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%A4%E6%9D%83",
+      "destination": "/terms/除权 _ 除息",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%A4%E6%9D%83.html",
+      "destination": "/terms/除权 _ 除息",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%A9%E8%B5%84",
+      "destination": "/terms/险资 _ 社保入市",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%99%A9%E8%B5%84.html",
+      "destination": "/terms/险资 _ 社保入市",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%86%E5%90%88%E7%AB%9E%E4%BB%B7%20vs%20%E8%BF%9E%E7%BB%AD%E7%AB%9E%E4%BB%B7",
+      "destination": "/terms/集合竞价 vs 连续竞价（开盘价_收盘价怎么来的）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%86%E5%90%88%E7%AB%9E%E4%BB%B7%20vs%20%E8%BF%9E%E7%BB%AD%E7%AB%9E%E4%BB%B7.html",
+      "destination": "/terms/集合竞价 vs 连续竞价（开盘价_收盘价怎么来的）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF",
+      "destination": "/terms/集成电路（半导体）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF.html",
+      "destination": "/terms/集成电路（半导体）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%B6%E9%92%B1%E9%80%9A",
+      "destination": "/terms/零钱通 _ 余额宝（货币基金包装）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9B%B6%E9%92%B1%E9%80%9A.html",
+      "destination": "/terms/零钱通 _ 余额宝（货币基金包装）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9D%9E%E6%B3%95%E9%9B%86%E8%B5%84",
+      "destination": "/terms/非法集资（高息揽储）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9D%9E%E6%B3%95%E9%9B%86%E8%B5%84.html",
+      "destination": "/terms/非法集资（高息揽储）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9D%A2%E5%AD%90%E6%B6%88%E8%B4%B9",
+      "destination": "/terms/面子消费（社交货币）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9D%A2%E5%AD%90%E6%B6%88%E8%B4%B9.html",
+      "destination": "/terms/面子消费（社交货币）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9F%AD%E8%8F%9C",
+      "destination": "/terms/韭菜（反复被收割的散户）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%9F%AD%E8%8F%9C.html",
+      "destination": "/terms/韭菜（反复被收割的散户）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A1%BA%E5%91%A8%E6%9C%9F",
+      "destination": "/terms/顺周期 _ 逆周期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A1%BA%E5%91%A8%E6%9C%9F.html",
+      "destination": "/terms/顺周期 _ 逆周期",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%84%E6%94%B6%E6%AC%BE",
+      "destination": "/terms/预收款 _ 合同负债（未来收入的蓄水池）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%84%E6%94%B6%E6%AC%BE.html",
+      "destination": "/terms/预收款 _ 合同负债（未来收入的蓄水池）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%86%E5%85%88%E6%8C%87%E6%A0%87",
+      "destination": "/terms/领先指标 _ 同步指标 _ 滞后指标",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%86%E5%85%88%E6%8C%87%E6%A0%87.html",
+      "destination": "/terms/领先指标 _ 同步指标 _ 滞后指标",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%98%E6%9D%90%E8%82%A1",
+      "destination": "/terms/题材股 _ 概念股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%98%E6%9D%90%E8%82%A1.html",
+      "destination": "/terms/题材股 _ 概念股",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%8E%E9%99%A9",
+      "destination": "/terms/风险（系统性风险 vs 非系统性风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%8E%E9%99%A9.html",
+      "destination": "/terms/风险（系统性风险 vs 非系统性风险）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%8E%E9%99%A9%E7%AD%89%E7%BA%A7",
+      "destination": "/terms/风险等级（R1-R5）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%8E%E9%99%A9%E7%AD%89%E7%BA%A7.html",
+      "destination": "/terms/风险等级（R1-R5）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%9F%E5%93%81%E4%BB%B7%E6%A0%BC",
+      "destination": "/terms/食品价格 _ 菜篮子",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A3%9F%E5%93%81%E4%BB%B7%E6%A0%BC.html",
+      "destination": "/terms/食品价格 _ 菜篮子",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%AB%98%E5%88%A9%E8%B4%B7",
+      "destination": "/terms/高利贷（年利率超过法定上限）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%AB%98%E5%88%A9%E8%B4%B7.html",
+      "destination": "/terms/高利贷（年利率超过法定上限）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%B9%B0%E6%B4%BE",
+      "destination": "/terms/鹰派 _ 鸽派",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%B9%B0%E6%B4%BE.html",
+      "destination": "/terms/鹰派 _ 鸽派",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%84%E9%87%91",
+      "destination": "/terms/黄金（避险资产）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%84%E9%87%91.html",
+      "destination": "/terms/黄金（避险资产）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%84%E9%87%91%E5%88%86%E5%89%B2",
+      "destination": "/terms/黄金分割 _ 斐波那契",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%84%E9%87%91%E5%88%86%E5%89%B2.html",
+      "destination": "/terms/黄金分割 _ 斐波那契",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%98%E8%AE%A4%E9%80%89%E9%A1%B9",
+      "destination": "/terms/默认选项 _ 助推",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BB%98%E8%AE%A4%E9%80%89%E9%A1%B9.html",
+      "destination": "/terms/默认选项 _ 助推",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BE%99%E8%99%8E%E6%A6%9C",
+      "destination": "/terms/龙虎榜（游资与机构席位）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%BE%99%E8%99%8E%E6%A6%9C.html",
+      "destination": "/terms/龙虎榜（游资与机构席位）",
+      "permanent": true
     }
   ],
   "headers": [
