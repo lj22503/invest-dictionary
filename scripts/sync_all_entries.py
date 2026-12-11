@@ -127,7 +127,7 @@ def main():
         for e in new_entries
     ) + "\n];"
     new_html = html[: m.start()] + new_text + html[m.end():]
-    with open(INDEX, "w", encoding="utf-8") as f:
+    with open(INDEX, "w", encoding="utf-8", newline="\n") as f:
         f.write(new_html)
 
     print(f"同步完成：dictionary.json {len(djson)} 条 -> ALL_ENTRIES {len(new_entries)} 条")
@@ -151,18 +151,24 @@ def sync_counts(n):
     """
     patterns = [
         r"\d{3,4}(?= 个理财词条)",
+        r"\d{3,4}(?= 个词条)",
         r"\d{3,4}(?= 个中文投资术语)",
         r"\d{3,4}(?= 个词条已全量同步)",
     ]
     changed = 0
-    with open(INDEX, encoding="utf-8") as f:
-        html = f.read()
-    for p in patterns:
-        html, k = re.subn(p, str(n), html)
-        changed += k
-    if changed:
-        with open(INDEX, "w", encoding="utf-8") as f:
-            f.write(html)
+    # 2026-12-11：原来只扫首页，词库页的「1175 个理财词条」停在旧数，
+    # check-consistency 第 12 项因此长期 FAIL。两页一起扫。
+    for fp in (INDEX, DICT):
+        with open(fp, encoding="utf-8") as f:
+            html = f.read()
+        local = 0
+        for p in patterns:
+            html, k = re.subn(p, str(n), html)
+            local += k
+        if local:
+            with open(fp, "w", encoding="utf-8", newline="\n") as f:
+                f.write(html)
+        changed += local
     print(f"词条数文案同步：{changed} 处 -> {n}")
 
 
@@ -219,7 +225,7 @@ def sync_dictionary_page(djson):
 
     os.makedirs(TEMP, exist_ok=True)
     shutil.copy2(DICT, os.path.join(TEMP, "dictionary.html.bak"))
-    with open(DICT, "w", encoding="utf-8") as f:
+    with open(DICT, "w", encoding="utf-8", newline="\n") as f:
         f.write(new_html)
     print(f"dictionary.html 同步：{len(out)} 条（补 {len(added)} 条）{'、'.join(added) if added else ''}")
 

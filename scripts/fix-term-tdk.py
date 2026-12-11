@@ -247,9 +247,27 @@ def load_chapters():
     return out
 
 
+def load_desc_overrides():
+    """dictionary.json 里人工写的 description（可选字段）。
+
+    2026-12-11：18 条词条的 meta 描述是故事开头或半句话（最短 29 字），
+    机器从正文首段挑句子挑到的还是故事，只能人工写。写在这里，
+    收尾流水线每次都优先用它，避免下一次 commit 把人写的冲掉。
+    """
+    with open(os.path.join(ROOT, "web", "dictionary.json"), encoding="utf-8") as f:
+        data = json.load(f)
+    out = {}
+    for e in data:
+        v = (e.get("description") or "").strip()
+        if v:
+            out[e["filename"][:-5]] = v
+    return out
+
+
 def main():
     apply = "--apply" in sys.argv
     chapter_map = load_chapters()
+    desc_overrides = load_desc_overrides()
     rows, changed, skipped, kept = [], 0, [], 0
     HOMOGENEOUS = ("小白也能看懂的理财术语解读", "小白也能看懂的理财术语解释", "说人话的理财术语解读")
     for path in sorted(glob.glob(os.path.join(TERMS, "*.html"))):
@@ -279,7 +297,7 @@ def main():
             if hook:
                 break
         title = make_title(term, hook)
-        desc = make_desc(term, paras, chapter)
+        desc = desc_overrides.get(name) or make_desc(term, paras, chapter)
 
         old_t = strip_tags(re.search(r"<title>(.*?)</title>", h, re.S).group(1))
         old_d = htmllib.unescape(

@@ -50,3 +50,6 @@ web/_existing_slugs.txt
 
 # 上架打包产物
 dist/
+
+# 一次性备份（2026-12-11 把 516 个 *.bak 从 web/ 挪出来）：22MB，不进仓库
+_archive/

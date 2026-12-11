@@ -12,3 +12,8 @@ web/terms/*.html text eol=lf
 *.json text eol=lf
 web/*.html text eol=lf
 web/js/*.js text eol=lf
+
+# sitemap / llms 也是 LF：它们是生成产物，Windows 上默认写入会变 CRLF，
+# 每次重建都报「LF will be replaced by CRLF」并产生假 diff。
+web/sitemap.xml text eol=lf
+web/llms.txt text eol=lf

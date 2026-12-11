@@ -1,6 +1,6 @@
 # 投资词典 Invest Dictionary
 
-> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1175 个词条。
+> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1177 个词条。
 > 网址：https://dictionary.mangofolio.com
 
 ## 首页
@@ -25,7 +25,7 @@
 
     curl -s https://dictionary.mangofolio.com/api/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 
-## 词条（共 1175 条）
+## 词条（共 1177 条）
 - [货币](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E5%B8%81): 你手里攥着的100块
 - [信用](https://dictionary.mangofolio.com/terms/%E4%BF%A1%E7%94%A8): 全世界最贵的三个字
 - [M0 / M1 / M2（货币供应量）](https://dictionary.mangofolio.com/terms/M0%20_%20M1%20_%20M2%EF%BC%88%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F%EF%BC%89): 你家三个钱包，就是央行的小抄
@@ -1201,10 +1201,12 @@
 - [液冷](https://dictionary.mangofolio.com/terms/%E6%B6%B2%E5%86%B7): 这是什么：把散热介质从空气换成液体
 - [货物贸易进出口](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E7%89%A9%E8%B4%B8%E6%98%93%E8%BF%9B%E5%87%BA%E5%8F%A3): 这是什么：一份每个月公布一次的「外贸成绩单」
 - [海南自贸港封关](https://dictionary.mangofolio.com/terms/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%B0%81%E5%85%B3): 封关不是封岛
+- [中央经济工作会议](https://dictionary.mangofolio.com/terms/%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE): 一年一次的经济“定调会”
+- [指数样本调整](https://dictionary.mangofolio.com/terms/%E6%8C%87%E6%95%B0%E6%A0%B7%E6%9C%AC%E8%B0%83%E6%95%B4): 收盘后的一次“换血”
 
 ## 词库与指南
-- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1175 个词条按篇章全部列出，支持搜索与章节筛选
-- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1175 个词条排成一张表，每个一句话，支持即时筛选
+- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1177 个词条按篇章全部列出，支持搜索与章节筛选
+- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1177 个词条排成一张表，每个一句话，支持即时筛选
 - [使用指南（8 个场景）](https://dictionary.mangofolio.com/guide): 8 个场景 × 提示词样例 × 对应 Skill，照抄就能用
 - [隐私政策](https://dictionary.mangofolio.com/privacy): 信息收集与使用说明
 - [用户协议](https://dictionary.mangofolio.com/terms-of-service): 服务边界与不构成投资建议的约定
