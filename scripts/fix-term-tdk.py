@@ -328,7 +328,7 @@ def main():
             rows.append((name, old_t, title, len(title), desc, len(desc), "keep"))
             if apply:
                 h = _write_desc(h, desc)
-                with open(path, "w", encoding="utf-8") as f:
+                with open(path, "w", encoding="utf-8", newline="\n") as f:
                     f.write(h)
             continue
 
@@ -339,7 +339,7 @@ def main():
         if apply:
             h = re.sub(r"<title>.*?</title>", lambda _: f"<title>{title}</title>", h, count=1, flags=re.S)
             h = _write_desc(h, desc)
-            with open(path, "w", encoding="utf-8") as f:
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(h)
 
     _report(rows, changed, kept, skipped, apply)

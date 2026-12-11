@@ -62,7 +62,7 @@ def main():
         if changed:
             fixed.append(os.path.basename(path)[:-5])
             if apply:
-                with open(path, "w", encoding="utf-8") as f:
+                with open(path, "w", encoding="utf-8", newline="\n") as f:
                     f.write(raw)
 
     # 复查
