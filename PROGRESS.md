@@ -1,3 +1,48 @@
+## 2026-12-11 · Bing 收录接入实操：BWT 全流程走通
+
+### 分工
+
+登录（微软账号）由用户完成，其余全部由我用浏览器代做：
+添加站点 → 选验证方式 → 提交 sitemap → URL Inspection → 请求索引 → 启动 Site Scan。
+
+### 做了什么
+
+1. **验证**：选根目录 XML 文件（`web/BingSiteAuth.xml`，用户 ID `41BABC62718763E589FE2B9F8D0FEF18`）。
+   理由：四种方式里只有它**不动首页 `<head>`、不碰 DNS**，验证完想撤删文件即可。
+   第一次点 Verify 返回仍是 Not verified，排查过 Bingbot UA 抓这个文件是 200（没被 CDN 挡），
+   是点击时机问题——SPA 弹窗重新渲染后点到别处。换标签页重开、再点一次就过了。
+2. **sitemap**：提交 `sitemap.xml` → `Submitted`，**Last crawl 12/11/2026 Success，发现 1.2K URL**。
+   提交后几分钟内就抓了。
+3. **URL Inspection**：`中央经济工作会议` 页显示 `Discovered but not crawled`，
+   **`Discovered on 11 Dec 2026`**。这条是上午 IndexNow 推送生效的唯一证据。
+4. **Request indexing** → `Indexing requested.`
+5. **Live URL 测试**：`URL can be indexed by Bing` + `No SEO/GEO issues found` + 2 种标记（JSON-LD、OpenGraph）。
+   这台站第一次被引擎正面确认可索引。
+6. **Site Scan** 启动（`dictionary-20261211`，Scope=Website，限 300 页，配额 1000 页/月），进队列。
+
+### 三条被实测推翻/修正的认知
+
+- **IndexNow 在 BWT 里没有记录看板**。那一栏只有一个 `Get Started` 引流按钮指向文档页，
+  点了不跳转。想验证推送是否生效，只能看 URL Inspection 的 `Discovered on`。
+  原来 skill 里写「去 IndexNow 栏看推送是否成功」是错的，已改。
+- **Recommendations 在没收录内页之前一定是 `No pages found`**，不是故障。
+  早期要问题清单得用 **Site Scan**（主动扫）。
+- **验证方式不该默认推荐「从 GSC 导入」**。这次界面上它没有出现（站点归属/授权不匹配时不显示）。
+  最稳的是 XML 文件：改动最小、可撤回。skill 里的排序已改成 XML 首选。
+
+### 顺手补的证据
+
+用 bingbot UA 直接抓目标页：`200 text/html`、`29775 bytes`、去标签正文 **1310 字**、1 个 ld+json 块。
+和 Live URL 的结论互相印证——正文在静态 HTML 里，不依赖 JS。
+
+### 产出
+
+- `docs/投资词典_Bing收录接入操作卡_20261211.md`：从「3 步要你点」改成「实际执行记录 + 4 条实测结论」，
+  第 4 步里指出 IndexNow 栏没有记录、Recommendations 早期为空的替代做法
+- skill `seo-site-audit/references/submission.md`：验证方式排序重排、补 URL Inspection 三种用法、
+  补 IndexNow 无看板与 Recommendations 空白期两条坑
+- 截图在 `seo-audit/bing-04-liveurl-ok.png`、`bing-06-sitemaps.png` 等（已 gitignore）
+
 ## 2026-12-11 · 收录提交通道：把 Bing/IndexNow 沉淀进 seo-skill，并用词典实跑
 
 ### 起因
