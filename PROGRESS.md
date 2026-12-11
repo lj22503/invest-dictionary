@@ -1,3 +1,60 @@
+## 2026-12-11 · 收录提交通道：把 Bing/IndexNow 沉淀进 seo-skill，并用词典实跑
+
+### 起因
+
+体检（TDK、内链、canonical）一直只回答"能不能排"，没回答"什么时候被收"。
+这两条链路不重叠：页面 TDK 全对也可能一个月不收录，那是抓取问题。
+把这套 SOP 并进 `seo-site-audit` skill，然后用词典本身做第一个验证对象。
+
+### skill 从"五查一挖"变成"五查一挖一提交"
+
+- 新增 `references/submission.md`：可抓性 5 检、BWT 接入、IndexNow 两种做法、不收录排查顺序、观察指标链路
+- 新增 `scripts/check_indexability.py`：7 项检查，重点是三项"不报错但很贵"的——
+  robots.txt/sitemap.xml 被 SPA fallback 跳回首页（200 但内容是 HTML）、soft 404、正文依赖 JS
+- 新增 `scripts/indexnow.py`：生成 key、写 key 文件、按 git 差异/清单/全量取 URL，默认 dry-run
+- SKILL.md 加步骤 5、补 4 条坑（SPA fallback、soft 404、IndexNow 顺序、Windows 行尾 `\r`）
+
+### 词典实跑结果
+
+```
+FAIL 0 / WARN 1 / PASS 11 → 可以提交收录
+```
+唯一 WARN 是 `www.` 打不开——子域本来就不用 www，符合预期。
+
+真正的收获是三项"看着没问题"的项都过了：random 路径返回 404（不是 soft 404）、
+抽 15 页无 noindex、canonical 全部指向自身、静态 HTML 里有正文。
+磁盘 1220 个 HTML 全部在 sitemap 里。
+
+IndexNow 已接通：key 文件 `web/30a4ca6a45eb498f864e96d8560a73d6.txt` 上线并验证 200，
+首次推 14 条（近 10 天新增的 13 个词条 + 词库页），返回 `202 已接受`。
+
+### 脚本自己踩的两个坑（都已修）
+
+1. `check_indexability.py` 第一版单次请求失败就判 FAIL，「存款搬家」被误报不可访问。
+   单独 curl 三次全是 200 —— 网络抖动。改成请求失败重试 2 次，且 `status=0` 单独归为 WARN，
+   不跟真 404 混在一起。**误报比漏报更贵**：它会让人去修一个不存在的错。
+2. sitemap 覆盖检查把 `index.html`、`hot/index.html`、`404.html` 判成漏收。
+   `index.html` 对应目录地址、404 页本来就不该收，改成按目录归一 + 排除错误页。
+
+### 顺手清掉的东西
+
+`.git/index.lock`、`HEAD.lock`、`AUTO_MERGE.lock`、`packed-refs.lock` 四个锁文件停在 09:33，
+6 小时没人释放，进程列表里也没有 git 进程——之前 `git add -A` 超时留下的。
+确认无未完成 merge 后删掉，否则后面所有 git 操作都起不来。
+
+### 两个没动、但要你定的
+
+1. **全站 dateModified 每天刷新**：收尾脚本把 1175 页的日期刷成当天，sitemap 的 lastmod 跟着全站变。
+   lastmod 一旦失去信息量，Google 会判定不可信并直接忽略，Bing 也一样。
+   要改的是 `stamp-freshness.py` 的判断逻辑（按 diff 决定要不要更新），影响 1175 个文件，没你点头不动。
+2. **工作区 1175 页日期戳改动未提交**：和热词 JSON 一样，是每日任务的产物。
+   提交它们等于承认"全站今天都改了"，反而不利，先留着。
+
+### 下一步
+
+Bing Webmaster 的注册与验证要微软账号，脚本替不了。操作卡在
+`docs/投资词典_Bing收录接入操作卡_20261211.md`，优先用"从 GSC 导入"那条路。
+
 ## 2026-12-11 · 收尾：2 个孤儿页、391 处失效引用、516 个 .bak
 
 ### 起因
