@@ -26,6 +26,9 @@ APPLY = "--apply" in sys.argv
 
 # (名称, 脚本, 干跑参数, 落盘参数)；干跑参数为 None 表示该步没有干跑模式（干跑时跳过）
 STEPS = [
+    # 0. 先收孤儿页：热词生成直接写页面、不经过 add-term.py，字典里没有 → sitemap 缺条、
+    #    计数不涨。放在最前面，后面的索引同步 / sitemap 才有正确的条数可同步。
+    ("孤儿页入字典", "adopt-orphan-terms.py", [], []),
     ("dateModified 对齐", "stamp-freshness.py", ["--dry"], []),
     ("JSON-LD 合法性", "fix-broken-jsonld.py", [], ["--apply"]),
     ("TDK 重写", "fix-term-tdk.py", [], ["--apply"]),
