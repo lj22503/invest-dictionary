@@ -1,12 +1,18 @@
-// POST /api/events
-// 接收前端 SDK 事件，写入 Vercel KV（Upstash Redis）
-// key 命名：evt:dictionary:YYYY-MM-DD（按天 list）
-// 与 subscribe.js 共享同一 KV database，但命名空间隔离
+// POST /api/events   写入业务事件（Vercel KV / Upstash Redis）
+// GET  /api/events?token=xxx&date=YYYY-MM-DD   读取当日汇总（需 EVENTS_READ_TOKEN）
+// key 命名：evt:dictionary:YYYY-MM-DD（按天 list，30 天过期）
+//
+// 协议约定（2026-12-14 修）：同时接受两种字段名，避免前后端再次断链
+//   短格式（tracker.js 实际发送）：{ e, p, t, d }
+//   长格式（历史文档写的）：      { event, path, ts, payload }
+// 写入 KV 时统一存短格式 { e, p, t, d }，读取侧只认这一种。
 import { kv } from '@vercel/kv';
 
 export const config = {
   runtime: 'edge',
 };
+
+const SITE = 'dictionary';
 
 const SAFE_PAYLOAD_KEYS = new Set([
   'cta',
@@ -16,6 +22,10 @@ const SAFE_PAYLOAD_KEYS = new Set([
   'query',
   'site',
   'page_referrer',
+  'page_title',
+  'page_location',
+  'duration_sec',
+  'scroll_depth',
   'utm_source',
   'utm_medium',
   'utm_campaign',
@@ -35,56 +45,115 @@ function sanitizePayload(raw) {
   return Object.keys(out).length ? out : undefined;
 }
 
-export default async function handler(req) {
-  if (req.method !== 'POST') {
-    return new Response(JSON.stringify({ error: 'method not allowed' }), {
-      status: 405,
-      headers: { 'Content-Type': 'application/json' },
-    });
+/** 两种协议归一：返回 {e,p,t,d} 或 null */
+function normalize(body) {
+  if (!body || typeof body !== 'object') return null;
+  const rawEvent = body.event !== undefined ? body.event : body.e;
+  if (typeof rawEvent !== 'string' || !rawEvent) return null;
+  const rawPath = body.path !== undefined ? body.path : body.p;
+  const rawTs = body.ts !== undefined ? body.ts : body.t;
+  const rawPayload = body.payload !== undefined ? body.payload : body.d;
+  return {
+    e: rawEvent.slice(0, 64),
+    p: typeof rawPath === 'string' ? rawPath.slice(0, 256) : '',
+    t: typeof rawTs === 'number' && rawTs > 1600000000000 && rawTs < Date.now() + 86400000 ? rawTs : Date.now(),
+    d: sanitizePayload(rawPayload),
+  };
+}
+
+function dayKey(ts) {
+  return `evt:${SITE}:${new Date(ts).toISOString().slice(0, 10)}`;
+}
+
+function json(obj, status = 200) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
+  });
+}
+
+async function readDay(date, token, url) {
+  const expect = process.env.EVENTS_READ_TOKEN;
+  if (!expect) return json({ error: 'read_disabled', hint: '未配置 EVENTS_READ_TOKEN' }, 503);
+  if (token !== expect) return json({ error: 'unauthorized' }, 401);
+
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? date : new Date().toISOString().slice(0, 10);
+  const limit = Math.min(Number(url.searchParams.get('limit') || 20000), 50000);
+  let raw;
+  try {
+    raw = await kv.lrange(`evt:${SITE}:${day}`, 0, limit - 1);
+  } catch (e) {
+    return json({ ok: false, error: 'kv' }, 502);
   }
+
+  const byEvent = {};
+  const byPath = {};
+  const byDay = {};
+  let parsed = 0;
+  for (const item of raw || []) {
+    let o;
+    try {
+      o = typeof item === 'string' ? JSON.parse(item) : item;
+    } catch (e) {
+      continue;
+    }
+    if (!o || !o.e) continue;
+    parsed++;
+    byEvent[o.e] = (byEvent[o.e] || 0) + 1;
+    const p = o.p || '(unknown)';
+    byPath[p] = (byPath[p] || 0) + 1;
+  }
+
+  const top = (obj, n) =>
+    Object.entries(obj)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, n)
+      .map(([k, v]) => ({ key: k, count: v }));
+
+  return json({
+    ok: true,
+    site: SITE,
+    date: day,
+    total: parsed,
+    by_event: byEvent,
+    top_paths: top(byPath, 30),
+    top_events: top(byEvent, 30),
+    _raw_len: (raw || []).length,
+    _note: parsed === 0 ? '该日无事件（可能仍在上报链路上失败，检查前端 400/网络）' : undefined,
+  });
+}
+
+export default async function handler(req) {
+  const url = new URL(req.url);
+
+  if (req.method === 'GET') {
+    return readDay(url.searchParams.get('date'), url.searchParams.get('token'), url);
+  }
+
+  if (req.method === 'OPTIONS') {
+    return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*' } });
+  }
+
+  if (req.method !== 'POST') return json({ error: 'method not allowed' }, 405);
 
   let body;
   try {
     body = await req.json();
   } catch (e) {
-    return new Response(JSON.stringify({ error: 'invalid json' }), {
-      status: 400,
-      headers: { 'Content-Type': 'application/json' },
-    });
+    return json({ error: 'invalid json' }, 400);
   }
 
-  if (typeof body.event !== 'string' || !body.event) {
-    return new Response(JSON.stringify({ error: 'bad_request' }), {
-      status: 400,
-      headers: { 'Content-Type': 'application/json' },
-    });
-  }
+  const entry = normalize(body);
+  if (!entry) return json({ error: 'bad_request' }, 400);
 
-  const event = body.event.slice(0, 64);
-  const path = typeof body.path === 'string' ? body.path.slice(0, 128) : '';
-  const ts = typeof body.ts === 'number' ? body.ts : Date.now();
-  const payload = sanitizePayload(body.payload);
-
-  const entry = {
-    e: event,
-    p: path,
-    t: ts,
-    ...(payload ? { d: payload } : {}),
-  };
+  const record = { e: entry.e, p: entry.p, t: entry.t, ...(entry.d ? { d: entry.d } : {}) };
 
   try {
-    const key = `evt:dictionary:${new Date(ts).toISOString().slice(0, 10)}`;
-    await kv.rpush(key, JSON.stringify(entry));
-    // 30 天过期，避免长期堆积
+    const key = dayKey(entry.t);
+    await kv.rpush(key, JSON.stringify(record));
     await kv.expire(key, 60 * 60 * 24 * 30);
-    return new Response(JSON.stringify({ ok: true }), {
-      status: 200,
-      headers: { 'Content-Type': 'application/json' },
-    });
+    return json({ ok: true });
   } catch (e) {
-    return new Response(JSON.stringify({ ok: false, error: 'kv' }), {
-      status: 502,
-      headers: { 'Content-Type': 'application/json' },
-    });
+    return json({ ok: false, error: 'kv' }, 502);
   }
 }
