@@ -152,7 +152,14 @@ export default async function handler(req) {
     const key = dayKey(entry.t);
     await kv.rpush(key, JSON.stringify(record));
     await kv.expire(key, 60 * 60 * 24 * 30);
-    return json({ ok: true });
+    // 返回当日累计条数：用于自检「数据真的进库了」，不含任何内容
+    let n = null;
+    try {
+      n = await kv.llen(key);
+    } catch (e) {
+      n = null;
+    }
+    return json({ ok: true, n });
   } catch (e) {
     return json({ ok: false, error: 'kv' }, 502);
   }
