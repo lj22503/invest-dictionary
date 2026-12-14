@@ -188,6 +188,7 @@ def main():
       .then(function () {{ setTimeout(function () {{ b.textContent = '复制这句去问 AI'; }}, 1600); }});
   }});
 </script>
+<script defer src="/js/tracker.js"></script>
 </body>
 </html>
 """

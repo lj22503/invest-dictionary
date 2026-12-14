@@ -294,6 +294,7 @@ def main():
 </main>
 
 {SITE_FOOTER}
+<script defer src="/js/tracker.js"></script>
 </body>
 </html>
 """

@@ -285,6 +285,7 @@ def build(d):
     L.append('')
     L.append(SITE_FOOTER)
     L.append('<script>%s</script>' % JS)
+    L.append('<script defer src="/js/tracker.js"></script>')
     L.append('</body>')
     L.append('</html>')
     return "\n".join(L), total, with_line

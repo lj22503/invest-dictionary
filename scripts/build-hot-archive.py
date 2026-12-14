@@ -371,6 +371,7 @@ def render_day(data, days):
 </main>
 
 %(footer)s
+<script defer src="/js/tracker.js"></script>
 </body>
 </html>
 """ % {
@@ -484,6 +485,7 @@ def render_index(days):
 </main>
 
 %(footer)s
+<script defer src="/js/tracker.js"></script>
 </body>
 </html>
 """ % {
