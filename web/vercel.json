@@ -4232,6 +4232,16 @@
       "source": "/terms/%E9%BE%99%E8%99%8E%E6%A6%9C.html",
       "destination": "/terms/龙虎榜（游资与机构席位）",
       "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E8%B4%B9%E7%A8%8E",
+      "destination": "/terms/消费税（征收环节后移）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E6%B6%88%E8%B4%B9%E7%A8%8E.html",
+      "destination": "/terms/消费税（征收环节后移）",
+      "permanent": true
     }
   ],
   "headers": [
