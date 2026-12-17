@@ -1,6 +1,6 @@
 # 投资词典 Invest Dictionary
 
-> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1187 个词条。
+> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1189 个词条。
 > 网址：https://dictionary.mangofolio.com
 
 ## 首页
@@ -25,7 +25,7 @@
 
     curl -s https://dictionary.mangofolio.com/api/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 
-## 词条（共 1187 条）
+## 词条（共 1189 条）
 - [货币](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E5%B8%81): 你手里攥着的100块
 - [信用](https://dictionary.mangofolio.com/terms/%E4%BF%A1%E7%94%A8): 全世界最贵的三个字
 - [M0 / M1 / M2（货币供应量）](https://dictionary.mangofolio.com/terms/M0%20_%20M1%20_%20M2%EF%BC%88%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F%EF%BC%89): 你家三个钱包，就是央行的小抄
@@ -1213,10 +1213,12 @@
 - [ETF举牌](https://dictionary.mangofolio.com/terms/ETF%E4%B8%BE%E7%89%8C): 一种“被动”的举牌
 - [中期分红](https://dictionary.mangofolio.com/terms/%E4%B8%AD%E6%9C%9F%E5%88%86%E7%BA%A2): 什么是中期分红：把「年终奖」拆成「季度奖」
 - [超节点](https://dictionary.mangofolio.com/terms/%E8%B6%85%E8%8A%82%E7%82%B9): 什么是超节点：把一堆卡连成一个「大显卡」
+- [光模块](https://dictionary.mangofolio.com/terms/%E5%85%89%E6%A8%A1%E5%9D%97): 什么是光模块：给 AI 集群修「光纤高速路」的小盒子
+- [服务消费](https://dictionary.mangofolio.com/terms/%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9): 什么是服务消费：花钱买「有人替你干活」
 
 ## 词库与指南
-- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1187 个词条按篇章全部列出，支持搜索与章节筛选
-- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1187 个词条排成一张表，每个一句话，支持即时筛选
+- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1189 个词条按篇章全部列出，支持搜索与章节筛选
+- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1189 个词条排成一张表，每个一句话，支持即时筛选
 - [使用指南（8 个场景）](https://dictionary.mangofolio.com/guide): 8 个场景 × 提示词样例 × 对应 Skill，照抄就能用
 - [隐私政策](https://dictionary.mangofolio.com/privacy): 信息收集与使用说明
 - [用户协议](https://dictionary.mangofolio.com/terms-of-service): 服务边界与不构成投资建议的约定
