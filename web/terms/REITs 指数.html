@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REITs 指数是什么意思？给一批收租资产算的「平均分」</title>
+<meta name="description" content="REITs 指数 = 把一批公募 REITs 的表现合成一个数字，用来判断这类「收租资产」整体是涨是跌。就像用上证指数看整个股市，REITs 指数看的是这一篮子不动产项目。">
+<meta name="keywords" content="REITs 指数, 上证REITs 全收益指数, 上证REITs 价格指数, 公募REITs, 指数基金, 分红">
+<link rel="canonical" href="https://dictionary.mangofolio.com/terms/REITs%20%E6%8C%87%E6%95%B0">
+
+<!-- Open Graph -->
+<meta property="og:title" content="REITs 指数 - 投资词典 · Invest Dictionary">
+<meta property="og:description" content="REITs 指数 = 把一批公募 REITs 的表现合成一个数字，用来判断这类「收租资产」整体是涨是跌。就像用上证指数看整个股市，REITs 指数看的是这一篮子不动产项目。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dictionary.mangofolio.com/terms/REITs%20%E6%8C%87%E6%95%B0">
+  <meta property="og:image" content="https://dictionary.mangofolio.com/og-cover.png">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="REITs 指数 - 投资词典 · Invest Dictionary">
+<meta name="twitter:description" content="REITs 指数 = 把一批公募 REITs 的表现合成一个数字，用来判断这类「收租资产」整体是涨是跌。就像用上证指数看整个股市，REITs 指数看的是这一篮子不动产项目。">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "dateModified": "2026-12-21",
+  "@type": "DefinedTerm",
+  "name": "REITs 指数",
+  "description": "把一批公募 REITs 的表现合成一个数字，用来衡量收租类资产整体走势；全收益指数把分红也算进去。",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "投资词典 · Invest Dictionary"
+  },
+  "termCode": "dict-REITs 指数",
+  "url": "https://dictionary.mangofolio.com/terms/REITs%20%E6%8C%87%E6%95%B0"
+}
+</script>
+<style>
+/* ===== Reset & Base ===== */
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 17px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg-paper);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem 1rem 4rem;
+    font-family:
+      var(--mf-fonts-sans), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+    color: var(--ink);
+    line-height: 1.9;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== Paper Sheet ===== */
+  .paper {
+    max-width: 720px;
+    width: 100%;
+    background: var(--bg-paper);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-card);
+    padding: 3rem 2.5rem 2.5rem;
+    box-shadow: var(--mf-shadows-card);
+    position: relative;
+    overflow: visible;
+  }
+
+  .paper::before {
+    content: none; /* v1.0：取消纸胶带装饰（对齐基准页） */
+  }
+
+  /* ===== Header Area ===== */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.8rem;
+    position: relative;
+  }
+
+  .title-wrap {
+    flex: 1;
+  }
+
+  .main-title {
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 3.2rem;
+    font-weight: 900;
+    color: var(--ink-strong);
+    line-height: 1.2;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.35em;
+    letter-spacing: 0.02em;
+  }
+
+  .main-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 6px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--accent) 0px,
+        var(--accent) 4px,
+        transparent 4px,
+        transparent 10px,
+        var(--accent) 10px,
+        var(--accent) 12px,
+        transparent 12px,
+        transparent 18px
+      );
+    border-radius: 3px;
+    opacity: 0.75;
+  }
+
+  .subtitle {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    color: var(--ink-light);
+    letter-spacing: 0.03em;
+    font-style: italic;
+    font-family: var(--mf-fonts-display-extended), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+
+  /* ===== Card Divider ===== */
+  .card-divider {
+    text-align: center;
+    margin: 2rem 0;
+    position: relative;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card-divider::before {
+    content: '';
+    display: block;
+    width: 70%;
+    height: 3px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--border-dashed) 0px,
+        var(--border-dashed) 6px,
+        transparent 6px,
+        transparent 16px,
+        var(--border-dashed) 16px,
+        var(--border-dashed) 22px,
+        transparent 22px,
+        transparent 36px
+      );
+    border-radius: 2px;
+    opacity: 0.7;
+  }
+
+  .card-divider::after {
+    content: '✂';
+    position: absolute;
+    font-size: 0.85rem;
+    color: var(--accent);
+    opacity: 0.5;
+    top: -4px;
+    right: 12%;
+    transform: rotate(10deg);
+  }
+
+  /* ===== Cards ===== */
+  .card {
+    position: relative;
+    padding: 1.8rem 1.5rem 2rem;
+    margin-bottom: 0.6rem;
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-card);
+    background: var(--card-bg);
+    box-shadow: var(--shadow-soft);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--mf-shadows-card);
+  }
+
+  .card-number {
+    position: absolute;
+    top: -14px;
+    left: 16px;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 10px;
+    border: none;
+    border-radius: var(--mf-radii-round);
+    background: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mf-fonts-mono), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 0.85rem;
+    color: var(--mf-colors-text-inverse);
+    font-weight: 700;
+    box-shadow: none;
+    user-select: none;
+  }
+
+  .card-title {
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink-strong);
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.45em;
+    display: inline-block;
+    position: relative;
+    letter-spacing: 0.01em;
+  }
+
+  .card-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--accent) 0px,
+        var(--accent) 3px,
+        transparent 3px,
+        transparent 7px,
+        var(--accent) 7px,
+        var(--accent) 10px,
+        transparent 10px,
+        transparent 14px
+      );
+    border-radius: 2px;
+    opacity: 0.65;
+  }
+
+  .card-body {
+    font-size: 0.95rem;
+    color: var(--ink);
+    line-height: 1.85;
+    margin-bottom: 1rem;
+  }
+
+  .card-body p {
+    margin-bottom: 0.7rem;
+  }
+
+  .card-body .highlight {
+    position: relative;
+    display: inline;
+    padding: 0 0.15em;
+  }
+
+  .card-body .highlight::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 8px;
+    background: var(--accent-a18);
+    z-index: -1;
+    border-radius: 2px;
+  }
+
+  .card-body .tag {
+    display: inline-block;
+    background: var(--accent-a10);
+    color: var(--accent-hover);
+    padding: 0.1em 0.5em;
+    border-radius: var(--mf-radii-round);
+    border: 1px solid var(--accent-a30);
+    font-size: 0.85rem;
+    margin: 0 0.1em;
+  }
+
+  .step-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .step-list li {
+    position: relative;
+    padding-left: 1.8em;
+    margin-bottom: 0.7rem;
+  }
+
+  .step-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    opacity: 0.7;
+    box-shadow: 0 0 0 2px var(--accent-a15);
+  }
+
+  .card-quote {
+    border-left: 2px solid var(--accent-a40);
+    padding-left: 1rem;
+    margin: 1rem 0;
+    color: var(--ink);
+    font-style: italic;
+    font-size: 0.92rem;
+  }
+
+  /* ===== Footer Area ===== */
+  .footer-area {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-dashed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+
+  .footer-sign {
+    background: var(--card-bg);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-round);
+    padding: 0.6rem 1.2rem;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 1rem;
+    color: var(--ink-light);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    box-shadow: var(--shadow-soft);
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-sign .arrow {
+    font-size: 1.3rem;
+    color: var(--accent);
+  }
+
+  .footer-dash {
+    width: 60%;
+    height: 1px;
+    border-top: 1px solid var(--border-dashed);
+    margin: 0.3rem 0;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 600px) {
+    html { font-size: 15px; }
+
+    .paper {
+      padding: 2rem 1.2rem 1.8rem;
+      border-radius: 12px;
+    }
+
+    .main-title {
+      font-size: 2.4rem;
+    }
+
+    .card {
+      padding: 1.5rem 1rem 1.5rem;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+    }
+
+    .card-number {
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      font-size: 0.78rem;
+      top: -12px;
+      left: 12px;
+    }
+
+    .card-body {
+      font-size: 0.88rem;
+      line-height: 1.85;
+    }
+
+    .footer-sign {
+      font-size: 0.9rem;
+      padding: 0.5rem 0.9rem;
+    }
+
+    .card-divider::after {
+      right: 5%;
+    }
+  }
+
+/* ===== 统一导航头部 ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-dashed);
+}
+.site-header .brand {
+  font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-strong);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.site-header .brand .en {
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  font-style: italic;
+  font-weight: 400;
+      font-family: var(--mf-fonts-display-extended), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    }
+.site-header nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.site-header nav a,
+.site-header nav button {
+  font-size: 0.88rem;
+  color: var(--ink-light);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.site-header nav a:hover,
+.site-header nav button:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+@media (max-width: 560px) {
+  .site-header { flex-direction: column; gap: 8px; padding: 12px 16px; }
+  .site-header nav { gap: 14px; }
+}
+
+/* ===== 详情页导航适配 ===== */
+body.term-page .site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+body.term-page {
+  padding-top: 72px !important;
+}
+</style>
+<style>
+  /* ===== Brand tokens v1.0 · 与基准页 web/terms/14天期逆回购.html 对齐 ===== */
+  :root {
+    /* 基础映射（Wave 1 已建立） */
+    --bg-paper: var(--mf-colors-background);
+    --accent: var(--mf-colors-text-link);
+    --accent-hover: var(--mf-colors-text-link-hover);
+    --ink: var(--mf-colors-text);
+    --ink-light: var(--mf-colors-text-weak);
+    --border-dashed: var(--mf-colors-border-weak);
+    --card-bg: var(--mf-colors-background-surface);
+
+    /* 文字层级 / 玻璃底 / 极浅底 */
+    --ink-strong: var(--mf-colors-text-strong);
+    --ink-disabled: rgba(36,22,16,.30);
+    --glass-bg: rgba(255,255,255,.92);
+    --overlay-faint: rgba(36,22,16,.02);
+
+    /* 描边（v1.0：统一 1px 实线，弃用 1.5px 虚线纸感） */
+    --border-soft: rgba(36,22,16,.18);
+    --border-faint: rgba(36,22,16,.06);
+
+    /* 芒果橙透明阶（局部强调） */
+    --accent-a04: rgba(249,115,22,.04);
+    --accent-a06: rgba(249,115,22,.06);
+    --accent-a08: rgba(249,115,22,.08);
+    --accent-a10: rgba(249,115,22,.10);
+    --accent-a15: rgba(249,115,22,.15);
+    --accent-a18: rgba(249,115,22,.18);
+    --accent-a30: rgba(249,115,22,.30);
+    --accent-a40: rgba(249,115,22,.40);
+
+    /* 阴影（弱阴影 / 悬停） */
+    --shadow-soft: 0 1px 2px rgba(36,22,16,.05);
+    --shadow-hover: 0 4px 8px rgba(36,22,16,.08);
+  }
+
+  /* ===== 外层包裹 ===== */
+  body.term-page {
+    background: var(--bg-paper);
+    padding-top: 0;
+  }
+
+  /* ===== 面包屑 ===== */
+  .term-breadcrumb {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto 1rem auto;
+    padding: 0 1rem;
+    font-size: 0.85rem;
+    color: var(--ink-light);
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .term-breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .term-breadcrumb .bc-sep {
+    margin: 0 0.4rem;
+    color: var(--ink-light);
+  }
+  .term-breadcrumb .bc-current {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* ===== 分享按钮区 ===== */
+  .share-bar {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto 1.2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .share-bar .share-label {
+    font-size: 0.82rem;
+    color: var(--ink-light);
+    margin-right: 0.3rem;
+  }
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.85rem;
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-round);
+    background: var(--card-bg);
+    color: var(--ink);
+    font-size: 0.82rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .share-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-a06);
+  }
+  .share-btn.wechat-btn {
+    position: relative;
+  }
+  .share-btn.wechat-btn .qr-popup {
+    display: none;
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--card-bg);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-large);
+    padding: 0.8rem;
+    box-shadow: var(--mf-shadows-card);
+    z-index: 100;
+    text-align: center;
+  }
+  .share-btn.wechat-btn:hover .qr-popup {
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup img {
+    width: 120px;
+    height: 120px;
+    background: var(--mf-colors-background-neutral);
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup span {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--ink-light);
+    margin-top: 0.3rem;
+  }
+  .copy-toast {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--mf-colors-background-abyss);
+    color: var(--mf-colors-text-inverse);
+    padding: 0.5rem 1.2rem;
+    border-radius: var(--mf-radii-round);
+    font-size: 0.88rem;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .copy-toast.show {
+    opacity: 1;
+  }
+
+  /* ===== 导航区 ===== */
+  .term-pager {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.8rem auto 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-pager a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--mf-radii-round);
+    background: var(--card-bg);
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+    max-width: 45%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+      font-weight: 500;
+    }
+  .term-pager a:hover {
+    border-color: var(--accent);
+    background: var(--accent-a08);
+    color: var(--accent);
+    box-shadow: var(--shadow-hover);
+  }
+  .term-pager .pager-disabled {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-faint);
+    border-radius: var(--mf-radii-round);
+    background: var(--overlay-faint);
+    color: var(--ink-disabled);
+    font-size: 0.88rem;
+    cursor: default;
+  }
+
+  /* ===== 关联词条 ===== */
+  .term-related {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.5rem auto 0 auto;
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--mf-radii-card);
+    background: var(--accent-a04);
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-related h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink-strong);
+    margin-bottom: 0.5rem;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+      letter-spacing: 0.02em;
+    }
+  .related-links {
+    font-size: 0.9rem;
+    color: var(--ink-light);
+    line-height: 1.9;
+  }
+  .related-links a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .related-links a:hover {
+    text-decoration: underline;
+  }
+
+  /* ===== 返回目录 ===== */
+  .term-back {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.5rem auto 0 auto;
+    padding: 0 1rem;
+    text-align: center;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-back a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.88rem;
+  }
+  .term-back a:hover {
+    text-decoration: underline;
+  }
+
+  /* ===== 底部间距 ===== */
+  .term-footer-spacer {
+    height: 3rem;
+  }
+
+  /* ===== 响应式 ===== */
+  @media (max-width: 600px) {
+    .share-bar {
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .share-btn {
+      padding: 0.35rem 0.7rem;
+      font-size: 0.78rem;
+    }
+    .term-breadcrumb {
+      font-size: 0.78rem;
+    }
+    .term-pager {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .term-pager a, .term-pager .pager-disabled {
+      max-width: 100%;
+      text-align: center;
+    }
+  }
+
+  /* ===== Step3 保留：本页特有规则（规范模板未覆盖，取值已按品牌 token 归一） ===== */
+  .share-btn.wechat-btn:hover .qr-popup,
+  .share-btn.wechat-btn:focus .qr-popup {
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup-url {
+    display: block;
+    font-family: var(--mf-fonts-mono), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 0.72rem;
+    color: var(--ink-strong);
+    background: rgba(36,22,16,.04);
+    padding: 6px 8px;
+    border-radius: var(--mf-radii-small);
+    word-break: break-all;
+    margin-bottom: 4px;
+  }
+  .share-btn.wechat-btn .qr-popup-hint {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--ink-light);
+    text-align: center;
+  }
+  .term-related::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 20px;
+    width: 36px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 0 0 var(--mf-radii-small) var(--mf-radii-small);
+  }
+</style>
+<style>
+    .mangofolio-nav { border-top: 1px solid var(--border-dashed); margin-top: 48px; padding: 18px 24px 22px; text-align: center; font-size: 13px; color: var(--ink-light); background: transparent; font-family: var(--mf-fonts-sans), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif; }
+    .mangofolio-nav .mf-label { display: block; margin-bottom: 8px; font-weight: 600; letter-spacing: .08em; color: var(--ink-strong); }
+    .mangofolio-nav a { display: inline-block; margin: 4px 10px; color: var(--accent); text-decoration: none; }
+    .mangofolio-nav a:hover { text-decoration: underline; }
+    .mangofolio-nav .mf-note { display: block; margin-top: 8px; font-size: 12px; color: var(--ink-light); }
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#F97316">
+<link rel="stylesheet" href="../css/mangofolio-tokens-v09.css">
+</head>
+<body class="term-page">
+
+<div class="copy-toast" id="copyToast">链接已复制</div>
+
+<nav class="term-breadcrumb" aria-label="面包屑导航">
+  <a href="/">投资词典</a>
+  <span class="bc-sep">›</span>
+  <a href="/dictionary">全部词条</a>
+  <span class="bc-sep">›</span>
+  <a href="/chapter/%E7%AC%AC%E4%B8%83%E7%AF%87%EF%BC%9A%E6%8A%95%E8%B5%84%E6%AD%A6%E5%99%A8%E5%BA%93%20%C2%B7%20%E5%85%B6%E4%BB%96%E7%B1%BB">第七篇：投资武器库 · 其他类</a>
+  <span class="bc-sep">›</span>
+  <span class="bc-current">REITs 指数</span>
+</nav>
+
+<!-- 分享 -->
+<div class="share-bar">
+  <span class="share-label">分享给朋友：</span>
+  <button class="share-btn" onclick="copyPageUrl()" type="button">复制链接</button>
+  <a class="share-btn" href="javascript:void(0)" onclick="shareToWeibo()" rel="noopener">微博</a>
+  <span class="share-btn wechat-btn" onclick="copyPageUrl()" role="button" tabindex="0">微信<span class="qr-popup"><span class="qr-popup-url"></span><span class="qr-popup-hint">复制链接发微信</span></span></span>
+</div>
+
+<!-- 正文 -->
+<div class="paper">
+  <header class="header">
+    <div class="title-wrap">
+      <h1 class="main-title">REITs 指数</h1>
+      <p class="subtitle">—— 投资词典 · Invest Dictionary · 最后更新：2026-12-21</p>
+    </div>
+  </header>
+    <article class="card">
+    <div class="card-number">①</div>
+    <h2 class="card-title">给一批收租资产算的「平均分」</h2>
+    <div class="card-body">
+<p><strong>REITs 指数 = 把一批公募 REITs 的表现合成一个数字，用来判断这类「收租资产」整体是涨是跌。</strong>就像用上证指数看整个股市，REITs 指数看的是这一篮子不动产项目。</p>
+<p>为什么需要它？REITs 底层资产差异很大：高速公路靠车流、数据中心靠租金合约、租赁住房靠出租率、清洁能源靠发电量。一只一只研究，普通人的成本太高。指数做的事，就是把「研究几十个具体项目」变成「看一类资产的整体表现」。</p>
+<p>2026 年 12 月 21 日，上交所和中证指数公司正式发布两条指数：<span class="highlight">上证 REITs 全收益指数</span>和<span class="highlight">上证 REITs 价格指数</span>。样本是 30 只沪市公募 REITs，单只权重不超过 10%，前五大样本合计不超过 40%。</p>
+<p>纳入标准写在编制方案里：沪市上市满 3 个月、过去一年日均成交金额不低于 500 万元、且日均成交金额排名在前 90% 的公募 REITs；采用自由流通市值加权，每季度调整一次；基日是 2021 年 9 月 30 日，基点 1000 点。</p>
+<div class="card-quote">一句话：REITs 指数不是一只产品，是一把尺子——用来量这一篮子收租资产到底赚没赚。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+    <article class="card">
+    <div class="card-number">②</div>
+    <h2 class="card-title">为什么今天值得看：全收益和价格，差的是分红</h2>
+    <div class="card-body">
+<p>两条指数最大的区别，藏在名字里。</p>
+<p><strong>价格指数</strong>只算价格涨跌：项目分红除权、价格掉下来，指数跟着掉。<strong>全收益指数</strong>把分红当成再投资算回去，反映的是「连分红一起拿到手」的回报。REITs 这类资产的特点恰恰是分红高，用价格指数看它，等于把大半收益扔掉不算。</p>
+<p>举个能对上的数：沪市 REITs 年内累计分红已达 <span class="highlight">103.41 亿元</span>，目前沪市上市 REITs 共 68 只，占全市场近七成。这样一笔现金分红，在价格指数里体现为「除权下跌」，在全收益指数里才是「落袋为安」。所以以后比较业绩，先看清楚对标的是哪条——用价格指数跟全收益指数比收益，是最常见的错。</p>
+<p>这条指数还有一层现实意义：它把「逐只择券」变成了「配置一类资产」，也是后续开发沪市 REITs 指数基金、ETF 等被动产品的基础。门槛能不能降下来，先看这条指数跑不跑得动。</p>
+<div class="card-quote">一句话：看 REITs 的长期回报用全收益，看短期价格波动用价格指数，别混着用。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+    <article class="card">
+    <div class="card-number">③</div>
+    <h2 class="card-title">怎么用：三件事现在就能做</h2>
+    <div class="card-body">
+<ul class="step-list"><li><strong>当业绩基准</strong>：你要是持有某只公募 REITs，拿它的区间涨幅去比同期上证 REITs 全收益指数。跑不赢指数，说明你选的这只在同类里不算好，而不是「REITs 不行」。</li><li><strong>看资产类型的分化</strong>：指数样本覆盖商业零售、租赁住房、数据中心、清洁能源、收费公路等类型。整体走平、结构分化，往往意味着某几类资产在拖后腿，这时该看的是分类表现，不是总数。</li><li><strong>等工具，不抢跑</strong>：指数发布是「有了标尺」，不等于「有了产品」。指数基金、ETF 要经过产品申报、发行才能买，看到「指数发布」就去抢筹，容易买在情绪上。</li></ul>
+<p>判断门槛也简单：日均成交金额不低于 500 万元这条纳入标准，本身就是流动性筛选。以后跟踪这条指数的产品，天然偏向流动性好的 REITs，你手里那些日成交额很低的品种，不太可能被被动资金照顾到。</p>
+<div class="card-quote">一句话：先学会用它当尺子，再等它变成能买的产品。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+    <article class="card">
+    <div class="card-number">④</div>
+    <h2 class="card-title">常见坑：四个容易踩的地方</h2>
+    <div class="card-body">
+<ul class="step-list"><li><strong>把全收益当成「保本」</strong>：全收益只是把分红算进去，不改变价格会跌这个事实。分红高、价格跌，全收益一样可能是负的。</li><li><strong>拿单只 REITs 跟指数硬比</strong>：指数是 30 只加权，单只波动天然更大，短期跑输很正常，比业绩至少放半年以上看。</li><li><strong>看到指数发布就以为有 ETF 可买</strong>：从指数到产品还有申报、发行、建仓一整套流程，中间隔着时间。</li><li><strong>忽略分红除权那天的价格跳水</strong>：REITs 分红除权日价格会往下调，这不是「暴跌」，看盘别被吓到，也不要在除权前后做短线。</li><li><strong>以为 1000 点基点是「涨了 10 倍」的意思</strong>：基点只是起点刻度，指数涨跌看的是相对基日的百分比变化。</li></ul>
+<div class="card-quote">一句话：指数能帮你判断「这一类资产行不行」，判断不了「这一只值不值得买」。</div>
+    </div>
+  </article>
+</div>
+
+<nav class="term-pager"><a href="%E4%B8%AD%E5%A4%AE%E5%9B%BD%E5%BA%93%E7%8E%B0%E9%87%91%E5%AE%9A%E5%AD%98" class="pager-prev" title="中央国库现金定存">← 中央国库现金定存</a><span class="pager-disabled">已是最后一篇 →</span></nav><div class="term-related">
+  <h3>关联词条</h3>
+  <div class="related-links"><a href="REITs%EF%BC%88%E6%88%BF%E5%9C%B0%E4%BA%A7%E6%8A%95%E8%B5%84%E4%BF%A1%E6%89%98%E5%9F%BA%E9%87%91%EF%BC%89">REITs（房地产投资信托基金）</a> · <a href="REITs%20%E6%89%93%E6%96%B0">REITs 打新</a> · <a href="%E8%82%A1%E6%81%AF%E7%8E%87">股息率</a> · <a href="%E6%8C%87%E6%95%B0%E5%9F%BA%E9%87%91%EF%BC%88%E5%AE%BD%E5%9F%BA%E6%8C%87%E6%95%B0%20vs%20%E8%A1%8C%E4%B8%9A%E6%8C%87%E6%95%B0%EF%BC%89">指数基金（宽基指数 vs 行业指数）</a></div>
+</div>
+
+
+<!-- ===== 这个词被用在哪些成品里（M2 新增） ===== -->
+<div class="term-products" id="termProducts">
+  <style>
+    .term-products { max-width: 720px; width: 100%; margin: 1.5rem auto 0; padding: 1.4rem 1.2rem; background: var(--bg-paper, #FFFFFF); border: 1px solid var(--border-dashed, rgba(36,22,16,.10)); border-radius: 16px; font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji"; }
+    .term-products h3 { font-size: 1.02rem; margin-bottom: 0.5rem; font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji"; }
+    .term-products .tp-lead { font-size: 0.85rem; color: var(--ink-light, #8A7D70); margin-bottom: 0.9rem; line-height: 1.7; }
+    .tp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; margin-bottom: 0.9rem; }
+    .tp-card { display: block; text-decoration: none; border: 1px solid var(--border-dashed, rgba(36,22,16,.10)); border-radius: 8px; padding: 0.55rem 0.75rem; background: var(--card-bg, #FFFFFF); transition: border-color .15s, transform .15s; }
+    .tp-card:hover { border-color: var(--accent, #F97316); transform: translateY(-1px); }
+    .tp-card .tp-name { font-size: 0.86rem; font-weight: 600; color: var(--ink, #3A332C); margin-bottom: 2px; }
+    .tp-card .tp-scene { font-size: 0.72rem; color: var(--ink-light, #8A7D70); line-height: 1.5; }
+    .tp-foot { font-size: 0.78rem; color: var(--ink-light, #8A7D70); line-height: 1.6; }
+    .tp-foot a { color: var(--accent, #F97316); }
+    @media (max-width: 560px) { .tp-grid { grid-template-columns: 1fr; } }
+  </style>
+  <h3>这个词被用在哪些成品里</h3>
+  <p class="tp-lead">投资词典的 7 个 AI 成品（Skill），按你的场景挑一个，把提示词复制去 AI 里跑：</p>
+  <div class="tp-grid">
+    <a class="tp-card" href="/#skills"><span class="tp-name">🩺 理财急诊</span><span class="tp-scene">持仓亏了，该割还是该拿</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">📖 新闻翻译机</span><span class="tp-scene">财经新闻满屏数字看不懂</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">⚖️ 二选一擂台</span><span class="tp-scene">两个产品拿不定主意</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">🧩 决策拆解桌</span><span class="tp-scene">该不该做，心里没底</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">❓ 防坑提问器</span><span class="tp-scene">怕被推荐的产品坑</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">🔗 概念串联</span><span class="tp-scene">复杂事件串不起来</span></a>
+    <a class="tp-card" href="/#skills"><span class="tp-name">🔥 每日热词</span><span class="tp-scene">今天市场都在聊什么</span></a>
+  </div>
+  <p class="tp-foot">想直接调用？去 <a href="https://ima.qq.com/wiki/?shareId=82c25e3f0c5ffe78aa84cb9355b5f78848b1553918648dd04b7066a2418c84d4" target="_blank" rel="noopener">ima 知识库</a> 装 Skill（SkillHub 上架地址就绪后更新）；不知道怎么用，看 <a href="/guide">使用指南</a>。本词条内容仅供学习参考，不构成投资建议。</p>
+</div>
+
+<div class="term-back"><a href="/">← 返回投资词典</a></div>
+
+<div class="term-footer-spacer"></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var urlEl = document.querySelector('.qr-popup-url');
+  if (urlEl) urlEl.textContent = window.location.href;
+});
+
+function copyPageUrl() {
+  navigator.clipboard.writeText(window.location.href).then(function() {
+    var t = document.getElementById('copyToast');
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 2000);
+  }).catch(function() {
+    // fallback
+    var ta = document.createElement('textarea');
+    ta.value = window.location.href;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    var t = document.getElementById('copyToast');
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 2000);
+  });
+}
+
+function shareToWeibo() {
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://service.weibo.com/share/share.php?url=' + url + '&title=' + title, '_blank', 'noopener,width=600,height=500');
+}
+</script>
+
+<!-- Mangofolio 系列导航 -->
+<footer class="mangofolio-nav">
+  
+  <span class="mf-label">Mangofolio 系列</span>
+  <a href="https://dictionary.mangofolio.com">投资词典 Dictionary</a>
+  <a href="https://brain.mangofolio.com">投资大脑 Brain</a>
+  <a href="https://buddy.mangofolio.com">投资伙伴 Buddy</a>
+  <a href="https://forge.mangofolio.com">市场观察 View</a>
+  <a href="https://fintools.mangofolio.com" style="color:var(--accent);">财务工具箱 FinTools</a>
+  <span class="mf-note">内容由 AI 生成，仅供学习参考，不构成投资建议</span>
+  <span class="mf-note"><a href="/privacy">隐私政策</a> · <a href="/terms-of-service">用户协议</a></span>
+</footer>
+
+<script src="../js/knowledge-card.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js')})}</script>
+<script defer src="../js/tracker.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  if (typeof window.track !== 'function') return;
+  var word = document.title.replace(/\u4ec0\u4e48\u610f\u601d.*/, '').trim();
+  if (!word) {
+    var h1 = document.querySelector('h1.main-title, h1');
+    if (h1) word = h1.textContent.trim();
+  }
+  if (word) window.track('word_lookup', { word: word });
+});
+</script>
+</body>
+</html>

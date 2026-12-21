@@ -294,10 +294,12 @@ def check_page(path):
 
 def staged_terms(added_only=False):
     flag = "--diff-filter=A" if added_only else "--diff-filter=ACM"
-    r = subprocess.run(["git", "diff", "--cached", "--name-only", flag, "--", "web/terms"],
+    r = subprocess.run(["git", "-c", "core.quotepath=false", "diff", "--cached", "--name-only", "-z", flag,
+                        "--", "web/terms"],
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    # 用 NUL 分隔，避免含空格/中文的文件名被 split() 切断
     return [os.path.join(ROOT, p.replace("/", os.sep))
-            for p in r.stdout.split() if p.endswith(".html")]
+            for p in r.stdout.split("\0") if p.endswith(".html")]
 
 
 def resolve(args):
