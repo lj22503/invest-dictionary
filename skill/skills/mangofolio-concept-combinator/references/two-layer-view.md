@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 1c835e55ba3b06878e6538b2edadf703_48da3f22f51111f1b0d9525400dc9a98
-    ReservedCode1: H/IIFAbAPhBpX3IYYzan1Ykh/7dKLQOE6kxu9g82EVe64PuaGSQx4roJap/LiW7RJz2BSt3drGugVDHOC9Tznbio2anoVhuCLK/V8/O+11w0WPLjCE3WrsjZWnZrkokBlWF6czlsYuyB8XlqQHbmWuifYIL8hv706Mc8TDHkvavg4soDVonsGV/DMKk=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 1c835e55ba3b06878e6538b2edadf703_48da3f22f51111f1b0d9525400dc9a98
-    ReservedCode2: H/IIFAbAPhBpX3IYYzan1Ykh/7dKLQOE6kxu9g82EVe64PuaGSQx4roJap/LiW7RJz2BSt3drGugVDHOC9Tznbio2anoVhuCLK/V8/O+11w0WPLjCE3WrsjZWnZrkokBlWF6czlsYuyB8XlqQHbmWuifYIL8hv706Mc8TDHkvavg4soDVonsGV/DMKk=
----
-
 # 宏观解读 · 两层跑法（内部视角 + 普通人视角）
 
 > 适用范围：叠加在 S1 宏观数据 / S2 事件解读 / S3 政策解读 之上，不替代模板本身。

@@ -4289,7 +4289,7 @@
   "crons": [
     {
       "path": "/api/send-daily",
-      "schedule": "0 9 * * *"
+      "schedule": "5 2 * * *"
     }
   ]
 }

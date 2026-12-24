@@ -14,6 +14,17 @@ export const config = {
 // 注意：原用朱砂红（品牌规范一票否决色），已改为品牌芒果橙系——
 // 主 CTA 保留 #F97316 底 + 深墨字（5.46:1）；文字/链接用 #B45309（色相 26deg 琥珀橙，5.02:1）。
 // 修对比度时不要压色相：压到 17deg 就变铁锈红，品牌就没了。
+// 站内域名：邮件里所有站内相对路径都必须补成绝对地址，否则客户端会当成
+// 邮件自身域下的路径（打不开 / 404）。
+const SITE_ORIGIN = 'https://dictionary.mangofolio.com';
+
+function absUrl(u) {
+  const s = String(u == null ? '' : u).trim();
+  if (!s) return '';
+  if (/^https?:\/\//i.test(s)) return s;
+  return SITE_ORIGIN + (s.charAt(0) === '/' ? s : '/' + s);
+}
+
 function buildHtml(date, items, summary) {
   const list = items.map((it, i) => `
     <tr>
@@ -21,8 +32,11 @@ function buildHtml(date, items, summary) {
         <div style="font-size:16px;font-weight:600;color:#2C2C2C;">
           <span style="display:inline-block;background:#B45309;color:#fff;font-size:11px;padding:3px 8px;border-radius:999px;margin-right:8px;vertical-align:2px;">HOT</span>${escapeHtml(it.title)}
         </div>
-        <div style="color:#5A5A5A;margin-top:5px;">${escapeHtml(it.desc || '')}</div>
-        ${it.url ? `<div style="margin-top:7px;"><a href="${escapeHtml(it.url)}" style="color:#B45309;text-decoration:none;font-size:13px;font-weight:600;border-bottom:2px solid #B45309;">查看词条详解 →</a></div>` : ''}
+        ${it.desc ? `<div style="color:#5A5A5A;margin-top:5px;">${escapeHtml(it.desc)}</div>` : ''}
+        ${it.summary ? `<div style="margin-top:8px;padding:8px 12px;background:#F5F2EC;border-left:3px solid #B45309;border-radius:4px;color:#2C2C2C;font-size:14px;line-height:1.75;">${escapeHtml(it.summary)}</div>` : ''}
+        ${it.relevance ? `<div style="margin-top:10px;color:#3A3A3A;font-size:14px;line-height:1.75;"><span style="color:#B45309;font-weight:700;">跟你什么关系</span><br>${escapeHtml(it.relevance)}</div>` : ''}
+        ${it.action ? `<div style="margin-top:8px;color:#3A3A3A;font-size:14px;line-height:1.75;"><span style="color:#B45309;font-weight:700;">怎么做</span><br>${escapeHtml(it.action)}</div>` : ''}
+        ${it.url ? `<div style="margin-top:10px;"><a href="${escapeHtml(absUrl(it.url))}" style="color:#B45309;text-decoration:none;font-size:13px;font-weight:600;border-bottom:2px solid #B45309;">查看词条详解 →</a></div>` : ''}
       </td>
     </tr>`).join('');
 

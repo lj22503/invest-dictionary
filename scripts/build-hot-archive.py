@@ -28,7 +28,7 @@ import os
 import re
 import shutil
 import sys
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, "web")
@@ -259,7 +259,7 @@ def render_day(data, days):
 
     blocks = []
     for i, it in enumerate(items, 1):
-        link = ("/terms/" + quote(it["url"][len("/terms/"):], safe=SAFE)
+        link = ("/terms/" + quote(unquote(it["url"][len("/terms/"):]), safe=SAFE)
                 if it["url"].startswith("/terms/") else it["url"])
         rows = []
         if it["relevance"]:

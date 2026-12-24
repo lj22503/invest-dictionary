@@ -812,15 +812,23 @@ body.term-page {
 <link rel="manifest" href="../manifest.json">
 <meta name="theme-color" content="#F97316">
 <link rel="stylesheet" href="../css/mangofolio-tokens-v09.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/mf-gh-v4.css" data-mf-gh="v4" />
 </head>
 <body class="term-page">
-<header class="site-header">
-  <a class="brand" href="/">投资词典<span class="en">Invest Dictionary</span></a>
-  <nav aria-label="主导航">
-    <a href="/">全部词条</a>
-    <button onclick="location.href='/?random=1'">随机一词</button>
-    <a href="https://github.com/lj22503/invest-dictionary" target="_blank" rel="noopener">GitHub</a>
-  </nav>
+<header class="mf-gh" data-mf-gh="v4">
+  <div class="mf-gh-row1">
+    <a class="mf-gh-home" href="https://mangofolio.com/?utm_source=dictionary&amp;utm_medium=brand" aria-label="mangofolio 主站" data-mf-gh-home="dictionary">
+      <img src="/favicon.svg" width="24" height="24" alt="" /><span>mangofolio</span>
+    </a>
+    <span class="mf-gh-hair" aria-hidden="true"></span>
+    <a class="mf-gh-name" href="/">投资词典<em>· 看得懂</em></a>
+    <div class="mf-gh-utils"><a href="/dictionary" aria-label="查词">⌕ 查词</a></div>
+    <button class="mf-gh-burger" type="button" aria-label="展开本站菜单" onclick="this.closest('.mf-gh').classList.toggle('is-open')">☰</button>
+  </div>
+  <div class="mf-gh-row2"><nav class="mf-gh-nav" aria-label="本站导航"><a href="/">全部词条</a>
+<a href="https://github.com/lj22503/invest-dictionary" target="_blank" rel="noopener">GitHub</a></nav><a class="mf-gh-cta" href=""></a></div>
+  <form class="mf-gh-search" action="/dictionary" method="get" role="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg><input type="search" name="q" placeholder="搜一个词，如「可转债」「LPR」" aria-label="搜索词条" autocomplete="off"><button type="submit">查词</button></form>
 </header>
 
 <div class="copy-toast" id="copyToast">链接已复制</div>

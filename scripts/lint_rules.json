@@ -1,0 +1,100 @@
+{
+  "spec": "story-lint",
+  "version": "1.0.0",
+  "updated": "2026-12-21",
+  "source": "D:\\ObsidianVault\\00-Meta\\内容线-写作SOP-行为文档.md 「表达纪律」",
+  "note": "「说人话」表达纪律闸门的唯一事实源。扫描顺序即本文件中规则组的书写顺序，改动顺序会改变 --lint 输出顺序。severity=fatal 为必改，warn 为待定需人工确认。",
+
+  "lexicon": {
+    "fatal_words": {
+      "label": "禁词",
+      "severity": "fatal",
+      "match": "substring",
+      "message": "禁词「{match}」",
+      "items": [
+        "最深一刀", "最疼一下", "伤口", "愈合", "含金量", "杀伤力"
+      ]
+    },
+    "fatal_meta": {
+      "label": "元话语",
+      "severity": "fatal",
+      "match": "substring",
+      "message": "元话语「{match}」",
+      "items": [
+        "讲到这里必须停一下", "这里要说一句", "有一种情况要单独说",
+        "接下来进入下一部分", "先说", "先讲结论", "最后总结一下", "那么问题来了",
+        "值得一提的是", "需要注意的是", "说白了", "换句话说", "不难看出",
+        "我们可以看到", "我们会发现", "其实道理很简单", "一句话，"
+      ]
+    },
+    "fatal_struct": {
+      "label": "下周预测",
+      "severity": "fatal",
+      "match": "substring",
+      "message": "「{match}」：{why}",
+      "items": [
+        { "word": "下周看什么", "why": "不写下周预测，避免对不上" },
+        { "word": "下周关注", "why": "不写下周预测，避免对不上" },
+        { "word": "下周看", "why": "不写下周预测，避免对不上" }
+      ]
+    },
+    "emoji": {
+      "label": "emoji",
+      "severity": "fatal",
+      "match": "regex",
+      "message": "含 emoji",
+      "pattern": "[\ud83c\udf00-\ud83e\udebf\u2600-\u27bf\ufe0f\u2b00-\u2bff]"
+    },
+    "dash": {
+      "label": "破折号",
+      "severity": "fatal",
+      "match": "substring",
+      "message": "破折号「——」，改成短句",
+      "items": ["——"]
+    },
+    "warn_words": {
+      "label": "疑似比喻/拟人/营销词",
+      "severity": "warn",
+      "match": "substring",
+      "message": "疑似比喻/拟人/营销词「{match}」",
+      "items": [
+        "像", "如同", "仿佛", "宛如", "好比", "犹如", "就像", "像是",
+        "体温", "退烧", "感冒", "血管", "神经", "脉搏", "心跳", "呼吸",
+        "表情", "沉默", "说话", "喊话", "按下", "拧", "闸门", "引擎",
+        "钥匙", "密码", "拼图", "底色", "天花板", "信号灯", "水位", "温度",
+        "重磅", "炸裂", "颠覆", "王炸", "史诗级", "值得期待", "未来可期",
+        "作者认为", "我们认为"
+      ]
+    },
+    "warn_patterns": {
+      "label": "句式",
+      "severity": "warn",
+      "match": "regex",
+      "message": "{name}：{match}",
+      "items": [
+        { "name": "不是A是B 句式", "pattern": "不是[^。！？]{2,24}?[，,]\\s*(?:而)?是" },
+        { "name": "一边一边 句式", "pattern": "一边[^。！？]{2,20}?一边" },
+        { "name": "既A又B 句式", "pattern": "既[^。！？]{2,20}?又" }
+      ]
+    }
+  },
+
+  "fields": {
+    "order": ["title", "lead", "threads"],
+    "thread_fields": ["headline", "body", "read"],
+    "chart_fields": ["title", "subtitle", "source"],
+    "chart_item_fields": ["label"]
+  },
+
+  "structure": {
+    "forbidden_top_fields": [
+      { "field": "next_week", "severity": "fatal", "message": "字段应删除" }
+    ],
+    "thread_rules": [
+      { "id": "chart_missing", "when": "no_chart", "severity": "warn", "message": "无数据图，按要求每篇至少一张" },
+      { "id": "read_missing", "when": "no_read", "severity": "fatal", "message": "缺 read（怎么看），按铁律必须给 1–3 条读者视角要点" },
+      { "id": "read_too_many", "when": "read_gt", "value": 3, "severity": "warn", "message": "read 超过 3 条，容易变成说教" },
+      { "id": "headline_no_colon", "when": "headline_missing_colon", "severity": "warn", "message": "标题没写出结构（建议「发生了什么：结构是什么」）" }
+    ]
+  }
+}
