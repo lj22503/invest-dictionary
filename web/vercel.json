@@ -4242,6 +4242,16 @@
       "source": "/terms/%E6%B6%88%E8%B4%B9%E7%A8%8E.html",
       "destination": "/terms/消费税（征收环节后移）",
       "permanent": true
+    },
+    {
+      "source": "/terms/Shibor",
+      "destination": "/terms/Shibor（上海银行间同业拆放利率）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/Shibor.html",
+      "destination": "/terms/Shibor（上海银行间同业拆放利率）",
+      "permanent": true
     }
   ],
   "headers": [

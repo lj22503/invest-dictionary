@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 安全是什么？为什么一夜之间成了机构主线</title>
+<meta name="description" content="AI 安全不是一个新名词，它是“攻击工业化”之后，防守方被迫做的产业升级。打的是没人管的地方——测试环境、UAT 门户、公开的 PR 预览地址、默认路由、被遗忘的区域 API，这些系统防护最薄。">
+<meta name="keywords" content="AI安全, 智能体化攻击框架, AOF, 网络安全, 数据安全, 提示注入, 撞库, 非生产环境">
+<link rel="canonical" href="https://dictionary.mangofolio.com/terms/AI%E5%AE%89%E5%85%A8">
+
+<!-- Open Graph -->
+<meta property="og:title" content="AI安全 - 投资词典 · Invest Dictionary">
+<meta property="og:description" content="AI 安全不是一个新名词，它是“攻击工业化”之后，防守方被迫做的产业升级。打的是没人管的地方——测试环境、UAT 门户、公开的 PR 预览地址、默认路由、被遗忘的区域 API，这些系统防护最薄。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dictionary.mangofolio.com/terms/AI%E5%AE%89%E5%85%A8">
+  <meta property="og:image" content="https://dictionary.mangofolio.com/og-cover.png">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI安全 - 投资词典 · Invest Dictionary">
+<meta name="twitter:description" content="AI 安全不是一个新名词，它是“攻击工业化”之后，防守方被迫做的产业升级。打的是没人管的地方——测试环境、UAT 门户、公开的 PR 预览地址、默认路由、被遗忘的区域 API，这些系统防护最薄。">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "dateModified": "2026-12-25",
+  "@type": "DefinedTerm",
+  "name": "AI安全",
+  "description": "AI 安全指 AI 系统自身的防护与 AI 被用于攻击的双向议题。Cloudflare 披露 12 月以来其应急响应求助激增 3000%，攻击者用智能体化攻击框架加速入侵缺乏防护的非生产环境。",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "投资词典 · Invest Dictionary"
+  },
+  "termCode": "dict-AI安全",
+  "url": "https://dictionary.mangofolio.com/terms/AI%E5%AE%89%E5%85%A8"
+}
+</script>
+<style>
+/* ===== Reset & Base ===== */
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 17px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg-paper);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem 1rem 4rem;
+    font-family:
+      var(--mf-fonts-sans), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    color: var(--ink);
+    line-height: 1.9;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== Paper Sheet ===== */
+  .paper {
+    max-width: 720px;
+    width: 100%;
+    background: var(--bg-paper);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-card);
+    padding: 3rem 2.5rem 2.5rem;
+    box-shadow: var(--mf-shadows-card);
+    position: relative;
+    overflow: visible;
+  }
+
+  .paper::before {
+    content: none; /* v1.0：取消纸胶带装饰（对齐基准页） */
+  }
+
+  /* ===== Header Area ===== */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.8rem;
+    position: relative;
+  }
+
+  .title-wrap {
+    flex: 1;
+  }
+
+  .main-title {
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 3.2rem;
+    font-weight: 900;
+    color: var(--ink-strong);
+    line-height: 1.2;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.35em;
+    letter-spacing: 0.02em;
+  }
+
+  .main-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 6px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--accent) 0px,
+        var(--accent) 4px,
+        transparent 4px,
+        transparent 10px,
+        var(--accent) 10px,
+        var(--accent) 12px,
+        transparent 12px,
+        transparent 18px
+      );
+    border-radius: 3px;
+    opacity: 0.75;
+  }
+
+  .subtitle {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    color: var(--ink-light);
+    letter-spacing: 0.03em;
+    font-style: italic;
+    font-family: var(--mf-fonts-display-extended), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+
+  /* ===== Card Divider ===== */
+  .card-divider {
+    text-align: center;
+    margin: 2rem 0;
+    position: relative;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card-divider::before {
+    content: '';
+    display: block;
+    width: 70%;
+    height: 3px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--border-dashed) 0px,
+        var(--border-dashed) 6px,
+        transparent 6px,
+        transparent 16px,
+        var(--border-dashed) 16px,
+        var(--border-dashed) 22px,
+        transparent 22px,
+        transparent 36px
+      );
+    border-radius: 2px;
+    opacity: 0.7;
+  }
+
+  .card-divider::after {
+    content: '✂';
+    position: absolute;
+    font-size: 0.85rem;
+    color: var(--accent);
+    opacity: 0.5;
+    top: -4px;
+    right: 12%;
+    transform: rotate(10deg);
+  }
+
+  /* ===== Cards ===== */
+  .card {
+    position: relative;
+    padding: 1.8rem 1.5rem 2rem;
+    margin-bottom: 0.6rem;
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-card);
+    background: var(--card-bg);
+    box-shadow: var(--shadow-soft);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--mf-shadows-card);
+  }
+
+  .card-number {
+    position: absolute;
+    top: -14px;
+    left: 16px;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 10px;
+    border: none;
+    border-radius: var(--mf-radii-round);
+    background: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mf-fonts-mono), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 0.85rem;
+    color: var(--mf-colors-text-inverse);
+    font-weight: 700;
+    box-shadow: none;
+    user-select: none;
+  }
+
+  .card-title {
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink-strong);
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.45em;
+    display: inline-block;
+    position: relative;
+    letter-spacing: 0.01em;
+  }
+
+  .card-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        var(--accent) 0px,
+        var(--accent) 3px,
+        transparent 3px,
+        transparent 7px,
+        var(--accent) 7px,
+        var(--accent) 10px,
+        transparent 10px,
+        transparent 14px
+      );
+    border-radius: 2px;
+    opacity: 0.65;
+  }
+
+  .card-body {
+    font-size: 0.95rem;
+    color: var(--ink);
+    line-height: 1.85;
+    margin-bottom: 1rem;
+  }
+
+  .card-body p {
+    margin-bottom: 0.7rem;
+  }
+
+  .card-body .highlight {
+    position: relative;
+    display: inline;
+    padding: 0 0.15em;
+  }
+
+  .card-body .highlight::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 8px;
+    background: var(--accent-a18);
+    z-index: -1;
+    border-radius: 2px;
+  }
+
+  .card-body .tag {
+    display: inline-block;
+    background: var(--accent-a10);
+    color: var(--accent-hover);
+    padding: 0.1em 0.5em;
+    border-radius: var(--mf-radii-round);
+    border: 1px solid var(--accent-a30);
+    font-size: 0.85rem;
+    margin: 0 0.1em;
+  }
+
+  .step-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .step-list li {
+    position: relative;
+    padding-left: 1.8em;
+    margin-bottom: 0.7rem;
+  }
+
+  .step-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    opacity: 0.7;
+    box-shadow: 0 0 0 2px var(--accent-a15);
+  }
+
+  .card-quote {
+    border-left: 2px solid var(--accent-a40);
+    padding-left: 1rem;
+    margin: 1rem 0;
+    color: var(--ink);
+    font-style: italic;
+    font-size: 0.92rem;
+  }
+
+  /* ===== Footer Area ===== */
+  .footer-area {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-dashed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+
+  .footer-sign {
+    background: var(--card-bg);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-round);
+    padding: 0.6rem 1.2rem;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 1rem;
+    color: var(--ink-light);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    box-shadow: var(--shadow-soft);
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-sign .arrow {
+    font-size: 1.3rem;
+    color: var(--accent);
+  }
+
+  .footer-dash {
+    width: 60%;
+    height: 1px;
+    border-top: 1px solid var(--border-dashed);
+    margin: 0.3rem 0;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 600px) {
+    html { font-size: 15px; }
+
+    .paper {
+      padding: 2rem 1.2rem 1.8rem;
+      border-radius: 12px;
+    }
+
+    .main-title {
+      font-size: 2.4rem;
+    }
+
+    .card {
+      padding: 1.5rem 1rem 1.5rem;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+    }
+
+    .card-number {
+      min-width: 28px;
+      height: 28px;
+      padding: 0 8px;
+      font-size: 0.78rem;
+      top: -12px;
+      left: 12px;
+    }
+
+    .card-body {
+      font-size: 0.88rem;
+      line-height: 1.85;
+    }
+
+    .footer-sign {
+      font-size: 0.9rem;
+      padding: 0.5rem 0.9rem;
+    }
+
+    .card-divider::after {
+      right: 5%;
+    }
+  }
+
+/* ===== 统一导航头部 ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-dashed);
+}
+.site-header .brand {
+  font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-strong);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.site-header .brand .en {
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  font-style: italic;
+  font-weight: 400;
+      font-family: var(--mf-fonts-display-extended), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    }
+.site-header nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.site-header nav a,
+.site-header nav button {
+  font-size: 0.88rem;
+  color: var(--ink-light);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.site-header nav a:hover,
+.site-header nav button:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+@media (max-width: 560px) {
+  .site-header { flex-direction: column; gap: 8px; padding: 12px 16px; }
+  .site-header nav { gap: 14px; }
+}
+
+/* ===== 详情页导航适配 ===== */
+body.term-page .site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+body.term-page {
+  padding-top: 72px !important;
+}
+</style>
+<style>
+  /* ===== Brand tokens v1.0 · 与基准页 web/terms/14天期逆回购.html 对齐 ===== */
+  :root {
+    /* 基础映射（Wave 1 已建立） */
+    --bg-paper: #FFFFFF;
+    --accent: #F97316;
+    --accent-hover: #E05E0A;
+    --ink: #3A332C;
+    --ink-light: #8A7D70;
+    --border-dashed: rgba(36,22,16,.10);
+    --card-bg: #FFFFFF;
+
+    /* 文字层级 / 玻璃底 / 极浅底 */
+    --ink-strong: #241610;
+    --ink-disabled: rgba(36,22,16,.30);
+    --glass-bg: rgba(255,255,255,.92);
+    --overlay-faint: rgba(36,22,16,.02);
+
+    /* 描边（v1.0：统一 1px 实线，弃用 1.5px 虚线纸感） */
+    --border-soft: rgba(36,22,16,.18);
+    --border-faint: rgba(36,22,16,.06);
+
+    /* 芒果橙透明阶（局部强调） */
+    --accent-a04: rgba(249,115,22,.04);
+    --accent-a06: rgba(249,115,22,.06);
+    --accent-a08: rgba(249,115,22,.08);
+    --accent-a10: rgba(249,115,22,.10);
+    --accent-a15: rgba(249,115,22,.15);
+    --accent-a18: rgba(249,115,22,.18);
+    --accent-a30: rgba(249,115,22,.30);
+    --accent-a40: rgba(249,115,22,.40);
+
+    /* 阴影（弱阴影 / 悬停） */
+    --shadow-soft: 0 1px 2px rgba(36,22,16,.05);
+    --shadow-hover: 0 4px 8px rgba(36,22,16,.08);
+  }
+
+  /* ===== 外层包裹 ===== */
+  body.term-page {
+    background: var(--bg-paper);
+    padding-top: 0;
+  }
+
+  /* ===== 面包屑 ===== */
+  .term-breadcrumb {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto 1rem auto;
+    padding: 0 1rem;
+    font-size: 0.85rem;
+    color: var(--ink-light);
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .term-breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .term-breadcrumb .bc-sep {
+    margin: 0 0.4rem;
+    color: var(--ink-light);
+  }
+  .term-breadcrumb .bc-current {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* ===== 分享按钮区 ===== */
+  .share-bar {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto 1.2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .share-bar .share-label {
+    font-size: 0.82rem;
+    color: var(--ink-light);
+    margin-right: 0.3rem;
+  }
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.85rem;
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-round);
+    background: var(--card-bg);
+    color: var(--ink);
+    font-size: 0.82rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .share-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-a06);
+  }
+  .share-btn.wechat-btn {
+    position: relative;
+  }
+  .share-btn.wechat-btn .qr-popup {
+    display: none;
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--card-bg);
+    border: 1px solid var(--border-dashed);
+    border-radius: var(--mf-radii-large);
+    padding: 0.8rem;
+    box-shadow: var(--mf-shadows-card);
+    z-index: 100;
+    text-align: center;
+  }
+  .share-btn.wechat-btn:hover .qr-popup {
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup img {
+    width: 120px;
+    height: 120px;
+    background: var(--mf-colors-background-neutral);
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup span {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--ink-light);
+    margin-top: 0.3rem;
+  }
+  .copy-toast {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--mf-colors-background-abyss);
+    color: var(--mf-colors-text-inverse);
+    padding: 0.5rem 1.2rem;
+    border-radius: var(--mf-radii-round);
+    font-size: 0.88rem;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .copy-toast.show {
+    opacity: 1;
+  }
+
+  /* ===== 导航区 ===== */
+  .term-pager {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.8rem auto 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-pager a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--mf-radii-round);
+    background: var(--card-bg);
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+    max-width: 45%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+      font-weight: 500;
+    }
+  .term-pager a:hover {
+    border-color: var(--accent);
+    background: var(--accent-a08);
+    color: var(--accent);
+    box-shadow: var(--shadow-hover);
+  }
+  .term-pager .pager-disabled {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border-faint);
+    border-radius: var(--mf-radii-round);
+    background: var(--overlay-faint);
+    color: var(--ink-disabled);
+    font-size: 0.88rem;
+    cursor: default;
+  }
+
+  /* ===== 关联词条 ===== */
+  .term-related {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.5rem auto 0 auto;
+    padding: 1rem 1.5rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--mf-radii-card);
+    background: var(--accent-a04);
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-related h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink-strong);
+    margin-bottom: 0.5rem;
+    font-family: var(--mf-fonts-display), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+      letter-spacing: 0.02em;
+    }
+  .related-links {
+    font-size: 0.9rem;
+    color: var(--ink-light);
+    line-height: 1.9;
+  }
+  .related-links a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .related-links a:hover {
+    text-decoration: underline;
+  }
+
+  /* ===== 返回目录 ===== */
+  .term-back {
+    max-width: 720px;
+    width: 100%;
+    margin: 1.5rem auto 0 auto;
+    padding: 0 1rem;
+    text-align: center;
+    font-family: var(--mf-fonts-ui), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+  }
+  .term-back a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.88rem;
+  }
+  .term-back a:hover {
+    text-decoration: underline;
+  }
+
+  /* ===== 底部间距 ===== */
+  .term-footer-spacer {
+    height: 3rem;
+  }
+
+  /* ===== 响应式 ===== */
+  @media (max-width: 600px) {
+    .share-bar {
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .share-btn {
+      padding: 0.35rem 0.7rem;
+      font-size: 0.78rem;
+    }
+    .term-breadcrumb {
+      font-size: 0.78rem;
+    }
+    .term-pager {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .term-pager a, .term-pager .pager-disabled {
+      max-width: 100%;
+      text-align: center;
+    }
+  }
+
+  /* ===== Step3 保留：本页特有规则（规范模板未覆盖，取值已按品牌 token 归一） ===== */
+  .share-btn.wechat-btn:hover .qr-popup,
+  .share-btn.wechat-btn:focus .qr-popup {
+    display: block;
+  }
+  .share-btn.wechat-btn .qr-popup-url {
+    display: block;
+    font-family: var(--mf-fonts-mono), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji";
+    font-size: 0.72rem;
+    color: var(--ink-strong);
+    background: rgba(36,22,16,.04);
+    padding: 6px 8px;
+    border-radius: var(--mf-radii-small);
+    word-break: break-all;
+    margin-bottom: 4px;
+  }
+  .share-btn.wechat-btn .qr-popup-hint {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--ink-light);
+    text-align: center;
+  }
+  .term-related::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 20px;
+    width: 36px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 0 0 var(--mf-radii-small) var(--mf-radii-small);
+  }
+</style>
+<style>
+    .mangofolio-nav { border-top: 1px solid var(--border-dashed); margin-top: 48px; padding: 18px 24px 22px; text-align: center; font-size: 13px; color: var(--ink-light); background: transparent; font-family: var(--mf-fonts-sans), "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji"; }
+    .mangofolio-nav .mf-label { display: block; margin-bottom: 8px; font-weight: 600; letter-spacing: .08em; color: var(--ink-strong); }
+    .mangofolio-nav a { display: inline-block; margin: 4px 10px; color: var(--accent); text-decoration: none; }
+    .mangofolio-nav a:hover { text-decoration: underline; }
+    .mangofolio-nav .mf-note { display: block; margin-top: 8px; font-size: 12px; color: var(--ink-light); }
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#F97316">
+<link rel="stylesheet" href="../css/mangofolio-tokens-v09.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/mf-gh-v4.css?v=v5" data-mf-gh="v4" />
+</head>
+\1\n<header class="mf-gh" data-mf-gh="v4">
+  <div class="mf-gh-row1">
+    <a class="mf-gh-home" href="https://mangofolio.com/?utm_source=dictionary&amp;utm_medium=brand" aria-label="mangofolio 主站" data-mf-gh-home="dictionary">
+      <img src="/favicon.svg" width="24" height="24" alt="" /><span>mangofolio</span>
+    </a>
+    <span class="mf-gh-hair" aria-hidden="true"></span>
+    <a class="mf-gh-name" href="/">投资词典<em>· 看得懂</em></a>
+    <div class="mf-gh-utils"><a href="/dictionary" aria-label="查词">⌕ 查词</a></div>
+    <button class="mf-gh-burger" type="button" aria-label="展开本站菜单" onclick="this.closest('.mf-gh').classList.toggle('is-open')">☰</button>
+  </div>
+  <div class="mf-gh-row2"><nav class="mf-gh-nav" aria-label="本站导航"><a href="/dictionary">全部词条</a><a href="/cheatsheet">速查表</a><a href="/#daily-hot">今日热词</a><a href="/#skills">7 个场景</a><a href="/#howto">怎么用</a><a href="/guide">使用指南</a></nav><a class="mf-gh-cta" href="/?random=1">随机一词</a></div>
+</header>
+
+<div class="copy-toast" id="copyToast">链接已复制</div>
+
+<nav class="term-breadcrumb" aria-label="面包屑导航">
+  <a href="/">投资词典</a>
+  <span class="bc-sep">›</span>
+  <a href="/dictionary">全部词条</a>
+  <span class="bc-sep">›</span>
+  <a href="/chapter/%E5%AE%8F%E8%A7%82%E9%A3%8E%E5%90%91%E6%A0%87">第十一篇：宏观风向标</a>
+  <span class="bc-sep">›</span>
+  <span class="bc-current">AI安全</span>
+</nav>
+
+<!-- 分享 -->
+<div class="share-bar">
+  <span class="share-label">分享给朋友：</span>
+  <button class="share-btn" onclick="copyPageUrl()" type="button">复制链接</button>
+  <a class="share-btn" href="javascript:void(0)" onclick="shareToWeibo()" rel="noopener">微博</a>
+  <span class="share-btn wechat-btn" onclick="copyPageUrl()" role="button" tabindex="0">微信<span class="qr-popup"><span class="qr-popup-url"></span><span class="qr-popup-hint">复制链接发微信</span></span></span>
+</div>
+
+<!-- 正文 -->
+<div class="paper">
+  <header class="header">
+    <div class="title-wrap">
+      <h1 class="main-title">AI安全</h1>
+      <p class="subtitle">—— 投资词典 · Invest Dictionary · 最后更新：2026-12-25</p>
+    </div>
+  </header>
+
+  <article class="card">
+    <div class="card-number">①</div>
+    <h2 class="card-title">一句话：AI 不只帮你写稿，也在帮黑客找门</h2>
+    <div class="card-body">
+<strong>AI 安全覆盖两头：一头是给 AI 系统本身做防护——提示注入、训练数据泄露、模型被越权调用；另一头是 AI 被用来发起攻击——智能体自动试探、批量撞库、自动生成钓鱼稿。</strong>它和传统网络安全最大的区别在于：攻击的“人力成本”被 AI 摊平了。
+12 月 24 日，Cloudflare 发布观察：自 <span class="highlight">12 月 1 日</span>以来，其应急响应团队 REACT 收到的安全求助数量<span class="highlight">激增 3000%</span>；多个威胁组织已在用“智能体化攻击框架”（agentic offensive frameworks，AOF）加速攻击活动，甚至有国家级行为体用它入侵政府目标。
+<div class="card-quote">一句话：AI 安全不是一个新名词，它是“攻击工业化”之后，防守方被迫做的产业升级。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+  <article class="card">
+    <div class="card-number">②</div>
+    <h2 class="card-title">为什么这次不一样：门槛塌了，时间窗也塌了</h2>
+    <div class="card-body">
+过去搞一次入侵，要有人找漏洞、写脚本、读日志、反复试错。现在 AOF 把系统返回的常规报错信息自动翻译成攻击指引，一个只会打字的人也能批量试。
+Cloudflare 观察到三个具体变化：
+<ul class="step-list"><li><strong>打的是没人管的地方</strong>——测试环境、UAT 门户、公开的 PR 预览地址、默认路由、被遗忘的区域 API，这些系统防护最薄，却常常共享生产代码、凭据和没脱敏干净的数据；</li><li><strong>凭据被批量偷走</strong>——一次泄露就能连锁登录多个系统，攻防的天平直接倾斜；</li><li><strong>手法从 SQL 注入转向业务逻辑漏洞</strong>——这类漏洞没有固定特征，传统规则库拦不住。</li></ul>
+国内市场的反应同步出现：12 月 24 日内资机构大幅加仓 AI 安全方向，把它从边缘题材提到主线位置，同期机器人、华为昇腾则被小幅减仓。
+<div class="card-quote">一句话：防守方过去赢在“比攻击者更懂系统”，现在得赢在“比攻击者更快闭环”。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+  <article class="card">
+    <div class="card-number">③</div>
+    <h2 class="card-title">跟你的钱怎么连上：个人三条、投资三条</h2>
+    <div class="card-body">
+个人层面更急：
+<ul class="step-list"><li><strong>密码不复用</strong>——撞库是这条攻击链里最便宜的一环，一个密码走天下等于把钥匙串挂在门口；</li><li><strong>关键账户开二次验证</strong>——邮箱、支付、云盘优先，攻击者真正要的是你的“身份”，不是某台设备；</li><li><strong>少授权第三方</strong>——那些要求读取通讯录、相册、文件的小程序和应用，本质是把你的数据托管给一个你并不了解的团队。</li></ul>
+投资层面看三点：
+<strong>需求刚性：</strong>安全预算常被事件推着走，一旦出事，采购会从“可选项”变成“必须项”。
+<strong>生意形态：</strong>国内 AI 安全公司多是软件与集成商，项目制明显、收入确认慢，题材热的时候股价先走，业绩要等两三个季度。
+<strong>看什么指标：</strong>政企安全预算、关键信息基础设施与等保合规的落地节奏、订单和回款，而不是发布会上的名词。
+<div class="card-quote">一句话：这是个“别人出事、你才被想起”的行业，所以它的行情常常是脉冲式，不是慢牛式。</div>
+    </div>
+  </article>
+
+  <div class="card-divider"></div>
+
+  <article class="card">
+    <div class="card-number">④</div>
+    <h2 class="card-title">常见坑：概念、事件、业绩，三层别混</h2>
+    <div class="card-body">
+<ul class="step-list"><li><strong>把 AI 安全当纯概念</strong>——消息一来一波流，业绩跟不上就原路返回；</li><li><strong>以为装了杀毒软件就安全</strong>——企业侧的漏洞在权限、日志和供应链，个人侧的漏洞在密码复用；</li><li><strong>忽略第三方服务商</strong>——你的数据在合作方的 SaaS 里，对方被攻破，你一样是受害者；</li><li><strong>在情绪最高点追高</strong>——事件驱动型题材，最热闹的那天往往是最贵的价格；</li><li><strong>把数据安全、网络安全、AI 安全混成一件事</strong>——预算口径不同，受益的公司也不同。</li></ul>
+再补一句：AI 让攻击变便宜的同时，也让防守的自动化变成必需品，这个方向的中长期逻辑是真的；但“逻辑真”和“现在这个价”是两个问题，分开看。
+<div class="card-quote">一句话：先分清你买的是事件、是赛道，还是一家公司的现金流。</div>
+    </div>
+  </article>
+</div>
+
+<nav class="term-pager"><a href="Shibor%EF%BC%88%E4%B8%8A%E6%B5%B7%E9%93%B6%E8%A1%8C%E9%97%B4%E5%90%8C%E4%B8%9A%E6%8B%86%E6%94%BE%E5%88%A9%E7%8E%87%EF%BC%89" class="pager-prev" title="Shibor（上海银行间同业拆放利率）">← Shibor（上海银行间同业拆放利率）</a><span class="pager-disabled">已是最后一篇 →</span></nav>
+
+<div class="term-related">
+  <h3>关联词条</h3>
+  <div class="related-links"><a href="AI%E6%99%BA%E8%83%BD%E4%BD%93">AI智能体</a> · <a href="AI%E7%AE%97%E5%8A%9B">AI算力</a> · <a href="AI%E6%B3%A1%E6%B2%AB">AI泡沫</a> · <a href="%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%88AI%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%EF%BC%89">英伟达（AI芯片巨头）</a></div>
+</div>
+
+
+<div class="term-back"><a href="/">← 返回投资词典</a></div>
+
+<div class="term-footer-spacer"></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var urlEl = document.querySelector('.qr-popup-url');
+  if (urlEl) urlEl.textContent = window.location.href;
+});
+
+function copyPageUrl() {
+  navigator.clipboard.writeText(window.location.href).then(function() {
+    var t = document.getElementById('copyToast');
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 2000);
+  }).catch(function() {
+    // fallback
+    var ta = document.createElement('textarea');
+    ta.value = window.location.href;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    var t = document.getElementById('copyToast');
+    t.classList.add('show');
+    setTimeout(function() { t.classList.remove('show'); }, 2000);
+  });
+}
+
+function shareToWeibo() {
+  var url = encodeURIComponent(window.location.href);
+  var title = encodeURIComponent(document.title);
+  window.open('https://service.weibo.com/share/share.php?url=' + url + '&title=' + title, '_blank', 'noopener,width=600,height=500');
+}
+</script>
+
+<!-- Mangofolio 系列导航 -->
+<footer class="mangofolio-nav">
+  
+  <span class="mf-label">Mangofolio 系列</span>
+  <a href="https://dictionary.mangofolio.com">投资词典 Dictionary</a>
+  <a href="https://brain.mangofolio.com">投资大脑 Brain</a>
+  <a href="https://buddy.mangofolio.com">投资伙伴 Buddy</a>
+  <a href="https://forge.mangofolio.com">市场观察 View</a>
+  <a href="https://fintools.mangofolio.com" style="color:var(--accent);">财务工具箱 FinTools</a>
+  <span class="mf-note">内容由 AI 生成，仅供学习参考，不构成投资建议</span>
+  <span class="mf-note"><a href="/privacy">隐私政策</a> · <a href="/terms-of-service">用户协议</a></span>
+</footer>
+
+<script src="../js/knowledge-card.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js')})}</script>
+<script defer src="../js/tracker.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  if (typeof window.track !== 'function') return;
+  var word = document.title.replace(/\u4ec0\u4e48\u610f\u601d.*/, '').trim();
+  if (!word) {
+    var h1 = document.querySelector('h1.main-title, h1');
+    if (h1) word = h1.textContent.trim();
+  }
+  if (word) window.track('word_lookup', { word: word });
+});
+</script>
+</body>
+</html>
