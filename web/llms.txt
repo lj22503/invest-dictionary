@@ -1,6 +1,6 @@
 # 投资词典 Invest Dictionary
 
-> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1204 个词条。
+> 投资术语，说人话，不装逼。覆盖货币、股票、基金、债券、保险、房产、宏观、AI 金融等 22 个篇章、1206 个词条。
 > 网址：https://dictionary.mangofolio.com
 
 ## 首页
@@ -25,7 +25,7 @@
 
     curl -s https://dictionary.mangofolio.com/api/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 
-## 词条（共 1204 条）
+## 词条（共 1206 条）
 - [货币](https://dictionary.mangofolio.com/terms/%E8%B4%A7%E5%B8%81): 你手里攥着的100块
 - [信用](https://dictionary.mangofolio.com/terms/%E4%BF%A1%E7%94%A8): 全世界最贵的三个字
 - [M0 / M1 / M2（货币供应量）](https://dictionary.mangofolio.com/terms/M0%20_%20M1%20_%20M2%EF%BC%88%E8%B4%A7%E5%B8%81%E4%BE%9B%E5%BA%94%E9%87%8F%EF%BC%89): 你家三个钱包，就是央行的小抄
@@ -1230,10 +1230,12 @@
 - [经常项目外汇管理](https://dictionary.mangofolio.com/terms/%E7%BB%8F%E5%B8%B8%E9%A1%B9%E7%9B%AE%E5%A4%96%E6%B1%87%E7%AE%A1%E7%90%86): 一句话：管的是“过日子的跨境钱”
 - [Shibor（上海银行间同业拆放利率）](https://dictionary.mangofolio.com/terms/Shibor%EF%BC%88%E4%B8%8A%E6%B5%B7%E9%93%B6%E8%A1%8C%E9%97%B4%E5%90%8C%E4%B8%9A%E6%8B%86%E6%94%BE%E5%88%A9%E7%8E%87%EF%BC%89): 一句话：银行之间互相借钱的“挂牌报价”
 - [AI安全](https://dictionary.mangofolio.com/terms/AI%E5%AE%89%E5%85%A8): 一句话：AI 不只帮你写稿，也在帮黑客找门
+- [抗量子密码](https://dictionary.mangofolio.com/terms/%E6%8A%97%E9%87%8F%E5%AD%90%E5%AF%86%E7%A0%81): 换锁，不是因为现在被撬了
+- [REITs 网下询价](https://dictionary.mangofolio.com/terms/REITs%20%E7%BD%91%E4%B8%8B%E8%AF%A2%E4%BB%B7): 机构先出价，你再决定买不买
 
 ## 词库与指南
-- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1204 个词条按篇章全部列出，支持搜索与章节筛选
-- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1204 个词条排成一张表，每个一句话，支持即时筛选
+- [全部词条（词库）](https://dictionary.mangofolio.com/dictionary): 1206 个词条按篇章全部列出，支持搜索与章节筛选
+- [理财术语速查表](https://dictionary.mangofolio.com/cheatsheet): 1206 个词条排成一张表，每个一句话，支持即时筛选
 - [使用指南（8 个场景）](https://dictionary.mangofolio.com/guide): 8 个场景 × 提示词样例 × 对应 Skill，照抄就能用
 - [隐私政策](https://dictionary.mangofolio.com/privacy): 信息收集与使用说明
 - [用户协议](https://dictionary.mangofolio.com/terms-of-service): 服务边界与不构成投资建议的约定
