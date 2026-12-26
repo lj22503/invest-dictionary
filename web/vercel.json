@@ -4252,6 +4252,16 @@
       "source": "/terms/Shibor.html",
       "destination": "/terms/Shibor（上海银行间同业拆放利率）",
       "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85",
+      "destination": "/terms/圣诞行情（Santa Claus Rally）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85.html",
+      "destination": "/terms/圣诞行情（Santa Claus Rally）",
+      "permanent": true
     }
   ],
   "headers": [
