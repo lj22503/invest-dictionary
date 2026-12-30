@@ -31,9 +31,17 @@ export default async function handler(req) {
     const date = data.date || '';
     const items = Array.isArray(data.items) ? data.items : [];
     const summary = data.summary || '';
+    // 有数据才允许边缘缓存：每日热词按天更新，5 分钟延迟无感；
+    // 空数据/未写入时保持 no-store，避免把"空"缓存住让首页空白 5 分钟。
+    const hasData = items.length > 0 || date !== '';
     return new Response(JSON.stringify({ ok: true, date, items, summary }), {
       status: 200,
-      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': hasData
+          ? 'public, s-maxage=300, stale-while-revalidate=600'
+          : 'no-store'
+      }
     });
   } catch (e) {
     // 读取异常按无数据处理，前端走兜底
