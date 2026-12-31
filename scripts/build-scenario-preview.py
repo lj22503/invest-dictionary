@@ -164,6 +164,7 @@ def main():
     .card h2 {{ font-size: 18px; }}
   }}
 </style>
+<script defer data-site="a7s_IKhubrquCXoLVqQaKfLIxlIIwzkalZhLpJLOIpzBRqtxQJJUuWyPEvXnmJbLrHER" data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>
 </head>
 <body>
 <div class="wrap">

@@ -233,6 +233,7 @@ def build(d):
     }
     L.append('<script type="application/ld+json">%s</script>'
              % json.dumps(ld, ensure_ascii=False, separators=(",", ":")))
+    L.append('<script defer data-site="a7s_IKhubrquCXoLVqQaKfLIxlIIwzkalZhLpJLOIpzBRqtxQJJUuWyPEvXnmJbLrHER" data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>')
     L.append('</head>')
     L.append('<body class="cheat-page">')
     L.append(SITE_HEADER)
