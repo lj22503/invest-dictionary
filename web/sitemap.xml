@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dictionary.mangofolio.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dictionary.mangofolio.com/dictionary</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dictionary.mangofolio.com/cheatsheet</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -185,6 +185,12 @@
     <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dictionary.mangofolio.com/hot/2027-01-01</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dictionary.mangofolio.com/hot/2026-12-31</loc>
@@ -7634,7 +7640,19 @@
   </url>
   <url>
     <loc>https://dictionary.mangofolio.com/terms/%E5%A4%96%E5%8D%96%E5%B9%B3%E5%8F%B0%E8%A1%A5%E8%B4%B4</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dictionary.mangofolio.com/terms/%E9%A2%84%E4%BB%98%E5%8D%A1%EF%BC%88%E5%82%A8%E5%80%BC%E8%B4%A6%E6%88%B7%E8%BF%90%E8%90%A5%E2%85%A1%E7%B1%BB%EF%BC%89</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dictionary.mangofolio.com/terms/%E8%BF%9B%E5%8F%A3%E6%9A%82%E5%AE%9A%E7%A8%8E%E7%8E%87%EF%BC%882027%E5%B9%B4%E5%85%B3%E7%A8%8E%E8%B0%83%E6%95%B4%EF%BC%89</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

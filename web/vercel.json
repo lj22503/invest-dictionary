@@ -4262,6 +4262,26 @@
       "source": "/terms/%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85.html",
       "destination": "/terms/圣诞行情（Santa Claus Rally）",
       "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%9B%E5%8F%A3%E6%9A%82%E5%AE%9A%E7%A8%8E%E7%8E%87",
+      "destination": "/terms/进口暂定税率（2027年关税调整）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E8%BF%9B%E5%8F%A3%E6%9A%82%E5%AE%9A%E7%A8%8E%E7%8E%87.html",
+      "destination": "/terms/进口暂定税率（2027年关税调整）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%84%E4%BB%98%E5%8D%A1",
+      "destination": "/terms/预付卡（储值账户运营Ⅱ类）",
+      "permanent": true
+    },
+    {
+      "source": "/terms/%E9%A2%84%E4%BB%98%E5%8D%A1.html",
+      "destination": "/terms/预付卡（储值账户运营Ⅱ类）",
+      "permanent": true
     }
   ],
   "headers": [
