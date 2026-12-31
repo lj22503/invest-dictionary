@@ -20,6 +20,7 @@ stamp-freshness.py —— 全站「新鲜度信号」落章（SEO P0-3）
 
 用法：python scripts/stamp-freshness.py [--dry]
 """
+import hashlib
 import io
 import json
 import os
@@ -34,6 +35,11 @@ TERMS_MD = os.path.join(WEB, "terms_md")
 
 MAIN_PAGES = ["index.html", "dictionary.html", "guide.html", "about.html",
               "privacy.html", "terms-of-service.html"]
+
+# 内容指纹台账：记录每个页面「去掉日期行之后」的内容指纹与已盖章日期。
+# 有了它，日期只在内容真的变化时才前进；重建脚本无条件重写全部词条页、
+# 提交动作本身、mtime 抖动，都不再推动日期。见 content_fp() 说明。
+STATE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".stamp-state.json")
 
 DRY = "--dry" in sys.argv
 
@@ -144,10 +150,67 @@ def add_date_modified(blk, date):
     return blk, False
 
 
-def process(path, with_visible):
+def _content_fp(text):
+    """内容指纹：抹掉日期行之后算 sha1。
+
+    为什么要有这层：原来日期取的是「该文件最后一次提交时间」，而盖章产生的
+    提交本身又把这个时间往前推一天，第二天再跑就全部再改一遍，形成自激循环；
+    本机 PATH 里没有 git 时更糟——git 调用抛错被吞掉，日期整体回退到 mtime，
+    而重建脚本每天重写全部词条页，mtime 天天是当天，于是每天全量翻新。
+    改成「内容指纹没变就沿用原日期」后，重建、提交、mtime 抖动都不再推动日期，
+    只有正文真的改了才前进。
+    """
+    t = DATE_KEY_RE.sub('"dateModified": "X"', text)
+    t = re.sub(r'最后更新：\d{4}-\d{2}-\d{2}', '最后更新：X', t)
+    return hashlib.sha1(t.encode("utf-8")).hexdigest()
+
+
+def _current_date(text):
+    m = DATE_KEY_RE.search(text)
+    if m:
+        d = re.search(r'\d{4}-\d{2}-\d{2}', m.group(0))
+        if d:
+            return d.group(0)
+    m = re.search(r'最后更新：(\d{4}-\d{2}-\d{2})', text)
+    if m:
+        return m.group(1)
+    return None
+
+
+def _load_state():
+    try:
+        with io.open(STATE_PATH, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def _save_state(st):
+    if DRY:
+        return
+    with io.open(STATE_PATH, "w", encoding="utf-8", newline="") as f:
+        json.dump(st, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def process(path, with_visible, state=None):
     raw = io.open(path, encoding="utf-8", newline="").read()
     stat = os.stat(path)
-    date = stamp_date(path)
+    rel = os.path.relpath(path, ROOT).replace("\\", "/")
+    fp = _content_fp(raw)
+    prev = state.get(rel) if isinstance(state, dict) else None
+    cur = _current_date(raw)
+
+    if prev is not None and prev.get("h") == fp:
+        # 内容没变：日期钉死在上次盖章值
+        date = prev.get("d") or cur or stamp_date(path)
+    elif prev is None:
+        # 首次建账：沿用页面现有日期，避免一次性把历史页面全部改成今天
+        date = cur or stamp_date(path)
+    else:
+        # 内容确实变了：用今天
+        date = time.strftime("%Y-%m-%d")
+
     t = raw
     changed = False
 
@@ -183,21 +246,26 @@ def process(path, with_visible):
         io.open(path, "w", encoding="utf-8", newline="").write(t)
         # 还原 mtime：盖章不算内容更新，否则下一轮日期自引用漂移
         os.utime(path, (stat.st_atime, stat.st_mtime))
+    if isinstance(state, dict):
+        # 用写盘后的内容记指纹：只改了日期行，指纹与写盘前一致
+        state[rel] = {"h": _content_fp(t), "d": date}
     return changed
 
 
 def main():
+    state = _load_state()
     n = 0
     for f in sorted(os.listdir(TERMS)):
         if not f.endswith(".html"):
             continue
-        if process(os.path.join(TERMS, f), with_visible=True):
+        if process(os.path.join(TERMS, f), with_visible=True, state=state):
             n += 1
     m = 0
     for name in MAIN_PAGES:
         p = os.path.join(WEB, name)
-        if os.path.exists(p) and process(p, with_visible=False):
+        if os.path.exists(p) and process(p, with_visible=False, state=state):
             m += 1
+    _save_state(state)
     print("%s词条页 %d 个 / 主页面 %d 个 已盖章（新鲜度 dateModified）"
           % ("[dry] " if DRY else "", n, m))
     return 0

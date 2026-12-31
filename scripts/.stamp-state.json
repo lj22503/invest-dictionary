@@ -1,0 +1,4886 @@
+{
+ "web/about.html": {
+  "d": "2026-12-25",
+  "h": "3a3c91630a50c0fd57bbb1a67bb8fcf473f10c81"
+ },
+ "web/dictionary.html": {
+  "d": "2026-12-31",
+  "h": "4d97e6bfefab955d84d9f17577ba68eef91047b5"
+ },
+ "web/guide.html": {
+  "d": "2026-12-25",
+  "h": "0beb012ec026bedfa5541d1eebd1091bf9108dea"
+ },
+ "web/index.html": {
+  "d": "2026-12-31",
+  "h": "224434df6bed3023f50b5c13aa9c4b09dee8607c"
+ },
+ "web/privacy.html": {
+  "d": "2026-12-25",
+  "h": "b6c888b79b27c493e7b10f4d263fd749d99b2a88"
+ },
+ "web/terms-of-service.html": {
+  "d": "2026-12-25",
+  "h": "cd59f69fe1a87ad70d49e912d5179f659b62e346"
+ },
+ "web/terms/14天期逆回购.html": {
+  "d": "2026-12-29",
+  "h": "44f8350717bbecea414af3a7b6d37fb71bcc29d1"
+ },
+ "web/terms/4321法则.html": {
+  "d": "2026-12-29",
+  "h": "ec4477473a7dd9bfae793636079f0d42075e52e7"
+ },
+ "web/terms/52周存钱法.html": {
+  "d": "2026-12-29",
+  "h": "4bf5e1297d212eb580497b58631e84fcc8fd819d"
+ },
+ "web/terms/5年期存款利率.html": {
+  "d": "2026-12-29",
+  "h": "0b2ec1f351eb4b20de50c40fa93befca201c0c2c"
+ },
+ "web/terms/714高炮.html": {
+  "d": "2026-12-29",
+  "h": "c304e39b47a6d1edb244712d0f3df6f337518f94"
+ },
+ "web/terms/72 法则.html": {
+  "d": "2026-12-29",
+  "h": "21fc0a91ce7f756f55a88b9225d9d95d15bd3cd3"
+ },
+ "web/terms/ADR（美国存托凭证）.html": {
+  "d": "2026-12-29",
+  "h": "677b240c37da9eb15794feb68a9f89a498a17683"
+ },
+ "web/terms/AI 通胀.html": {
+  "d": "2026-12-29",
+  "h": "c6a0bade8a4269d88b9f3bfc42f32b8e30331903"
+ },
+ "web/terms/AI安全.html": {
+  "d": "2026-12-25",
+  "h": "a64769fd6a97079b0c9215e991f74bbb52a0abb8"
+ },
+ "web/terms/AI智能体.html": {
+  "d": "2026-12-29",
+  "h": "f12fc33279013a99af567121bc74e692d753267a"
+ },
+ "web/terms/AI泡沫.html": {
+  "d": "2026-12-29",
+  "h": "b3852a5ec56886782cee30488c742245e215eea5"
+ },
+ "web/terms/AI算力.html": {
+  "d": "2026-12-29",
+  "h": "184f21faa03ade2d229b88d3a952e9a1730262f4"
+ },
+ "web/terms/AI荐股 _ 直播荐股.html": {
+  "d": "2026-12-29",
+  "h": "912e9f85e85c8b129893f6e0229eda8efda8461a"
+ },
+ "web/terms/AI资本开支.html": {
+  "d": "2026-12-29",
+  "h": "296a9b58084b21c5d1a1325c51b8d761c984fd38"
+ },
+ "web/terms/A类 _ C类基金.html": {
+  "d": "2026-12-29",
+  "h": "d270346741615ccafd644e5551da407c6795b5dd"
+ },
+ "web/terms/A股 _ H股 _ 美股 _ B股.html": {
+  "d": "2026-12-29",
+  "h": "28cf3bef2a005a18c970e537a60b9d19736e6609"
+ },
+ "web/terms/CAPM.html": {
+  "d": "2026-12-29",
+  "h": "c1870280852943c00eeb1ea0233f15e7f2abe7ee"
+ },
+ "web/terms/CPI（居民消费价格指数）.html": {
+  "d": "2026-12-29",
+  "h": "fdf442ae948d6ee03ebdd8d82b7310df89aa5ac6"
+ },
+ "web/terms/CPO（共封装光学）.html": {
+  "d": "2026-12-29",
+  "h": "4726ac03f4d63b59fb4c43412dcb7357f337a1b7"
+ },
+ "web/terms/CRS.html": {
+  "d": "2026-12-29",
+  "h": "a5994003de9b82bb738773251a02df74bfd37865"
+ },
+ "web/terms/CTA 策略.html": {
+  "d": "2026-12-29",
+  "h": "eb32e45550c38c1de34ff2109ac9c5945b581f70"
+ },
+ "web/terms/DCF（现金流折现估值）.html": {
+  "d": "2026-12-29",
+  "h": "8c05260588a56861ccdf8c9501f7959805f7eb57"
+ },
+ "web/terms/DR001.html": {
+  "d": "2026-12-29",
+  "h": "54cf0edf7e5e3811c6b8d4599d5afaf5d31e3492"
+ },
+ "web/terms/DR利率.html": {
+  "d": "2026-12-29",
+  "h": "ea39b3a82b7bb64a1ac07b078ece18afbc11cd2c"
+ },
+ "web/terms/DeFi.html": {
+  "d": "2026-12-29",
+  "h": "449bdeef39c778406adeb4215952532039d8d13a"
+ },
+ "web/terms/DeepSeek API涨价.html": {
+  "d": "2026-12-29",
+  "h": "ed8623f79efabf0b79f7a7e04c7b5e554fc6962e"
+ },
+ "web/terms/ESG投资.html": {
+  "d": "2026-12-29",
+  "h": "aeda38a319a489c68842e76d5489912bb6cadf8f"
+ },
+ "web/terms/ETF举牌.html": {
+  "d": "2026-12-29",
+  "h": "74f0a3b42bbcf33489bce9ee022e3b404013fb5d"
+ },
+ "web/terms/ETF折溢价（溢价率与折价率）.html": {
+  "d": "2026-12-29",
+  "h": "4a3b31604b52513e4b4e32e4f8b4b9a95b31c5e3"
+ },
+ "web/terms/ETF联接基金.html": {
+  "d": "2026-12-29",
+  "h": "0f8a949f15ffc126c14ad19ad1850f88f1d3dbfe"
+ },
+ "web/terms/ETF（交易型开放式指数基金）.html": {
+  "d": "2026-12-29",
+  "h": "3059a0eb5bae67216433c75d39ddd44be4642c01"
+ },
+ "web/terms/EV_EBITDA.html": {
+  "d": "2026-12-29",
+  "h": "4bcd2713f923dfd1f1a444438162d70c0ac96b3d"
+ },
+ "web/terms/FATCA.html": {
+  "d": "2026-12-29",
+  "h": "dd138c2c6903973c7b6ffc802978be5177ec62bc"
+ },
+ "web/terms/FIRE（财务独立提前退休）.html": {
+  "d": "2026-12-29",
+  "h": "5f00ef0d5660cf74b8dc5c699fc140fed7fb97a3"
+ },
+ "web/terms/FOF（基金中的基金）.html": {
+  "d": "2026-12-29",
+  "h": "5077908cba44f0e4d3599131641169f5c92b3a9b"
+ },
+ "web/terms/FOMO（害怕踏空）.html": {
+  "d": "2026-12-29",
+  "h": "f13e23c106ed5e6c41cb1e2433516deae0ea8468"
+ },
+ "web/terms/FaceTime _ AI换脸诈骗.html": {
+  "d": "2026-12-29",
+  "h": "9d00d7934cd2975a95ca625a79c9dde365b2ffcc"
+ },
+ "web/terms/GDP增速目标.html": {
+  "d": "2026-12-29",
+  "h": "20694449a4fb03ed20f17f5fee2f70dbd22b1654"
+ },
+ "web/terms/GDP平减指数.html": {
+  "d": "2026-12-29",
+  "h": "40e22855da1febed8ec72af9d95fd500f523bd86"
+ },
+ "web/terms/GDP（名义GDP vs 实际GDP）.html": {
+  "d": "2026-12-29",
+  "h": "e632b7196d6240ca9132454eaa8bb7d556bc4891"
+ },
+ "web/terms/Gas费.html": {
+  "d": "2026-12-29",
+  "h": "dd5574bb52988de19d388c646049c2108a9c7d04"
+ },
+ "web/terms/ICO _ IDO _ IEO.html": {
+  "d": "2026-12-29",
+  "h": "8e091d2512f2753c77fbcbc6cd64a891a6bb2cd1"
+ },
+ "web/terms/IRR（内部收益率 _ 分期真实利率）.html": {
+  "d": "2026-12-29",
+  "h": "740f61a2527814373d3b33f77d15ad43e98fc042"
+ },
+ "web/terms/KDJ _ RSI.html": {
+  "d": "2026-12-29",
+  "h": "e0cb6d98fe3f4d5d8bb8b0216e4c7903bcf38d23"
+ },
+ "web/terms/K型分化（K型复苏）.html": {
+  "d": "2026-12-29",
+  "h": "00c957643469990a123febf2b2f8a151d18aceaf"
+ },
+ "web/terms/K线 _ 蜡烛图.html": {
+  "d": "2026-12-29",
+  "h": "bacf1bac3294ebe9406263b82b552988d9d2516b"
+ },
+ "web/terms/LOF（上市开放式基金）.html": {
+  "d": "2026-12-29",
+  "h": "524e789c4b5b858aae5d7d1af45d1888762d689e"
+ },
+ "web/terms/LPR 重定价.html": {
+  "d": "2026-12-29",
+  "h": "c419714faf27a7cce7ffbb04d74be2f70e391cbc"
+ },
+ "web/terms/LPR（贷款市场报价利率）.html": {
+  "d": "2026-12-29",
+  "h": "07f8f4615417f374bc05105482c64ae42b0a4a55"
+ },
+ "web/terms/Layer2.html": {
+  "d": "2026-12-29",
+  "h": "bb49fe2a56ba9fc3bf9edbbf6d9e887c1266dcbb"
+ },
+ "web/terms/M0 _ M1 _ M2（货币供应量）.html": {
+  "d": "2026-12-29",
+  "h": "7b2b6bd55c9516c3c90b32c9e4a37b80db472725"
+ },
+ "web/terms/M1-M2剪刀差.html": {
+  "d": "2026-12-29",
+  "h": "c65341394ec8dd38930f009b78631e42ea5739aa"
+ },
+ "web/terms/MACD.html": {
+  "d": "2026-12-29",
+  "h": "3533fcc181f2bba58d8f33694e4e667d994b3f45"
+ },
+ "web/terms/MLCC（多层陶瓷电容器）.html": {
+  "d": "2026-12-29",
+  "h": "e284028b4aff4e332e2f82235c72a0373f7f2900"
+ },
+ "web/terms/MLF（中期借贷便利_麻辣粉）.html": {
+  "d": "2026-12-29",
+  "h": "244fa2ba1734825ff5e52ce45b13eb950b9f7cdd"
+ },
+ "web/terms/MSCI中国指数.html": {
+  "d": "2026-12-29",
+  "h": "d8d4989da046cf4f9689dcfaa3045b8b46e321eb"
+ },
+ "web/terms/NFC _ 刷脸支付.html": {
+  "d": "2026-12-29",
+  "h": "3f3c28d867f9acdd95e3ce6b57528ab7bb177c4f"
+ },
+ "web/terms/NFT.html": {
+  "d": "2026-12-29",
+  "h": "e2199b4537e3bf9c104e4ceb03aeb19e8b8b9c89"
+ },
+ "web/terms/OMO（公开市场操作 _ 7天逆回购）.html": {
+  "d": "2026-12-29",
+  "h": "4f2d043f88e8a4accf5ddf838e35fae3864419ce"
+ },
+ "web/terms/PEG.html": {
+  "d": "2026-12-29",
+  "h": "106aeacb4c2740932471070ee74b982a3324a413"
+ },
+ "web/terms/PMI（采购经理指数，经济体温计）.html": {
+  "d": "2026-12-31",
+  "h": "84b2cc5fa41162b58f9e26afb221583fb65938bb"
+ },
+ "web/terms/PPI（工业生产者出厂价格指数）.html": {
+  "d": "2026-12-29",
+  "h": "db441057a3c672b1d709083dbe7ff410dadf0e4e"
+ },
+ "web/terms/PSL（抵押补充贷款）.html": {
+  "d": "2026-12-29",
+  "h": "4d2931a1a154607ec34ff40834a2d4d545e7de42"
+ },
+ "web/terms/QDII基金（投资海外）.html": {
+  "d": "2026-12-29",
+  "h": "5c59d14f1895c4f650ebeb0e121740991a5f38a7"
+ },
+ "web/terms/QFII _ 外资.html": {
+  "d": "2026-12-29",
+  "h": "a3dc938b51d2116917a8e2b0f364a0d7d835ea53"
+ },
+ "web/terms/REITs 打新.html": {
+  "d": "2026-12-29",
+  "h": "f33dbe9953b7a7bdc78935d3643486aef31c58b5"
+ },
+ "web/terms/REITs 指数.html": {
+  "d": "2026-12-29",
+  "h": "2bf65cf1e269ca46fa47bfd3268ca3b37b7e2a7e"
+ },
+ "web/terms/REITs 网下询价.html": {
+  "d": "2026-12-29",
+  "h": "2dc74c5cfd107ee4ee8fdb23dd263879e64e53fa"
+ },
+ "web/terms/REITs（房地产投资信托基金）.html": {
+  "d": "2026-12-29",
+  "h": "ea66a5761b60a590bde84f6282268c5fda506699"
+ },
+ "web/terms/ROA.html": {
+  "d": "2026-12-29",
+  "h": "35508547961bd33e4367d388503521640e6d7607"
+ },
+ "web/terms/ROIC（投入资本回报率）.html": {
+  "d": "2026-12-29",
+  "h": "70d1fe58b86545b57c17c4422c882c57ff6e3fd7"
+ },
+ "web/terms/SLF _ 常备借贷便利.html": {
+  "d": "2026-12-29",
+  "h": "3a166cb58d1980fd55ea673be53d8118c9f7e251"
+ },
+ "web/terms/SLF（常备借贷便利_酸辣粉）.html": {
+  "d": "2026-12-29",
+  "h": "3776bc96e2ad211dfc2c819329d32e06281c272a"
+ },
+ "web/terms/ST股 _ST股（退市风险警示）.html": {
+  "d": "2026-12-29",
+  "h": "e5166ef94948b6c5eb94395ae074e80d9403b8ed"
+ },
+ "web/terms/Shibor（上海银行间同业拆放利率）.html": {
+  "d": "2026-12-25",
+  "h": "641cb51dc3928fbac930ed3363fd513b2bb1a189"
+ },
+ "web/terms/T+0 _ T+1（何时能卖出）.html": {
+  "d": "2026-12-29",
+  "h": "2f387c38519219a7753a98ea99e4fa4c5b259214"
+ },
+ "web/terms/Tokenomics _ 代币经济.html": {
+  "d": "2026-12-29",
+  "h": "57007a16c946bbdbd4f3b3fdaf45703a9d30284e"
+ },
+ "web/terms/Token贷.html": {
+  "d": "2026-12-29",
+  "h": "778f306dfa44bed271c8fc30a658ec54bb3d6008"
+ },
+ "web/terms/VIX（恐慌指数）.html": {
+  "d": "2026-12-29",
+  "h": "75a0f48e3eb59f8161472757f312501ea241854d"
+ },
+ "web/terms/VaR（在险价值）.html": {
+  "d": "2026-12-29",
+  "h": "deeb1bd07220f5d4703fcf083697ed02e33ab4da"
+ },
+ "web/terms/XIRR（不定期现金流的内部收益率）.html": {
+  "d": "2026-12-29",
+  "h": "b24f8d87be7694d2e524dda902cf27260b8f9ad8"
+ },
+ "web/terms/Ⅱ类户 _ Ⅲ类户.html": {
+  "d": "2026-12-29",
+  "h": "ad91711ffa7ea99575c715ae1d21497c0939c407"
+ },
+ "web/terms/一级市场 vs 二级市场.html": {
+  "d": "2026-12-29",
+  "h": "b1eb66c5cd9a4683ad115a6aa152fbaf4f22cde7"
+ },
+ "web/terms/七日年化收益率.html": {
+  "d": "2026-12-29",
+  "h": "f36b985b0df7b400b1a9ee7d0ee145c80ab00e76"
+ },
+ "web/terms/万能险.html": {
+  "d": "2026-12-29",
+  "h": "ba2f16fe3af804a31746dc9ed0984efce24a0cd0"
+ },
+ "web/terms/三支柱养老体系.html": {
+  "d": "2026-12-29",
+  "h": "7d80fc96e39b167192525b839a6d84c22008ad69"
+ },
+ "web/terms/三方存管.html": {
+  "d": "2026-12-29",
+  "h": "8bf33fe48d68d371057ad9e7bdbfe793adf4c1af"
+ },
+ "web/terms/上岸.html": {
+  "d": "2026-12-29",
+  "h": "06131c86c0f878aced6a8751d65cec773dda6ec0"
+ },
+ "web/terms/上证50.html": {
+  "d": "2026-12-29",
+  "h": "d84fd24568b8f39ed7458ebfb6a75c1725fc68ec"
+ },
+ "web/terms/上证指数.html": {
+  "d": "2026-12-29",
+  "h": "70a4ce382ad1bedd275ce217ac5a1b4cbb41ca32"
+ },
+ "web/terms/上车 _ 下车.html": {
+  "d": "2026-12-29",
+  "h": "edd211ff18a2e3ef88360d24753180fb154e06d8"
+ },
+ "web/terms/不良率 _ 拨备覆盖率.html": {
+  "d": "2026-12-29",
+  "h": "e55e345d3a17940683ff87b7031f0348e52a430f"
+ },
+ "web/terms/专户 _ 集合资管.html": {
+  "d": "2026-12-29",
+  "h": "c92c476a2ef4e2008dd5f20c6bd9db836312c7db"
+ },
+ "web/terms/专项债（地方基建的钱从哪来）.html": {
+  "d": "2026-12-29",
+  "h": "8a2dd6997c42be3e4deebf8baa66bc9d3e8e98c7"
+ },
+ "web/terms/专项附加扣除.html": {
+  "d": "2026-12-29",
+  "h": "c6eb11d7bb12899e7bdf6bf3f3086f346addc6fd"
+ },
+ "web/terms/世界银行.html": {
+  "d": "2026-12-29",
+  "h": "bddf249e7594721a0bc68032c22702964d6e80ef"
+ },
+ "web/terms/业绩暴雷.html": {
+  "d": "2026-12-29",
+  "h": "5292cb90cb51eaa517fb280a00a2b9e70df4084a"
+ },
+ "web/terms/业绩比较基准.html": {
+  "d": "2026-12-29",
+  "h": "878ed10c27999075b65b7ebcda1596b8e4e21065"
+ },
+ "web/terms/业绩预告 _ 业绩快报.html": {
+  "d": "2026-12-29",
+  "h": "1cdd5a0bbc56b61277cfebd3559a86f5a462663b"
+ },
+ "web/terms/两融余额.html": {
+  "d": "2026-12-29",
+  "h": "f0ffd2207f1905c75a9738a50c4682dc05771811"
+ },
+ "web/terms/丧葬费 _ 抚恤金.html": {
+  "d": "2026-12-29",
+  "h": "44b254e652ed1a1db328389c04daf951100bd144"
+ },
+ "web/terms/个人住房贷款.html": {
+  "d": "2026-12-29",
+  "h": "f442c06dca541d75413271c18e948e557a98a5da"
+ },
+ "web/terms/个人养老金账户（抵税新政）.html": {
+  "d": "2026-12-29",
+  "h": "83883029f00da4aea319d47d0d717ee05e94e671"
+ },
+ "web/terms/个人所得税.html": {
+  "d": "2026-12-29",
+  "h": "2f3568044ea5e477491d7b3d566fa893b73c7b34"
+ },
+ "web/terms/个人消费贷款贴息.html": {
+  "d": "2026-12-31",
+  "h": "f415eaf168f944d4f921b78daafa53c53bc419a3"
+ },
+ "web/terms/个人破产.html": {
+  "d": "2026-12-29",
+  "h": "015121fba658358ff22787ccc35d9540209ad416"
+ },
+ "web/terms/个人账户养老金（累计制）.html": {
+  "d": "2026-12-29",
+  "h": "fa53223f6d3bba4d45d9a204f73a5b3940c13713"
+ },
+ "web/terms/个税 APP.html": {
+  "d": "2026-12-29",
+  "h": "74ee1226334cb6a84ce7ed03aad41bb98939a0c0"
+ },
+ "web/terms/个税汇算清缴.html": {
+  "d": "2026-12-29",
+  "h": "af9a4d3662bd954813c5dccf2aada348a0eecea4"
+ },
+ "web/terms/个税起征点（免征额）.html": {
+  "d": "2026-12-29",
+  "h": "809edead0e9a009862d7dbc5faa244f51aebcc92"
+ },
+ "web/terms/个股 _ ETF _ 股指期权.html": {
+  "d": "2026-12-29",
+  "h": "67cdaacd583e2b7bfc4efc1fb2e18803f25e7fa9"
+ },
+ "web/terms/中央国库现金定存.html": {
+  "d": "2026-12-29",
+  "h": "4984946fec92c73ea344625e186fdb6ab3d3debd"
+ },
+ "web/terms/中央经济工作会议.html": {
+  "d": "2026-12-29",
+  "h": "4981a2a38d3bc915784caa45bb149f489a8ba515"
+ },
+ "web/terms/中央银行.html": {
+  "d": "2026-12-29",
+  "h": "795a75a3caf3d76de6b3a01bba947925766722b9"
+ },
+ "web/terms/中央银行票据.html": {
+  "d": "2026-12-29",
+  "h": "6328a3b2b206a3314419716900e571ec9732668b"
+ },
+ "web/terms/中奖 _ 退税 _ 补贴诈骗.html": {
+  "d": "2026-12-29",
+  "h": "e3f64eca42831fa0b5cbba7d3041130c8cfdc86e"
+ },
+ "web/terms/中期分红.html": {
+  "d": "2026-12-29",
+  "h": "a272d2ce2e882e3a921afdaa17e3fdfe1826e44c"
+ },
+ "web/terms/中期票据.html": {
+  "d": "2026-12-29",
+  "h": "d89254bd4be6fbebdf0c275a154cfb4db27682a1"
+ },
+ "web/terms/中概股.html": {
+  "d": "2026-12-29",
+  "h": "31da9e5681d369dd367115b8ba5a7b3956c930db"
+ },
+ "web/terms/中特估.html": {
+  "d": "2026-12-29",
+  "h": "6d52c3456012f49205cd4d47e0a5975df879adaa"
+ },
+ "web/terms/中盘股.html": {
+  "d": "2026-12-29",
+  "h": "afc8b55560e021af1a2b2e3e53af040475f18077"
+ },
+ "web/terms/中签率.html": {
+  "d": "2026-12-29",
+  "h": "779e4e2bbc9831235513556d76ffaaaa85de9c4f"
+ },
+ "web/terms/中美经贸磋商.html": {
+  "d": "2026-12-29",
+  "h": "7f300452f58b6ccd3d3037b28208471c0f81a014"
+ },
+ "web/terms/中证1000.html": {
+  "d": "2026-12-29",
+  "h": "c1bd28685d9002543fdde3898dbcf74a6f7fe462"
+ },
+ "web/terms/中证500.html": {
+  "d": "2026-12-29",
+  "h": "6353fccc4992623aec489c36d04ee9c0127d741e"
+ },
+ "web/terms/中长期资金入市.html": {
+  "d": "2026-12-29",
+  "h": "195f3fd66dc70046c72f5cbfd5f29b016be20aa8"
+ },
+ "web/terms/主力 _ 庄家（操纵市场）.html": {
+  "d": "2026-12-29",
+  "h": "3fc9828a47c198140c8977f91bb7b6e58bdcfe30"
+ },
+ "web/terms/主力合约.html": {
+  "d": "2026-12-29",
+  "h": "6e57b8ab51abe70038e5f9b9cbc0aa7df85e5ae4"
+ },
+ "web/terms/主动 vs 被动.html": {
+  "d": "2026-12-29",
+  "h": "55bc32744f9a4d1678e90b23be114481b1ef6477"
+ },
+ "web/terms/主动ETF.html": {
+  "d": "2026-12-29",
+  "h": "89f0f3754b5897422a8cadf97272ec6b6c3b9ce3"
+ },
+ "web/terms/主动型基金 vs 被动型基金.html": {
+  "d": "2026-12-29",
+  "h": "506e218631bc09b2aea4142401b0bc65deb3c0e8"
+ },
+ "web/terms/主动收入.html": {
+  "d": "2026-12-29",
+  "h": "44043a4165a48bb69bc9ca9c95633174dc3c6a63"
+ },
+ "web/terms/主权风险.html": {
+  "d": "2026-12-29",
+  "h": "13b4e9d8835d1e740eae7aae24f4a55b9864db73"
+ },
+ "web/terms/主板 _ 创业板 _ 科创板 _ 北交所.html": {
+  "d": "2026-12-29",
+  "h": "68e0d0cbeb3303e8be9ba572e78fed54e1e0f3e2"
+ },
+ "web/terms/举牌.html": {
+  "d": "2026-12-29",
+  "h": "72310458651bf4b6156c2716aa44e80177b47049"
+ },
+ "web/terms/久期.html": {
+  "d": "2026-12-29",
+  "h": "18cd34df173861ff68adeea8d33c5d7ea48b9f55"
+ },
+ "web/terms/买入持有.html": {
+  "d": "2026-12-29",
+  "h": "fe8561360e0bc7e05eb3115dd9f43561942b9766"
+ },
+ "web/terms/买断式逆回购.html": {
+  "d": "2026-12-29",
+  "h": "905cc12621b82e17b44f07b55ad726f4a8d3632e"
+ },
+ "web/terms/二房东.html": {
+  "d": "2026-12-29",
+  "h": "c1cf4123ea4a3687106330b79fc726cbd47c0dbf"
+ },
+ "web/terms/二手房交易网签面积.html": {
+  "d": "2026-12-29",
+  "h": "d31a6b35f53635c3b45b8481be7d9de6d6eaced9"
+ },
+ "web/terms/云闪付.html": {
+  "d": "2026-12-29",
+  "h": "533d5219b95e73361dfa9b891e4c2d7588477667"
+ },
+ "web/terms/互助养老 _ 抱团养老 _ 候鸟养老.html": {
+  "d": "2026-12-29",
+  "h": "c634c3d4b1dc6fe6169d2a319f686979f0a736f6"
+ },
+ "web/terms/互换便利（SFISF）.html": {
+  "d": "2026-12-29",
+  "h": "3baf49ed1e4accb6d405d136f5598fa4a783f70a"
+ },
+ "web/terms/五穷六绝七翻身.html": {
+  "d": "2026-12-29",
+  "h": "e3f641bf061689ab407a69d8b16a0d4f7da9c530"
+ },
+ "web/terms/五险一金.html": {
+  "d": "2026-12-29",
+  "h": "0cf9b2525386ce6e72d6bf688259ba7d1a7b4524"
+ },
+ "web/terms/交割月.html": {
+  "d": "2026-12-29",
+  "h": "d579932456c6a581da9776de47dad860aa1e06bb"
+ },
+ "web/terms/交易所（CEX_DEX）.html": {
+  "d": "2026-12-29",
+  "h": "24ec24cf45ca2dd8d4f725127cb1b721729d2e0d"
+ },
+ "web/terms/交易时间.html": {
+  "d": "2026-12-29",
+  "h": "f32fbce8ea2d1f9f122580f90f59d57822b3e637"
+ },
+ "web/terms/交易纪律.html": {
+  "d": "2026-12-29",
+  "h": "63013759b4e1159c662b1e84daf604e86d9f5093"
+ },
+ "web/terms/交易费用.html": {
+  "d": "2026-12-29",
+  "h": "fab00a7b7d7df7c6d19be139b8452f5959cf1df7"
+ },
+ "web/terms/产业链转移.html": {
+  "d": "2026-12-29",
+  "h": "d7cb012d0604485ca07673682f9f5bad7d306afd"
+ },
+ "web/terms/人口出生率.html": {
+  "d": "2026-12-29",
+  "h": "a7612c6af4134f744f769ddef0583968d160ba0b"
+ },
+ "web/terms/人口红利 _ 工程师红利.html": {
+  "d": "2026-12-29",
+  "h": "7a2cc1c7bf755210cc83b73c09bc5fd5500fb34d"
+ },
+ "web/terms/人口老龄化.html": {
+  "d": "2026-12-29",
+  "h": "90679cc0cac11cf527a51c416a50c70617040c5e"
+ },
+ "web/terms/人均GDP.html": {
+  "d": "2026-12-29",
+  "h": "e1a9b91df579b1d0af166a4890ede419bc36678f"
+ },
+ "web/terms/人形机器人.html": {
+  "d": "2026-12-29",
+  "h": "419bba9ddb7f34d703fd41db75144a6ca3ea26f8"
+ },
+ "web/terms/人形机器人产业标准体系.html": {
+  "d": "2026-12-29",
+  "h": "326b142933bf2f6883a0a0f0628668c75f08e967"
+ },
+ "web/terms/人民币中间价.html": {
+  "d": "2026-12-31",
+  "h": "2d6e018c832f52961735edf379ff4809dcd78bb9"
+ },
+ "web/terms/人民币国际化.html": {
+  "d": "2026-12-29",
+  "h": "c762a883c90b86aeca1bebad91b18052afbd7135"
+ },
+ "web/terms/人民币汇率.html": {
+  "d": "2026-12-29",
+  "h": "42e6ac89975c875854cd6acb810c8d48c413c788"
+ },
+ "web/terms/人生收支曲线.html": {
+  "d": "2026-12-29",
+  "h": "04a4226dfbbae9984f7bd71707d1e05db87cf1e4"
+ },
+ "web/terms/从众心理.html": {
+  "d": "2026-12-29",
+  "h": "5242e2d81f6e4f56ae528965b1d17a9a6643a86f"
+ },
+ "web/terms/仓位上限规则.html": {
+  "d": "2026-12-29",
+  "h": "00acbfa6b3e746375ea846d89fc0c225cd7d9073"
+ },
+ "web/terms/仓位管理.html": {
+  "d": "2026-12-29",
+  "h": "4d6b22da970d9fa39aa6812b572a5463c4a4fe59"
+ },
+ "web/terms/代理退保黑产.html": {
+  "d": "2026-12-29",
+  "h": "91873f956e1565eeb92d5473c8cd1dbf6fbb8aa6"
+ },
+ "web/terms/代签名.html": {
+  "d": "2026-12-29",
+  "h": "818906dd76b60944f0c0f0f204a3138d324b530e"
+ },
+ "web/terms/代表性偏差（以貌取股）.html": {
+  "d": "2026-12-29",
+  "h": "df3da3c6f5a2b150fc0397f7e0e4df4b95a0d139"
+ },
+ "web/terms/以太坊.html": {
+  "d": "2026-12-29",
+  "h": "53f51909b89dfcc483286b61d392289c690c60f0"
+ },
+ "web/terms/以房养老（倒按揭）.html": {
+  "d": "2026-12-29",
+  "h": "6b833d55b572a5b30c43676f4a56cc9f4c134c7a"
+ },
+ "web/terms/以旧换新.html": {
+  "d": "2026-12-29",
+  "h": "8307a9c96ab395e3d2f2f7599bee5fd6a9fdaad4"
+ },
+ "web/terms/以贷养贷（借新还旧的死循环）.html": {
+  "d": "2026-12-29",
+  "h": "e9fa2c0c9dcba8e0419071056fc80c36995f543b"
+ },
+ "web/terms/价值投资.html": {
+  "d": "2026-12-29",
+  "h": "52bc9fd1c99f479e28c2cad0538a60dac7d30715"
+ },
+ "web/terms/价格歧视.html": {
+  "d": "2026-12-29",
+  "h": "29bc9e6165bfa6931ce9c0f8a1b14fc34edde3fd"
+ },
+ "web/terms/价格锚点 _ 促销套路.html": {
+  "d": "2026-12-29",
+  "h": "cfc9f01abef74842c9eab981eb9ff3954c569166"
+ },
+ "web/terms/企业债 _ 公司债.html": {
+  "d": "2026-12-29",
+  "h": "811b9e8b7e1b49f663f23bd9a374890753f57809"
+ },
+ "web/terms/企业家信心指数.html": {
+  "d": "2026-12-29",
+  "h": "7ce5235a90720a0a71034b4c152aeff61549a4ab"
+ },
+ "web/terms/企业年金 _ 职业年金.html": {
+  "d": "2026-12-29",
+  "h": "81026ca1ca646b569dbd38c91b87938583a2740c"
+ },
+ "web/terms/企业补充医疗.html": {
+  "d": "2026-12-29",
+  "h": "8b8ff967b11c7c82fdb721fba9f9faa6cd35839e"
+ },
+ "web/terms/优惠券经济学.html": {
+  "d": "2026-12-29",
+  "h": "6bd7d463c5c8921a780cf76dfe0da2ca0d6a8ef1"
+ },
+ "web/terms/估值分位.html": {
+  "d": "2026-12-29",
+  "h": "1dc03494b26c22a19252b409a3264ca48bbf2db3"
+ },
+ "web/terms/估值风险.html": {
+  "d": "2026-12-29",
+  "h": "ac45b4fa99dfb2142120601eba2354cf946d88e6"
+ },
+ "web/terms/低吸高抛.html": {
+  "d": "2026-12-29",
+  "h": "aff2fdeb31e125ad631446f18bd2b9590dcfd2a8"
+ },
+ "web/terms/低波动策略.html": {
+  "d": "2026-12-29",
+  "h": "1c486d925700919c34e47b7ef4bea7c250bc4d7b"
+ },
+ "web/terms/住房公积金.html": {
+  "d": "2026-12-29",
+  "h": "8180eb91e9695baec5ea66c4e6de84689f9337fc"
+ },
+ "web/terms/佣金（手续费 _ 最低5元）.html": {
+  "d": "2026-12-29",
+  "h": "107215c4656e85c8538c2d9cbb97423e876396ca"
+ },
+ "web/terms/供应链.html": {
+  "d": "2026-12-29",
+  "h": "cb60d765fecfd211da6d995f6f757983fff43d2c"
+ },
+ "web/terms/供给侧改革.html": {
+  "d": "2026-12-29",
+  "h": "eeec07621bb43cafa52dea53bfd273fdeabcb981"
+ },
+ "web/terms/侧车机制.html": {
+  "d": "2026-12-29",
+  "h": "f62a46be45933a2dfde340542f3d7d188763e344"
+ },
+ "web/terms/保单失效 _ 复效.html": {
+  "d": "2026-12-29",
+  "h": "d53ac799735c0a84b24ae5b7425dd1a05392602f"
+ },
+ "web/terms/保单贷款 _ 减额交清.html": {
+  "d": "2026-12-29",
+  "h": "7df94d83aa9aab83af1fb0e43ab5559801ff9930"
+ },
+ "web/terms/保本（保本保息骗局）.html": {
+  "d": "2026-12-29",
+  "h": "884cb19ec2bf9274b0d1292328ff7692a13bc076"
+ },
+ "web/terms/保本（及“保本保息”骗局）.html": {
+  "d": "2026-12-29",
+  "h": "73a7b7a5d4295b8ed249af4c29611a8c10ef8647"
+ },
+ "web/terms/保证金 _ 维持保证金.html": {
+  "d": "2026-12-29",
+  "h": "c5b5fdf83d8e2da1e06b18fe4c18eed1fe85356c"
+ },
+ "web/terms/保证金交易.html": {
+  "d": "2026-12-29",
+  "h": "ca8eb1812095e3621fe20da187789c31adc96f89"
+ },
+ "web/terms/保险 IRR（真实收益）.html": {
+  "d": "2026-12-29",
+  "h": "b9c87a5d0dc02cc3a0184533126a31a18a1c25b0"
+ },
+ "web/terms/保险双十法则.html": {
+  "d": "2026-12-29",
+  "h": "89bfa6f508a65031fb86d14c1b1411db1e52c99d"
+ },
+ "web/terms/保险受益人.html": {
+  "d": "2026-12-29",
+  "h": "8558f19191da515b290ab224c1b9ba01d395dfce"
+ },
+ "web/terms/保险四大件（重疾险 _ 医疗险 _ 定期寿险 _ 意外险）.html": {
+  "d": "2026-12-29",
+  "h": "2e1134ede4db74c84f5e64f384bc9e5eb1a42bbf"
+ },
+ "web/terms/保险增值服务（绿通）.html": {
+  "d": "2026-12-29",
+  "h": "4669cc8c5ffea3fa9ae29ac85c3bc8761ce23774"
+ },
+ "web/terms/保险资管.html": {
+  "d": "2026-12-29",
+  "h": "3d81a32ad415bffe88a4e87ae70e96becfbe608b"
+ },
+ "web/terms/保险资金入市.html": {
+  "d": "2026-12-29",
+  "h": "30fa0320bf714dfdee0c450cdc6e81a6b4e9fe7c"
+ },
+ "web/terms/保险金信托.html": {
+  "d": "2026-12-29",
+  "h": "5845cbf0301be10264f401cf43e69f999ca0c985"
+ },
+ "web/terms/保险预定利率.html": {
+  "d": "2026-12-29",
+  "h": "e8e0d8ecda078859dca266ae63658dc511591e2e"
+ },
+ "web/terms/保险预算.html": {
+  "d": "2026-12-29",
+  "h": "44176f29a6d3525293993f6a8a037716b3ddcbcf"
+ },
+ "web/terms/保障措施.html": {
+  "d": "2026-12-29",
+  "h": "31fc520eca015238f00fe505d89e67180f53b686"
+ },
+ "web/terms/信息不对称（凭什么是你先亏）.html": {
+  "d": "2026-12-29",
+  "h": "44cd4b123a97d266d1d786017cf5bb61b94e8046"
+ },
+ "web/terms/信息比率.html": {
+  "d": "2026-12-29",
+  "h": "55d8f9a4626258ea29901bce35f4da92d6be43cc"
+ },
+ "web/terms/信息茧房 _ 回音室.html": {
+  "d": "2026-12-29",
+  "h": "b9d65deafae4a5be5dff2900cb128ac5e7c71a98"
+ },
+ "web/terms/信托（及暴雷风险）.html": {
+  "d": "2026-12-29",
+  "h": "bb52e5e1af37db555f36266f1278122df33257ad"
+ },
+ "web/terms/信用.html": {
+  "d": "2026-12-29",
+  "h": "d9e4dbbfeef995196836f122d32b9a59e551776e"
+ },
+ "web/terms/信用利差.html": {
+  "d": "2026-12-29",
+  "h": "ed12ca2f46f9f2d4bd354c6db1cb270a3d26b139"
+ },
+ "web/terms/信用卡.html": {
+  "d": "2026-12-29",
+  "h": "1f068cbe8bdabc2de7e3abe117752efe91fc4ef5"
+ },
+ "web/terms/信用卡免息期（最长_最短）.html": {
+  "d": "2026-12-29",
+  "h": "f87047884f264441b0bffc524d54b1e96dc77912"
+ },
+ "web/terms/信用卡分期手续费（实际IRR）.html": {
+  "d": "2026-12-29",
+  "h": "f8e842f58b8d0cc913c00f58f99b8bbf7948a4dd"
+ },
+ "web/terms/信用卡循环利息.html": {
+  "d": "2026-12-29",
+  "h": "1db1bb51459592302649eb24904277cd412c3cce"
+ },
+ "web/terms/信用卡积分 _ 返现.html": {
+  "d": "2026-12-29",
+  "h": "305d8f1fb579679b352c089a7260e85cccced462"
+ },
+ "web/terms/信用卡账单日 _ 还款日.html": {
+  "d": "2026-12-29",
+  "h": "a21b42d72c8f0b478f1b3cf4642da55413b7afb1"
+ },
+ "web/terms/信用脉冲.html": {
+  "d": "2026-12-29",
+  "h": "05e0d47e29f6b441c49df1dbd534ccaff5a73e2e"
+ },
+ "web/terms/信用评分 _ 征信.html": {
+  "d": "2026-12-29",
+  "h": "d22f2c3e73c58a7c01486b548daf91d30652bbad"
+ },
+ "web/terms/信用风险.html": {
+  "d": "2026-12-29",
+  "h": "b70d0e042d77a0eac8ea5cd8f2ade0ecd5cc3df2"
+ },
+ "web/terms/借壳上市.html": {
+  "d": "2026-12-29",
+  "h": "738beb15be93c4a99dc06372b7a4e970ea8dae10"
+ },
+ "web/terms/借贷协议.html": {
+  "d": "2026-12-29",
+  "h": "3637fc91ace349d47d63be61249a9b1743a5b6cf"
+ },
+ "web/terms/债券基金.html": {
+  "d": "2026-12-29",
+  "h": "d672f4131c94037517ad2f018bb95daee487b8f5"
+ },
+ "web/terms/债券评级.html": {
+  "d": "2026-12-29",
+  "h": "192c8d04b8c7dd8b1eafb6f289e983b5381ff390"
+ },
+ "web/terms/债券违约.html": {
+  "d": "2026-12-29",
+  "h": "aed8e3d13fd8f2f3a3a1d20ace8d4fb590e8c025"
+ },
+ "web/terms/债券（票面利率 _ 到期收益率）.html": {
+  "d": "2026-12-29",
+  "h": "37b8d98be15e2a838c11b6b897b8831ce051d02a"
+ },
+ "web/terms/债务周期.html": {
+  "d": "2026-12-29",
+  "h": "67649c30f7c371103f7dfbb670930623ac319040"
+ },
+ "web/terms/债务重组.html": {
+  "d": "2026-12-29",
+  "h": "ddb83ed07e7fd0368480004eacbf2dbd709e0104"
+ },
+ "web/terms/债务雪球 _ 雪崩还款法.html": {
+  "d": "2026-12-29",
+  "h": "d6005d4deb8331c774faa50b92d55b6b1a69c5cf"
+ },
+ "web/terms/债市非理性交易.html": {
+  "d": "2026-12-26",
+  "h": "f755567ccb866b31c24e4cfaf90b6523bd74d73f"
+ },
+ "web/terms/债市非银大额赎回互换便利（BNSF）.html": {
+  "d": "2026-12-29",
+  "h": "01e7359d983b542238734ecb45889fd9447e0629"
+ },
+ "web/terms/债牛债熊.html": {
+  "d": "2026-12-29",
+  "h": "8821bd8ce14fa1d53c5c96724f55a4a715a493f4"
+ },
+ "web/terms/假交易所 _ 搬砖套利骗局.html": {
+  "d": "2026-12-29",
+  "h": "80be11ecbee0916e866fccbf8e37c1b586d68518"
+ },
+ "web/terms/假币 _ 假理财 _ 假保单.html": {
+  "d": "2026-12-29",
+  "h": "83b4300b1a4de96958155cdd84789bfeda64a2b3"
+ },
+ "web/terms/假突破 _ 真突破.html": {
+  "d": "2026-12-29",
+  "h": "b2598d30931d6b944e01ab5e38297dc470e6d2b7"
+ },
+ "web/terms/做T.html": {
+  "d": "2026-12-29",
+  "h": "8830caa5ae7cda49df00d86f02162fa1794c9067"
+ },
+ "web/terms/做T（T+0操作）.html": {
+  "d": "2026-12-29",
+  "h": "aef1fed1f7d0ac70bdd06f2a26dd9ea190d00394"
+ },
+ "web/terms/做市商.html": {
+  "d": "2026-12-29",
+  "h": "27af0bf2faff3c11ff8d74ed76215c1dd3731b0e"
+ },
+ "web/terms/做空（沽空_卖空）.html": {
+  "d": "2026-12-29",
+  "h": "bf93de53ec8c16cdd4ac99dc756e07f859089ea0"
+ },
+ "web/terms/停牌 _ 复牌.html": {
+  "d": "2026-12-29",
+  "h": "aa98774a32516d6939265b7e0ff76266880a479d"
+ },
+ "web/terms/停牌 _ 退市.html": {
+  "d": "2026-12-29",
+  "h": "68015b35480034ad5147ae352d39855790ffb065"
+ },
+ "web/terms/健康告知.html": {
+  "d": "2026-12-29",
+  "h": "3271713080fbe5a5dcf683062bcae5c68d902dc7"
+ },
+ "web/terms/偿付能力.html": {
+  "d": "2026-12-29",
+  "h": "95facd80d439b6f2ec99d56071b7f98a53814b06"
+ },
+ "web/terms/储蓄国债（凭证式_电子式）.html": {
+  "d": "2026-12-29",
+  "h": "1dcbcb1524ce208c0d4079e7a1005ba227d02c5c"
+ },
+ "web/terms/储蓄率.html": {
+  "d": "2026-12-29",
+  "h": "562b803324606c1ac30eadcfd43172e4daa94e3a"
+ },
+ "web/terms/元宇宙 _ Web3.html": {
+  "d": "2026-12-29",
+  "h": "b1a02b0a30e83fde8222582efeab278c1d0c9f57"
+ },
+ "web/terms/光伏（装机超越煤电）.html": {
+  "d": "2026-12-29",
+  "h": "2eeb375f01a875180638870424913f7c0ef47618"
+ },
+ "web/terms/光模块.html": {
+  "d": "2026-12-29",
+  "h": "e27bf27cac92b3704368629e7303ac97a66d49fb"
+ },
+ "web/terms/克强指数.html": {
+  "d": "2026-12-29",
+  "h": "3fb432407505b30c9103bc9c7e27d477004741cd"
+ },
+ "web/terms/免责条款.html": {
+  "d": "2026-12-29",
+  "h": "629ab70f57d4728d9cb3f8bf1502c836373d38b7"
+ },
+ "web/terms/免赔额 _ 等待期 _ 保障期限.html": {
+  "d": "2026-12-29",
+  "h": "87f8144db050863acd3ddd03a927d558c0b98f62"
+ },
+ "web/terms/全天候策略.html": {
+  "d": "2026-12-29",
+  "h": "bf3367faa7636cb63a5ec17be5e293eef3c6a7ba"
+ },
+ "web/terms/全社会用电量.html": {
+  "d": "2026-12-29",
+  "h": "f7283c8f4f0d2aeacde02a56c357bb913a83f36e"
+ },
+ "web/terms/全额退保骗局.html": {
+  "d": "2026-12-29",
+  "h": "3543920bb8b51693eb396ae81eb795ae517a40c9"
+ },
+ "web/terms/公募基金自购.html": {
+  "d": "2026-12-29",
+  "h": "4485dfa662cb7e5321b0c7f328c79ce420cc4e26"
+ },
+ "web/terms/公积金提取.html": {
+  "d": "2026-12-29",
+  "h": "6c15c1e95fdc268c34779fc776477db2d9eae95a"
+ },
+ "web/terms/公积金装修提取.html": {
+  "d": "2026-12-29",
+  "h": "cbe1d6bbe2858185ebdd62007be5a605edddb21b"
+ },
+ "web/terms/公积金贷款.html": {
+  "d": "2026-12-29",
+  "h": "34e6193b5d999c723d0a69d78561cebd2e3f1cca"
+ },
+ "web/terms/共有产权房 _ 保障房.html": {
+  "d": "2026-12-29",
+  "h": "379b01eaa2f7ba9014735aff15b8c7fc8a04cb46"
+ },
+ "web/terms/共识机制（PoW _ PoS）.html": {
+  "d": "2026-12-29",
+  "h": "f49a5b05b49225095f38e98890b9048c15e4dff7"
+ },
+ "web/terms/关税（贸易壁垒）.html": {
+  "d": "2026-12-29",
+  "h": "f96df4369ca515d02d72ada001421060b7586933"
+ },
+ "web/terms/关键人风险（Key Man Risk）.html": {
+  "d": "2026-12-29",
+  "h": "dab993b575327e7cd52e560a664a1fe68c0273ed"
+ },
+ "web/terms/养老成本.html": {
+  "d": "2026-12-29",
+  "h": "95bf244f0ff70ee44ab4a1de45394e3885458033"
+ },
+ "web/terms/养老理财 _ 养老储蓄.html": {
+  "d": "2026-12-29",
+  "h": "96cc03c1744bb828cb45c413fee4d78ab4693a87"
+ },
+ "web/terms/养老目标基金.html": {
+  "d": "2026-12-29",
+  "h": "cfec5a4607aefa9902c5335c7d95ec6fc9e8fe82"
+ },
+ "web/terms/养老规划五步法.html": {
+  "d": "2026-12-29",
+  "h": "e52b4b7996ba366528bf6d90e9fdb45d774f0614"
+ },
+ "web/terms/养老诈骗.html": {
+  "d": "2026-12-29",
+  "h": "fa52e47284b118156a51d85852255cab683da734"
+ },
+ "web/terms/养老金替代率.html": {
+  "d": "2026-12-29",
+  "h": "54bc0e955f5c6108acb9dce314ae58b9a55e8d36"
+ },
+ "web/terms/养老金计发月数.html": {
+  "d": "2026-12-29",
+  "h": "f01795ef98635b6347b93f01640cf3f7dc579f14"
+ },
+ "web/terms/内外盘.html": {
+  "d": "2026-12-29",
+  "h": "4049457aea9f72780303e5126d2013d24717ac94"
+ },
+ "web/terms/内幕交易.html": {
+  "d": "2026-12-29",
+  "h": "74e0d38c4b872d0ceeb5a9024bb72cdc582f50ad"
+ },
+ "web/terms/再保险.html": {
+  "d": "2026-12-29",
+  "h": "c15fbb34c50ff5c1497d0f08c01f33e7aad7a39a"
+ },
+ "web/terms/再平衡（动态调整仓位）.html": {
+  "d": "2026-12-29",
+  "h": "89bb2dfe1c996e02b3141aaf6b12b114da953ccf"
+ },
+ "web/terms/再投资风险.html": {
+  "d": "2026-12-29",
+  "h": "40089ca930389e92fb1c308bdcacca93576149d3"
+ },
+ "web/terms/再通胀.html": {
+  "d": "2026-12-29",
+  "h": "f237bff758dadddb0c6879eea3fc3c218a587069"
+ },
+ "web/terms/冒充公检法 _ 冒充客服.html": {
+  "d": "2026-12-29",
+  "h": "4ade04f9907fe97a2160c87df8902e410a04ebb9"
+ },
+ "web/terms/冠军魔咒.html": {
+  "d": "2026-12-29",
+  "h": "5736f6e436f119d697a792116c75cd2896dcdb2c"
+ },
+ "web/terms/冰雪经济.html": {
+  "d": "2026-12-29",
+  "h": "468d52268b24a0a40a1980c0024654cf6625f846"
+ },
+ "web/terms/净价 _ 全价.html": {
+  "d": "2026-12-29",
+  "h": "281d3a18cce2c09f3d6725b88ebe14a3fa23be42"
+ },
+ "web/terms/净利润（归母净利润）.html": {
+  "d": "2026-12-29",
+  "h": "fc7f954b9989ea70e4a3c63e83bc45348ad5a0d8"
+ },
+ "web/terms/净回笼.html": {
+  "d": "2026-12-29",
+  "h": "cacce4664fe2223ce1fbae739a443e5b651e46e3"
+ },
+ "web/terms/净资产.html": {
+  "d": "2026-12-29",
+  "h": "b31a2e45179de75c5e5e686bc5e5bd4d3e1bab5c"
+ },
+ "web/terms/净资产收益率（ROE，巴菲特最爱的指标）.html": {
+  "d": "2026-12-29",
+  "h": "fa1fe4576bf40cc8eace42db7ad69106300929f6"
+ },
+ "web/terms/减持新规.html": {
+  "d": "2026-12-29",
+  "h": "0a425bf94dd5eaeb90bc05fc7ea8aab823f41d3c"
+ },
+ "web/terms/凡勃伦效应.html": {
+  "d": "2026-12-29",
+  "h": "8d074cdd29d88b06cd3ce9536b8c76a9ff2392df"
+ },
+ "web/terms/凯利公式（每次下注多少合适）.html": {
+  "d": "2026-12-29",
+  "h": "883c2fcdebafaac55021375539c1d0eb0fc28e17"
+ },
+ "web/terms/凸性.html": {
+  "d": "2026-12-29",
+  "h": "2c28ff78f7e7179c07fe8f2e03db8eaefef556e1"
+ },
+ "web/terms/出口 _ 进口.html": {
+  "d": "2026-12-29",
+  "h": "4040766d9bb6822c8a34f06e290c8856f8a738cf"
+ },
+ "web/terms/出口管制.html": {
+  "d": "2026-12-29",
+  "h": "5074f6c609c2567a37507170f062334f5ee23e22"
+ },
+ "web/terms/出口退税率.html": {
+  "d": "2026-12-29",
+  "h": "cac4c629b5bebb830da47117cc3a0341823e732d"
+ },
+ "web/terms/分叉 _ 减半.html": {
+  "d": "2026-12-29",
+  "h": "58a7818d052ff364492e587b6f562a118fdbad82"
+ },
+ "web/terms/分散 vs 集中.html": {
+  "d": "2026-12-29",
+  "h": "28d2c3ae661f71d268dbe64e024eb18950c22551"
+ },
+ "web/terms/分散化.html": {
+  "d": "2026-12-29",
+  "h": "091fda846c6c593839c3e4b5cff41c42ec66780b"
+ },
+ "web/terms/分时图.html": {
+  "d": "2026-12-29",
+  "h": "9fccfde7083788bc298dbc026e03099fe2005ff4"
+ },
+ "web/terms/分歧转一致 _ 弱转强.html": {
+  "d": "2026-12-29",
+  "h": "2e706ebb9425e74eae987882bd0a3a8da1257ff3"
+ },
+ "web/terms/分红险.html": {
+  "d": "2026-12-29",
+  "h": "3454b9f83021f22afe20e66d3b30f6cf12b0c24e"
+ },
+ "web/terms/分红（派息 _ 送股 _ 转增）.html": {
+  "d": "2026-12-29",
+  "h": "0aefe27c02f6b5cfbaaa6da20df51b162862857e"
+ },
+ "web/terms/分级基金.html": {
+  "d": "2026-12-29",
+  "h": "b28c961a464d020472d5d894de920b8d65d5a73a"
+ },
+ "web/terms/刚性兑付（及其被打破）.html": {
+  "d": "2026-12-29",
+  "h": "fe23c813e2a756dc84ff35f6de4dfe8b5a845d23"
+ },
+ "web/terms/创业板做市交易.html": {
+  "d": "2026-12-29",
+  "h": "676b873fa9f5d758dcb4c9dda971e9f55f697107"
+ },
+ "web/terms/创业板指.html": {
+  "d": "2026-12-29",
+  "h": "6bb68aba08478586d5abdf5c48218d9189299fba"
+ },
+ "web/terms/创业板指权重上限.html": {
+  "d": "2026-12-29",
+  "h": "df8a10fb8843c6f47d63b7c3a5166fd28ac7faec"
+ },
+ "web/terms/创新药出海.html": {
+  "d": "2026-12-29",
+  "h": "a1207b7dd7f7c092169d0fa7e720f243e432ab08"
+ },
+ "web/terms/创新药首发价格机制.html": {
+  "d": "2026-12-29",
+  "h": "ba7b8d8a95e92f79c413bf0f2ddfe46ada3a2564"
+ },
+ "web/terms/利滚利.html": {
+  "d": "2026-12-29",
+  "h": "1095dd28023184259fd6be2973da068fa9af48e1"
+ },
+ "web/terms/利率倒挂.html": {
+  "d": "2026-12-29",
+  "h": "1e723c7fc31d9aef084579c7daa736c5013aa121"
+ },
+ "web/terms/利率比价关系.html": {
+  "d": "2026-12-29",
+  "h": "2f57935eae3f25fba7b5b36e122d7ccdb594b174"
+ },
+ "web/terms/利率走廊.html": {
+  "d": "2026-12-29",
+  "h": "1e8c64d96cd4f5e3d0ff33aefc5d899eff5b49c1"
+ },
+ "web/terms/利率风险.html": {
+  "d": "2026-12-29",
+  "h": "da0165cfc029ac57500f4b43cfc260de2f64ed37"
+ },
+ "web/terms/利率（基准利率）.html": {
+  "d": "2026-12-29",
+  "h": "3826f01ab5a029bdcf84c1aaefabafd0933403b3"
+ },
+ "web/terms/制裁风险.html": {
+  "d": "2026-12-29",
+  "h": "95b8352fd8fe90805e15aaab03c0e15399a6840a"
+ },
+ "web/terms/制造业投资.html": {
+  "d": "2026-12-29",
+  "h": "61fa8cbbe193c765e338af2c1140277d80300004"
+ },
+ "web/terms/刷单返利骗局.html": {
+  "d": "2026-12-29",
+  "h": "8f1217087f8afb7882942fa774602269a87d28cd"
+ },
+ "web/terms/刷流水 _ 跑分.html": {
+  "d": "2026-12-29",
+  "h": "64b19c563c1916dd09a3680532d6e9b19ed4d40b"
+ },
+ "web/terms/剁手冷静期.html": {
+  "d": "2026-12-29",
+  "h": "d9fa53a409662724d605b20c5a1d413e43fab1dc"
+ },
+ "web/terms/副业收入.html": {
+  "d": "2026-12-29",
+  "h": "864bc455a211e7ea912066be541e98eaeb8896ff"
+ },
+ "web/terms/割肉（亏损卖出）.html": {
+  "d": "2026-12-29",
+  "h": "7f82a0b889f50db4e1556f356bfcd1d820cb7574"
+ },
+ "web/terms/加密税务.html": {
+  "d": "2026-12-29",
+  "h": "a558746ff601c950b0d978bfe4aa5b3d06cd6dfc"
+ },
+ "web/terms/加息预期.html": {
+  "d": "2026-12-29",
+  "h": "37a888273b04ffbd1a03ec340d5a1d9efebc9e06"
+ },
+ "web/terms/动量策略.html": {
+  "d": "2026-12-29",
+  "h": "6156e10f6f50f22899f4a62a330fb7e965b6f02b"
+ },
+ "web/terms/助学贷款.html": {
+  "d": "2026-12-29",
+  "h": "084ca3051e638e9e5e2ecc5a70a98d61e117464f"
+ },
+ "web/terms/劳务报酬 _ 稿酬.html": {
+  "d": "2026-12-29",
+  "h": "f6606cb06ef56097e73d61e4d3554fba8988d964"
+ },
+ "web/terms/勒索软件.html": {
+  "d": "2026-12-29",
+  "h": "b02d71f19a9a0aae3b627dc7fdd8dcb74255c6af"
+ },
+ "web/terms/北上资金（沪深港通_聪明钱）.html": {
+  "d": "2026-12-29",
+  "h": "2b7ddd6074330126277a5ca17a33ee9466146f4a"
+ },
+ "web/terms/北交所打新.html": {
+  "d": "2026-12-29",
+  "h": "948d26d005ef083ee3a260e52ad2fdbe475e7ec1"
+ },
+ "web/terms/北交所门槛.html": {
+  "d": "2026-12-29",
+  "h": "276ba2d2f160602c248216935eeffd4e74556796"
+ },
+ "web/terms/北向资金 _ 南向资金.html": {
+  "d": "2026-12-29",
+  "h": "55534f9c108b8773facb0dd7fc9b51e941bfe094"
+ },
+ "web/terms/北证50.html": {
+  "d": "2026-12-29",
+  "h": "7aec2b1215c2bf5da9f3b5ee4254df0f2b5516c0"
+ },
+ "web/terms/匮乏感 _ 稀缺心态（越穷越短视）.html": {
+  "d": "2026-12-29",
+  "h": "4560abc91fb2874b7783ea2cdbbae04e1523e8fb"
+ },
+ "web/terms/区块链.html": {
+  "d": "2026-12-29",
+  "h": "7c379d8aae275a5fd2abb603eba2a1b75af73422"
+ },
+ "web/terms/医保个人账户.html": {
+  "d": "2026-12-29",
+  "h": "15c184f17542762f980ac1eac467647589578a66"
+ },
+ "web/terms/医保共济.html": {
+  "d": "2026-12-29",
+  "h": "a2d2f7f370b771abe32ace0753a7dd58bff10350"
+ },
+ "web/terms/医保异地就医.html": {
+  "d": "2026-12-29",
+  "h": "205bb8efb1cf1e484ef5028a9e9e2a34f6960cf2"
+ },
+ "web/terms/医保报销（起付线 _ 封顶线）.html": {
+  "d": "2026-12-29",
+  "h": "4fd40ea8dc289e913cd704ae94c124842f376976"
+ },
+ "web/terms/医保断缴 _ 补缴.html": {
+  "d": "2026-12-29",
+  "h": "0fa56985f055804910b3bf7cd3b4441019bc726b"
+ },
+ "web/terms/医保（职工_居民）.html": {
+  "d": "2026-12-29",
+  "h": "5cc8d92676bda0e93eafa16bc5716a0159fc15b1"
+ },
+ "web/terms/医疗储备.html": {
+  "d": "2026-12-29",
+  "h": "a379bd4b2eb89d07e0cf6ada3289901cf2692fc1"
+ },
+ "web/terms/医疗费用与养老.html": {
+  "d": "2026-12-29",
+  "h": "5ffb983ea3b4585be4854447f2ee5e7f1933effc"
+ },
+ "web/terms/医疗险.html": {
+  "d": "2026-12-29",
+  "h": "76dabfc1fa6a555a716ba9599f533df2e8b01ae9"
+ },
+ "web/terms/十二存单法.html": {
+  "d": "2026-12-29",
+  "h": "966d9132025208d8d922feb9686baa8bb5dd352d"
+ },
+ "web/terms/十字星 _ 长上影 _ 长下影（K线形态读法）.html": {
+  "d": "2026-12-29",
+  "h": "62da8cd746c07afb4e7b57795b7044ff0b501ea0"
+ },
+ "web/terms/千问（Qwen）.html": {
+  "d": "2026-12-29",
+  "h": "d988a95cc4e6c89e6178859f96bd415c95e1350c"
+ },
+ "web/terms/半导体周期.html": {
+  "d": "2026-12-29",
+  "h": "ae404048cc13199eb8be9a168fc4472a1fe5aeb2"
+ },
+ "web/terms/协方差.html": {
+  "d": "2026-12-29",
+  "h": "d8fdf44dfec9ce22ae7284d1565fa67abe70e4d9"
+ },
+ "web/terms/协议转让.html": {
+  "d": "2026-12-29",
+  "h": "53bb9328db85dd36dc47ffe959a7da7d75aa276c"
+ },
+ "web/terms/单一资产上限.html": {
+  "d": "2026-12-29",
+  "h": "3f86bb231ed705d7962be703cc45b20e54b10111"
+ },
+ "web/terms/卖飞.html": {
+  "d": "2026-12-29",
+  "h": "8c8e5e8b860901d7b139263016219bc780d8eab4"
+ },
+ "web/terms/卡位.html": {
+  "d": "2026-12-29",
+  "h": "3afb8857a0683bde58081393957847da5b1240d9"
+ },
+ "web/terms/卡玛比率.html": {
+  "d": "2026-12-29",
+  "h": "3e366355fd9871ab97db912d98ed9de7feec74eb"
+ },
+ "web/terms/印花税.html": {
+  "d": "2026-12-29",
+  "h": "e05b3806e0738733c17fcc5467dc05100bc373ce"
+ },
+ "web/terms/即时满足.html": {
+  "d": "2026-12-29",
+  "h": "a56a95757512b611067f1fa350ce79d1744451f0"
+ },
+ "web/terms/厄尔尼诺.html": {
+  "d": "2026-12-29",
+  "h": "cbd5a5e686b8c3606f249a72640f97d0c41c048d"
+ },
+ "web/terms/压力测试.html": {
+  "d": "2026-12-29",
+  "h": "edc27f62e8844645600c0eb388c3f826ad1a9e56"
+ },
+ "web/terms/原始股骗局.html": {
+  "d": "2026-12-29",
+  "h": "564bbc11ee3f96e46783a57d6c3fef7faf9617d9"
+ },
+ "web/terms/原油期货.html": {
+  "d": "2026-12-29",
+  "h": "98fd163309c9e3a4d5f0eac96bcdc57f4c30f6cc"
+ },
+ "web/terms/去散户化.html": {
+  "d": "2026-12-29",
+  "h": "45f239f1d41bc886fde01a74bf678f4bbaa8e16b"
+ },
+ "web/terms/双低转债策略.html": {
+  "d": "2026-12-29",
+  "h": "97a725c759127bef1630f33141aa7f4ccd998932"
+ },
+ "web/terms/双基金经理.html": {
+  "d": "2026-12-29",
+  "h": "de205f1701d1697c7a0328b75dc4701f800b344c"
+ },
+ "web/terms/双录.html": {
+  "d": "2026-12-29",
+  "h": "4fd18dbe73ef4996a205bc21abccc10313d805f3"
+ },
+ "web/terms/双循环 _ 内循环 _ 外循环.html": {
+  "d": "2026-12-29",
+  "h": "9288d1acffa456f9e0444dabb92ed8dc606a5f4d"
+ },
+ "web/terms/反洗钱.html": {
+  "d": "2026-12-29",
+  "h": "b94f76e79db33847de1e4d72d85b326e9a9e7c39"
+ },
+ "web/terms/反诈APP（96110）.html": {
+  "d": "2026-12-29",
+  "h": "1b0b52b50a2e8970a34b1f4595ce9c28426efa1a"
+ },
+ "web/terms/反转策略.html": {
+  "d": "2026-12-29",
+  "h": "648e36ae6b5e329a38c074a50f512edcedc34431"
+ },
+ "web/terms/发票 _ 报销.html": {
+  "d": "2026-12-29",
+  "h": "2a147b83fc3b56c87369d829051a545f7d284819"
+ },
+ "web/terms/发起式基金.html": {
+  "d": "2026-12-29",
+  "h": "ba23200f1559345021365e6bdb260f2a8f37f630"
+ },
+ "web/terms/口红效应.html": {
+  "d": "2026-12-29",
+  "h": "40228d7e31115b4ca090272d90c9c1e5ea7e00b8"
+ },
+ "web/terms/可交换债.html": {
+  "d": "2026-12-29",
+  "h": "dbe7ea4eb531e645c32f9e16519e64b3888dbafc"
+ },
+ "web/terms/可得性偏差.html": {
+  "d": "2026-12-29",
+  "h": "17cfc05cf5777a5e061fd7499c92e1556c9cd62c"
+ },
+ "web/terms/可控核聚变.html": {
+  "d": "2026-12-29",
+  "h": "acebc8d64010909513c140eb455cf12a9990edf6"
+ },
+ "web/terms/可转债打新.html": {
+  "d": "2026-12-29",
+  "h": "35c70c0c6c6ce5c92cba0b3a20f0ffc252d90d19"
+ },
+ "web/terms/可转债（下有保底，上不封顶）.html": {
+  "d": "2026-12-29",
+  "h": "b60dba94f730cea67ff1ba2b7559e2505b6d947f"
+ },
+ "web/terms/台积电涨价（晶圆代工）.html": {
+  "d": "2026-12-29",
+  "h": "15f50577c437eae7d59fd7674028ff0678693bd7"
+ },
+ "web/terms/合格投资者.html": {
+  "d": "2026-12-29",
+  "h": "a496057ac320c5d51ae2967dee8d0113226d9f73"
+ },
+ "web/terms/合约乘数.html": {
+  "d": "2026-12-29",
+  "h": "35ee3e85036ed7fb8210571d9338ed2540714de6"
+ },
+ "web/terms/同业存单.html": {
+  "d": "2026-12-29",
+  "h": "1aa605edef2330a5cc6abc612efefd70c89068b9"
+ },
+ "web/terms/同业存单指数基金.html": {
+  "d": "2026-12-29",
+  "h": "cf798a288a09e4ffc6f9b4cf276bc8e9b89642ac"
+ },
+ "web/terms/同业活期存款利率.html": {
+  "d": "2026-12-29",
+  "h": "ebb63385b89254d651cc201a3421e00413b9ca6c"
+ },
+ "web/terms/后悔厌恶.html": {
+  "d": "2026-12-29",
+  "h": "82517d567b03e3df811482a0324b7fab2e2d61a9"
+ },
+ "web/terms/后见之明.html": {
+  "d": "2026-12-29",
+  "h": "43a9bf58b30df5ce771f0010b58fa0a184f3895a"
+ },
+ "web/terms/呆账.html": {
+  "d": "2026-12-29",
+  "h": "0e2725e5a017ed65e32dbd487f0b7092d15e5dd0"
+ },
+ "web/terms/员工持股 _ 股权激励.html": {
+  "d": "2026-12-29",
+  "h": "ab920adc5a4578d0e460a15c823a7a0e1a7770ca"
+ },
+ "web/terms/周期股 _ 防御股.html": {
+  "d": "2026-12-29",
+  "h": "1e365927dfed39a76128e7f8a59514b84116cd91"
+ },
+ "web/terms/周转率.html": {
+  "d": "2026-12-29",
+  "h": "0c9abdebcde49ed34b4026be6a8b20e8f5ee60a3"
+ },
+ "web/terms/啃老.html": {
+  "d": "2026-12-29",
+  "h": "bab1e43ec55efe8804a98438652af200f1962572"
+ },
+ "web/terms/商业健康保险.html": {
+  "d": "2026-12-29",
+  "h": "9e3afb00138a28522a3c643782f5f13077ed122c"
+ },
+ "web/terms/商业养老保险.html": {
+  "d": "2026-12-29",
+  "h": "36209f7ac5907d835dc5bdd9365e3e2b0f57780a"
+ },
+ "web/terms/商业航天.html": {
+  "d": "2026-12-29",
+  "h": "5fa62abdc8031f2e8c4d47fdea0f756e9aaed6ab"
+ },
+ "web/terms/商品 ETF.html": {
+  "d": "2026-12-29",
+  "h": "2ddd58e85b8aa17c42e9932f70906b6c525d07ab"
+ },
+ "web/terms/商誉.html": {
+  "d": "2026-12-29",
+  "h": "ece429b90602cde1965bd3807ab616d7489284c0"
+ },
+ "web/terms/商誉减值.html": {
+  "d": "2026-12-29",
+  "h": "871fb5597914651e913162b342bd2b75832f035b"
+ },
+ "web/terms/商转公.html": {
+  "d": "2026-12-29",
+  "h": "63fcd51ee1a9f6e9c2e6d7ff42a6f65ac781d96f"
+ },
+ "web/terms/四笔钱.html": {
+  "d": "2026-12-29",
+  "h": "08c553060d80dc809fb1a17302aff0d5ff1211e5"
+ },
+ "web/terms/回撤修复天数（跌下去多久能回来）.html": {
+  "d": "2026-12-29",
+  "h": "647d9f14af84fb88e2fd665bf6a99f7218c2815b"
+ },
+ "web/terms/回测.html": {
+  "d": "2026-12-29",
+  "h": "4e0b96ca49e47a1e936b5d003116e5c5414f0222"
+ },
+ "web/terms/回购（股票回购注销）.html": {
+  "d": "2026-12-29",
+  "h": "8acf1be83a2665de75d9735cb04833699865ec0e"
+ },
+ "web/terms/因子投资（价值_质量_小市值）.html": {
+  "d": "2026-12-29",
+  "h": "a1226b9b28e0f68a08729b291dffa4fdbc1976de"
+ },
+ "web/terms/团险.html": {
+  "d": "2026-12-29",
+  "h": "08b9dc3346fd383d1d382af1676869e9f4249da1"
+ },
+ "web/terms/固定资产投资.html": {
+  "d": "2026-12-29",
+  "h": "ab42faf408882a5425ac37d3c9793123a4572994"
+ },
+ "web/terms/固收+（稳健型产品）.html": {
+  "d": "2026-12-29",
+  "h": "58ff688a629d0a8afe1e28e8b50f06e51bb5193c"
+ },
+ "web/terms/国债期货.html": {
+  "d": "2026-12-29",
+  "h": "fcf61a95bd3c693528207e991c0db3763f6d7e78"
+ },
+ "web/terms/国债逆回购.html": {
+  "d": "2026-12-29",
+  "h": "ce7a644ebccc7b1eb4edfa0bcc9bdc932baaf91b"
+ },
+ "web/terms/国债（利率债）.html": {
+  "d": "2026-12-29",
+  "h": "e0f511bdbef1170cd02f9d5c68283928e6acfcdb"
+ },
+ "web/terms/国家医保药品目录.html": {
+  "d": "2026-12-29",
+  "h": "1d47b582e4634e7df5470db0e0902fcee03a9197"
+ },
+ "web/terms/国家数据集团.html": {
+  "d": "2026-12-29",
+  "h": "be5b33dcc628f2c603787d4e70827d480fa0d1b7"
+ },
+ "web/terms/国家队（证金 _ 汇金 _ 社保）.html": {
+  "d": "2026-12-29",
+  "h": "07c037af7ac34a63b79f8fe28bd957139b8e56f5"
+ },
+ "web/terms/国际收支.html": {
+  "d": "2026-12-29",
+  "h": "6c3c9b1a2bcf156ec8c5ca649c7b925e39c6ad32"
+ },
+ "web/terms/国际货币基金组织 IMF.html": {
+  "d": "2026-12-29",
+  "h": "cd0f09ef12a7f9eb844ec23378c3534a4296712a"
+ },
+ "web/terms/圆弧底（慢牛底部形态）.html": {
+  "d": "2026-12-29",
+  "h": "f0b4f5d267289e234482f79123b9ed2a57fe29b9"
+ },
+ "web/terms/土地增值税.html": {
+  "d": "2026-12-29",
+  "h": "35bba6dabf2076d2adecc4cc73d832c18910bb69"
+ },
+ "web/terms/圣诞行情（Santa Claus Rally）.html": {
+  "d": "2026-12-27",
+  "h": "3b9382dbc0572e11fc485339e842346aeeb8ca6c"
+ },
+ "web/terms/地方惠民保（沪惠保_穗岁康）.html": {
+  "d": "2026-12-29",
+  "h": "1feaa3c14f3427953fdb89f58d6d3c9aabc05789"
+ },
+ "web/terms/地方政府债 _ 城投债（信用债）.html": {
+  "d": "2026-12-29",
+  "h": "51c4e1aef41983908f05b320dd7d8fa0ab9041a6"
+ },
+ "web/terms/地缘政治风险.html": {
+  "d": "2026-12-29",
+  "h": "2172686b499791efb1267aeed2bbdeedd39cac35"
+ },
+ "web/terms/地量地价（没人买卖的底部）.html": {
+  "d": "2026-12-29",
+  "h": "f80c0b196ce9e1aede054ff74698ceed99b61fc3"
+ },
+ "web/terms/场内 vs 场外.html": {
+  "d": "2026-12-29",
+  "h": "6e86148f4c1e461b2bdc7cc193b5587250082619"
+ },
+ "web/terms/场外期权.html": {
+  "d": "2026-12-29",
+  "h": "42ad107892d76bc3b0f3650f50f65a245af9e19f"
+ },
+ "web/terms/均值回归.html": {
+  "d": "2026-12-29",
+  "h": "c3073ff52f61103e892770a80ed16180b2180ce5"
+ },
+ "web/terms/均线（MA_金叉死叉）.html": {
+  "d": "2026-12-29",
+  "h": "85a1333332e168bad7d4954ad6098ffd1edb212c"
+ },
+ "web/terms/城镇化.html": {
+  "d": "2026-12-29",
+  "h": "6dbe228a63621c1464574cb19d4e045284839d9d"
+ },
+ "web/terms/基建投资.html": {
+  "d": "2026-12-29",
+  "h": "86be187216344a8eb52521e2d80d0fda58cf08f6"
+ },
+ "web/terms/基本养老金.html": {
+  "d": "2026-12-29",
+  "h": "c9681d439477021a1a522f4a8c9baea1c864f3cc"
+ },
+ "web/terms/基本面分析.html": {
+  "d": "2026-12-29",
+  "h": "7474bb1c073f8a59a7b64af3dece0f7bd49511ee"
+ },
+ "web/terms/基础货币 _ 高能货币.html": {
+  "d": "2026-12-29",
+  "h": "84d75a6785927cdda8c1a3a2e4da877bacc8c224"
+ },
+ "web/terms/基金份额.html": {
+  "d": "2026-12-29",
+  "h": "f54b361128cf534a25da30ed2a3c33d7bf7cfd14"
+ },
+ "web/terms/基金公司 _ 托管行 _ 销售机构.html": {
+  "d": "2026-12-29",
+  "h": "6cd5c514ff9a18ce5fcf14bfa7c5f687c78619a4"
+ },
+ "web/terms/基金净值（单位_累计）.html": {
+  "d": "2026-12-29",
+  "h": "49b3ec666011f4ce4fbb8051a3451fbd715775e6"
+ },
+ "web/terms/基金发行规模（情绪指标）.html": {
+  "d": "2026-12-29",
+  "h": "6e29bcbd1d89fbeffdfe9dcaba7da2f97f38a8fb"
+ },
+ "web/terms/基金定投.html": {
+  "d": "2026-12-29",
+  "h": "045d639f2e6e338c6d22a44dc687e24341dc0266"
+ },
+ "web/terms/基金投顾.html": {
+  "d": "2026-12-29",
+  "h": "f1ff8037015f97eeef7b5b558e3a51261c26d763"
+ },
+ "web/terms/基金清盘.html": {
+  "d": "2026-12-29",
+  "h": "a344e1e93498bfb1fca3448742d10531ba73819b"
+ },
+ "web/terms/基金经理.html": {
+  "d": "2026-12-29",
+  "h": "d86dcc28dad480d94e8c6a29ab7de08eac36ced5"
+ },
+ "web/terms/基金经理变更.html": {
+  "d": "2026-12-29",
+  "h": "6630f7fd4eea751085d8db099d31ca6c649ae72d"
+ },
+ "web/terms/基金评级（晨星）.html": {
+  "d": "2026-12-29",
+  "h": "3dbac97018da17918b19b9f072fd7d5e69f37306"
+ },
+ "web/terms/基金费用总纲.html": {
+  "d": "2026-12-29",
+  "h": "192b9c717ab5dac7ab2e246bbd601a2568e66315"
+ },
+ "web/terms/基金转换.html": {
+  "d": "2026-12-29",
+  "h": "8e4accca851817f32f3f2e64bb272e97fba12877"
+ },
+ "web/terms/基金限购.html": {
+  "d": "2026-12-29",
+  "h": "0b0bd82ef9ac08ee8c72fece2b5d1cae711aa84e"
+ },
+ "web/terms/基金（公募基金）.html": {
+  "d": "2026-12-29",
+  "h": "a9f689bba52625688d97168483a5abcfed15064c"
+ },
+ "web/terms/填权 _ 贴权.html": {
+  "d": "2026-12-29",
+  "h": "19a2d4d8ae94e818de1fe950fb7a8f6c7f71074a"
+ },
+ "web/terms/境外保险.html": {
+  "d": "2026-12-29",
+  "h": "a74c114b4ea18d284a16a42bc064d618a8f8b8c4"
+ },
+ "web/terms/增发.html": {
+  "d": "2026-12-29",
+  "h": "da3dc91143d45379d5dacfbe314be4d023b96126"
+ },
+ "web/terms/增持.html": {
+  "d": "2026-12-29",
+  "h": "e84a9e8a24115c0d7fc2d9fd465123557a1754eb"
+ },
+ "web/terms/增额终身寿险.html": {
+  "d": "2026-12-29",
+  "h": "7981fc2782d62879e02cb995030e53b40442733d"
+ },
+ "web/terms/声音克隆诈骗.html": {
+  "d": "2026-12-29",
+  "h": "1899b1f4f3986579a2328f8d48338709d45c27bf"
+ },
+ "web/terms/处置效应（卖盈持亏）.html": {
+  "d": "2026-12-29",
+  "h": "e968c4d331c24c39de19573e97a8be79e7b9df8f"
+ },
+ "web/terms/复利效应.html": {
+  "d": "2026-12-29",
+  "h": "73e0cb39f8edf301bd037768c6879fc25d50df56"
+ },
+ "web/terms/复利（单利 vs 复利）.html": {
+  "d": "2026-12-29",
+  "h": "25bee1cf5cdc5f98f1018262ea20a8bcc98a7198"
+ },
+ "web/terms/复盘.html": {
+  "d": "2026-12-29",
+  "h": "8f4236866e640f560f8d66d28122920bea8fca7e"
+ },
+ "web/terms/夏普比率（性价比：每承担1份风险换多少收益）.html": {
+  "d": "2026-12-29",
+  "h": "cc6a0f38c1fb685846b725bdeaba87d41952cf5f"
+ },
+ "web/terms/外卖平台补贴.html": {
+  "d": "2026-12-31",
+  "h": "31a0ca465131a46cdee58193a738ec662461d847"
+ },
+ "web/terms/外汇储备.html": {
+  "d": "2026-12-29",
+  "h": "7450e5f8f93def84222aad68b8c35d40134f8bea"
+ },
+ "web/terms/外汇存款准备金率.html": {
+  "d": "2026-12-29",
+  "h": "9cb68e6d1a7676d4d03c7ce867cd0ac4da7c71b2"
+ },
+ "web/terms/外汇管制.html": {
+  "d": "2026-12-29",
+  "h": "8d4ec9a8f503f01e63c8d9758cbca65e015c65f6"
+ },
+ "web/terms/外资券商.html": {
+  "d": "2026-12-29",
+  "h": "2e0838728888b429e6e81798d7d408edf3912c19"
+ },
+ "web/terms/多头借贷.html": {
+  "d": "2026-12-29",
+  "h": "fbee13c148cd426e4f11408f5f3a9522c00ad0da"
+ },
+ "web/terms/多巴胺经济.html": {
+  "d": "2026-12-29",
+  "h": "ec63844087fed1d6b9b704ebcadab168259a52d6"
+ },
+ "web/terms/大宗交易（折价_溢价意味着什么）.html": {
+  "d": "2026-12-29",
+  "h": "0e9b4617968c8a8db1dd9452f075bb6c1088c6b5"
+ },
+ "web/terms/大宗商品.html": {
+  "d": "2026-12-29",
+  "h": "c22b0d4ddd556be1f5c947fdc352892ec82db7f1"
+ },
+ "web/terms/大数定律.html": {
+  "d": "2026-12-29",
+  "h": "0b582698f514e087dd82811fb1be1df2099bbfeb"
+ },
+ "web/terms/大数据杀熟.html": {
+  "d": "2026-12-29",
+  "h": "c97ab0b70bf2072637c7ae7da697fcf5c175b8f2"
+ },
+ "web/terms/大数据风控.html": {
+  "d": "2026-12-29",
+  "h": "ad01e7b24d6b0f73325fae07ee302300d45b4779"
+ },
+ "web/terms/大病医疗救助.html": {
+  "d": "2026-12-29",
+  "h": "b78ec7b709f7d20f473b30ad8ba47e15268d3ea0"
+ },
+ "web/terms/大盘股 _ 小盘股.html": {
+  "d": "2026-12-29",
+  "h": "72b9e84896027958c060a8190193017c407bb0c0"
+ },
+ "web/terms/大股东 _ 机构投资者 _ 散户.html": {
+  "d": "2026-12-29",
+  "h": "0848904e106ce060ef6ba80ae7138158d32f3110"
+ },
+ "web/terms/大额存单.html": {
+  "d": "2026-12-29",
+  "h": "b58bb1c78974a31d737d72100fe93ae65cdd849c"
+ },
+ "web/terms/天量天价（情绪顶点的信号）.html": {
+  "d": "2026-12-29",
+  "h": "6ea4f812596906a2303fc4a89db206e33f7563db"
+ },
+ "web/terms/央行征信 _ 百行征信 _ 朴道征信.html": {
+  "d": "2026-12-29",
+  "h": "a0ab063306eba2aeff602f6fb46aa7d414ae91bd"
+ },
+ "web/terms/央行购金.html": {
+  "d": "2026-12-29",
+  "h": "01ce8623f2310bd5b7ee51e45982412f5172c80f"
+ },
+ "web/terms/失业保险金.html": {
+  "d": "2026-12-29",
+  "h": "550858163a14a6f9f31d98f1790127f92aad53f9"
+ },
+ "web/terms/失业保障.html": {
+  "d": "2026-12-29",
+  "h": "1240baeaaa194eb9902bcf49755bb659254abc98"
+ },
+ "web/terms/失业率.html": {
+  "d": "2026-12-29",
+  "h": "a377f81055ea95b1d51025af69ecb5e13a58c70d"
+ },
+ "web/terms/头肩顶 _ 双底 _ W底 _ M头.html": {
+  "d": "2026-12-29",
+  "h": "253493c9e79cc627784c465c85b8c39000cba43e"
+ },
+ "web/terms/套利（无风险套利_价差套利）.html": {
+  "d": "2026-12-29",
+  "h": "d36399fed4a004a53019ff3817f2a9da2e9c0e16"
+ },
+ "web/terms/套息交易.html": {
+  "d": "2026-12-29",
+  "h": "eff426603763e60b40e86a70e53f6131967e6f7e"
+ },
+ "web/terms/套牢盘 _ 获利盘 _ 抛压.html": {
+  "d": "2026-12-29",
+  "h": "9710c86be80b23ad0c1cad5b025b17d2572077a9"
+ },
+ "web/terms/套路贷.html": {
+  "d": "2026-12-29",
+  "h": "3d02a54c3c60442d377a58cfd733b822b0505f77"
+ },
+ "web/terms/奶头乐.html": {
+  "d": "2026-12-29",
+  "h": "94ffda348d20a7a47a063ab7b058ca3982cb39aa"
+ },
+ "web/terms/好房子（住宅新标准）.html": {
+  "d": "2026-12-29",
+  "h": "6d80a1565283d4a2c03f49e6b47f9ceb81ce15e1"
+ },
+ "web/terms/妖股.html": {
+  "d": "2026-12-29",
+  "h": "a7fc619109c44067c2d47f50abf3fe50e03b7e22"
+ },
+ "web/terms/婚前财产 _ 婚后共同财产.html": {
+  "d": "2026-12-29",
+  "h": "cf3b39e74f5918b6f721f0b472d0e006cd083967"
+ },
+ "web/terms/婚恋诈骗.html": {
+  "d": "2026-12-29",
+  "h": "4e07c06f502828b5451bb66f2df4e2048c7fc04e"
+ },
+ "web/terms/子女教育 _ 继续教育 _ 大病医疗 _ 房贷利息 _ 房租 _ 赡养老人 _ 婴幼儿照护.html": {
+  "d": "2026-12-29",
+  "h": "102697928d48c6780a148e7b0d02293bb9deaca6"
+ },
+ "web/terms/存储芯片（内存 _ 闪存）.html": {
+  "d": "2026-12-29",
+  "h": "8c61569883995789276ba7afa6d02a1724456732"
+ },
+ "web/terms/存款保险（50万赔付）.html": {
+  "d": "2026-12-29",
+  "h": "30ad797cab92065f511dce80779a4cda8ebe6a82"
+ },
+ "web/terms/存款准备金.html": {
+  "d": "2026-12-29",
+  "h": "bf18588f3f6d628d3bd4753be19e92ce4ab94e96"
+ },
+ "web/terms/存款利率.html": {
+  "d": "2026-12-29",
+  "h": "14c42bbe0d4583f1f1325b432f40b59255bc1a53"
+ },
+ "web/terms/存款利率上调.html": {
+  "d": "2026-12-29",
+  "h": "fbecbec978c4f65ec30985d6caa8083f6b18e21d"
+ },
+ "web/terms/存款搬家.html": {
+  "d": "2026-12-29",
+  "h": "b1d946a3a5e96c5562f059e61889f4474caf9f7a"
+ },
+ "web/terms/存货 _ 应收账款.html": {
+  "d": "2026-12-29",
+  "h": "b8bfdd1f154ff25b722ed1cf967d5759d6d65830"
+ },
+ "web/terms/存量资金博弈.html": {
+  "d": "2026-12-29",
+  "h": "5459f4ac803c3a8a7253128e064673f3a0ee012b"
+ },
+ "web/terms/季节性因素（春节错位 _ 年末效应）.html": {
+  "d": "2026-12-29",
+  "h": "98010ea93ac0653fec92a091be236197bc511f46"
+ },
+ "web/terms/学习路径（入门→进阶）.html": {
+  "d": "2026-12-29",
+  "h": "e3b7b2737cd3970881a7ae0806fcbff03b0086ac"
+ },
+ "web/terms/学区房 _ 学位房.html": {
+  "d": "2026-12-29",
+  "h": "15c4d732c74f0d4822b30b1c58610db9f25e7fc0"
+ },
+ "web/terms/安全边际.html": {
+  "d": "2026-12-29",
+  "h": "1232ef40eb56599dd6df798f8a6be10dc1bde996"
+ },
+ "web/terms/定增.html": {
+  "d": "2026-12-29",
+  "h": "020a5c8708a01f35fff32906b265d9d592503d81"
+ },
+ "web/terms/定增（定向增发）.html": {
+  "d": "2026-12-29",
+  "h": "2ced738cb1562925adbf714189dd37195e5459e8"
+ },
+ "web/terms/定投止盈.html": {
+  "d": "2026-12-29",
+  "h": "22909972d29a27945713a3bc808f80f7367962fd"
+ },
+ "web/terms/定投（定期定额投资）.html": {
+  "d": "2026-12-29",
+  "h": "44330955035b2965d10ec4eeae49d7707926ad1f"
+ },
+ "web/terms/定期寿险.html": {
+  "d": "2026-12-29",
+  "h": "4a18e1d849f8b34f3a6866352d90558cf3a4d29a"
+ },
+ "web/terms/实盘.html": {
+  "d": "2026-12-29",
+  "h": "005a95b88e898bbf196bded2268a25a0ff22d282"
+ },
+ "web/terms/实际利率 vs 名义利率.html": {
+  "d": "2026-12-29",
+  "h": "83c584d053f33ad2524e3ecca86aad743b3fcdbb"
+ },
+ "web/terms/审计意见（非标）.html": {
+  "d": "2026-12-29",
+  "h": "eadd1294ed65bd141c6221d02b5078319430c30f"
+ },
+ "web/terms/家庭资产年度体检.html": {
+  "d": "2026-12-29",
+  "h": "f53fd41a27776852ec342062e8f4426a8dbb1f8d"
+ },
+ "web/terms/家庭预算（50_30_20）.html": {
+  "d": "2026-12-29",
+  "h": "c73aaf39b1254532e77819f71cfb143188e617a9"
+ },
+ "web/terms/家族信托.html": {
+  "d": "2026-12-29",
+  "h": "ede38ceda2bfe8d6ad5afa2f3b03155eb54da4f4"
+ },
+ "web/terms/家财险.html": {
+  "d": "2026-12-29",
+  "h": "118b9c172121f5a8b0bf02432e443c933e4642fd"
+ },
+ "web/terms/宽基ETF.html": {
+  "d": "2026-12-29",
+  "h": "63f8cd2883ef6bfa1389697c0701e12d8f1d6e23"
+ },
+ "web/terms/富时A50.html": {
+  "d": "2026-12-29",
+  "h": "9df4bd2ea5ab5d5c9aa436061b63040b7be40afd"
+ },
+ "web/terms/富时中国A50指数.html": {
+  "d": "2026-12-29",
+  "h": "f907575355bcf0bd81129c31f344642b99b32ac4"
+ },
+ "web/terms/对冲基金.html": {
+  "d": "2026-12-29",
+  "h": "f639966161690eb03a986f4de3ac4706b2872267"
+ },
+ "web/terms/对冲（Hedge _ 套期保值）.html": {
+  "d": "2026-12-29",
+  "h": "eb34fd279cbdb7397096a1e95c05f5f83e5f7572"
+ },
+ "web/terms/对冲（套期保值）.html": {
+  "d": "2026-12-29",
+  "h": "553790e96d0025f89f76414ecf6388d943a97061"
+ },
+ "web/terms/对外投资管理办法.html": {
+  "d": "2026-12-29",
+  "h": "7dc9d6269d01716ccedb98fb3d30d4bbfd68cf86"
+ },
+ "web/terms/对手方风险.html": {
+  "d": "2026-12-29",
+  "h": "13e4a4385d21c578551418878c23e056fcb82f5b"
+ },
+ "web/terms/对等降税.html": {
+  "d": "2026-12-29",
+  "h": "1ced82849ad70e1d92899b577f986faad322c9da"
+ },
+ "web/terms/导师 _ 托.html": {
+  "d": "2026-12-29",
+  "h": "d8ebae3f023efc71d96729a15c24c7c4bf0fb9f4"
+ },
+ "web/terms/寿险保额怎么算.html": {
+  "d": "2026-12-29",
+  "h": "2d616cc76461b0965e520342aeaeb00f46b0d000"
+ },
+ "web/terms/封闭式基金.html": {
+  "d": "2026-12-29",
+  "h": "f48365811c2992477c5e9882adba16116f3ba30e"
+ },
+ "web/terms/小作文.html": {
+  "d": "2026-12-29",
+  "h": "d50778202c08d945541626bc62e5d9cc1aafa31d"
+ },
+ "web/terms/小数定律.html": {
+  "d": "2026-12-29",
+  "h": "e4f0e520e4fcf32dcbf57d0e754ba31db830f741"
+ },
+ "web/terms/尾部风险.html": {
+  "d": "2026-12-29",
+  "h": "2393e7887bdd5004d3b23eeed2f3ad0cef317e7f"
+ },
+ "web/terms/居民储蓄率.html": {
+  "d": "2026-12-29",
+  "h": "dd0718169e3daa54ecc60143ab769f20f8c43d38"
+ },
+ "web/terms/居民杠杆率.html": {
+  "d": "2026-12-29",
+  "h": "49b12c9eba3b27b8e217694bc94a35f766d1de9d"
+ },
+ "web/terms/展期.html": {
+  "d": "2026-12-29",
+  "h": "6d3040855202eb65753ffe5fbe6a9567764ee492"
+ },
+ "web/terms/山顶 _ 半山腰（高位黑话）.html": {
+  "d": "2026-12-29",
+  "h": "c534fa16d10b6e2e2fa2a9bd6a6a2ef4f7dc7f21"
+ },
+ "web/terms/岛形反转.html": {
+  "d": "2026-12-29",
+  "h": "de4a0925a2776cbc48943748f702103708e5e8c5"
+ },
+ "web/terms/工伤赔偿.html": {
+  "d": "2026-12-29",
+  "h": "3f889aa0dae8431445d12b64f945d836277ecba7"
+ },
+ "web/terms/工资增速 _ 居民收入.html": {
+  "d": "2026-12-29",
+  "h": "83b22e460ebc1506c5717767feac82be41c0a80e"
+ },
+ "web/terms/左侧交易 _ 右侧交易.html": {
+  "d": "2026-12-29",
+  "h": "7b0030cc4e5b2b124801e1427acdbbb7557752f0"
+ },
+ "web/terms/巴菲特指标.html": {
+  "d": "2026-12-29",
+  "h": "c675a6487382e35ee468dbdcd57908a0e68587c9"
+ },
+ "web/terms/市价单 vs 限价单（滑点是什么）.html": {
+  "d": "2026-12-29",
+  "h": "3fda2f9416f35a495edac2155e0092c3ccd60093"
+ },
+ "web/terms/市值 _ 总市值.html": {
+  "d": "2026-12-29",
+  "h": "86d0aba3e2645745fdefdc98b71b0023de74308c"
+ },
+ "web/terms/市值配售.html": {
+  "d": "2026-12-29",
+  "h": "a7f6f4645b6d46b3f5b2bdcd60aebccc78910c16"
+ },
+ "web/terms/市净率（PB）.html": {
+  "d": "2026-12-29",
+  "h": "2568c0c8000e3d56263325a7983d46b8b06ca535"
+ },
+ "web/terms/市占率 _ 渗透率.html": {
+  "d": "2026-12-29",
+  "h": "162babc2fb911d2cd8b10efad8a5719bbefa18d4"
+ },
+ "web/terms/市场中性策略.html": {
+  "d": "2026-12-29",
+  "h": "85f1c50dbe4d61e8b136b6347a855bbf373c1b9e"
+ },
+ "web/terms/市场广度（涨跌家数）.html": {
+  "d": "2026-12-29",
+  "h": "470fb6d946d52add1802c81769cbc06aeacb24d2"
+ },
+ "web/terms/市场风险.html": {
+  "d": "2026-12-29",
+  "h": "2fad6e970d6e75790f7fc3715a3a6058ace231dc"
+ },
+ "web/terms/市盈率（PE _ 滚动PE _ 静态PE）.html": {
+  "d": "2026-12-29",
+  "h": "06a828b3782aa090c15d2f0b468c154c94385973"
+ },
+ "web/terms/市销率（PS）.html": {
+  "d": "2026-12-29",
+  "h": "e0f1001d9a2b06b2fb32394cc683387fde63efd4"
+ },
+ "web/terms/布林带 BOLL.html": {
+  "d": "2026-12-29",
+  "h": "4e4440597011c05c878eb3d925f86177fc5932a7"
+ },
+ "web/terms/希腊字母（Delta_Gamma_Theta_Vega）.html": {
+  "d": "2026-12-29",
+  "h": "d675d13dbe395070c3dc751115a6aad9f659c85f"
+ },
+ "web/terms/平仓线 _ 警戒线.html": {
+  "d": "2026-12-29",
+  "h": "2c4e381ab27b7b6267be3001cd62cca25b54b8dc"
+ },
+ "web/terms/平替.html": {
+  "d": "2026-12-29",
+  "h": "ab9872ed2b68518f36ed25670a83f1432981266c"
+ },
+ "web/terms/年化 vs 累计.html": {
+  "d": "2026-12-29",
+  "h": "68d2eedbbab60613814881c8c9ccf2bdc02890fa"
+ },
+ "web/terms/年化收益率（及年化复合收益率）.html": {
+  "d": "2026-12-29",
+  "h": "f4f9ee4ee50bd8b172be9428c4dcb0969aafa610"
+ },
+ "web/terms/年化波动率（标准差）.html": {
+  "d": "2026-12-29",
+  "h": "34d060eccaadcdb9457652cee7acc7c9697a4d73"
+ },
+ "web/terms/年终奖计税.html": {
+  "d": "2026-12-29",
+  "h": "238b8af8adfa8d825c00528a6b17cea80d5e7f02"
+ },
+ "web/terms/年费 _ 睡眠卡.html": {
+  "d": "2026-12-29",
+  "h": "e8cf5afebea60cec04d5980f7321352c4ef8bd0a"
+ },
+ "web/terms/年金险.html": {
+  "d": "2026-12-29",
+  "h": "561ab2dfda56b198ebd5aafe0221aae89924cc3f"
+ },
+ "web/terms/并购重组.html": {
+  "d": "2026-12-29",
+  "h": "ef6e80b9d657d84702a09d504ae00679405c0c7b"
+ },
+ "web/terms/幸存者偏差.html": {
+  "d": "2026-12-29",
+  "h": "1747596f13cd604c20b80a3b19989a2e20c2375d"
+ },
+ "web/terms/库兹涅茨周期.html": {
+  "d": "2026-12-29",
+  "h": "d44b909024d2a8dddd47f678162d56778df6c935"
+ },
+ "web/terms/库存周期（基钦周期）.html": {
+  "d": "2026-12-29",
+  "h": "68c735c0aae2334675f0dd605cc1a2a48cfa30d2"
+ },
+ "web/terms/应急金（备用金）.html": {
+  "d": "2026-12-29",
+  "h": "50315584fdb9b9bed3e280ab03eea62ba16950b9"
+ },
+ "web/terms/应计利息.html": {
+  "d": "2026-12-29",
+  "h": "88c3c1b208dc755437c0d0bd59a690b8e4078ed4"
+ },
+ "web/terms/庞氏骗局（借新还旧）.html": {
+  "d": "2026-12-29",
+  "h": "f86a3dd364456a4a2acff7adb7939bc2ea5b0f42"
+ },
+ "web/terms/康波周期.html": {
+  "d": "2026-12-29",
+  "h": "3032b4774b075355837c40162a0c92c9fc2170d3"
+ },
+ "web/terms/延迟满足（棉花糖实验）.html": {
+  "d": "2026-12-29",
+  "h": "da008039095a5125c7d19e10ddb5d7f65fb485d5"
+ },
+ "web/terms/延迟退休.html": {
+  "d": "2026-12-29",
+  "h": "11d4f2eca30136ec6f316ce379e6d16d9eed1ad4"
+ },
+ "web/terms/建仓 _ 加仓 _ 减仓 _ 调仓.html": {
+  "d": "2026-12-29",
+  "h": "6a8b3ad70ae44e9261dc3b105e50c364ac12780f"
+ },
+ "web/terms/开户 _ 销户.html": {
+  "d": "2026-12-29",
+  "h": "265cb03ae3dba80f899966151fa9d28293bf86c3"
+ },
+ "web/terms/开放式基金.html": {
+  "d": "2026-12-29",
+  "h": "01d2b590337e3f832f4c0126234ac87c1596f7ee"
+ },
+ "web/terms/弃购.html": {
+  "d": "2026-12-29",
+  "h": "3626d91cbb788ce314ced3e9d7a383344db21983"
+ },
+ "web/terms/强制储蓄.html": {
+  "d": "2026-12-29",
+  "h": "141090a9b69e84fb720d21b53200b954f2e44bfe"
+ },
+ "web/terms/强制退市.html": {
+  "d": "2026-12-29",
+  "h": "51c4cb4fe47c410af513b6fcd604312d7e973e07"
+ },
+ "web/terms/归因偏差 _ 自利偏差.html": {
+  "d": "2026-12-29",
+  "h": "d20e7952fd989b128f74d06801cb34ea89f5402f"
+ },
+ "web/terms/彩礼 _ 婚嫁金规划.html": {
+  "d": "2026-12-29",
+  "h": "6418adbd3c39f761cdea3e930672e70d48b3a509"
+ },
+ "web/terms/影响力六大原则（互惠 _ 承诺 _ 社会认同 _ 权威 _ 喜好 _ 稀缺）.html": {
+  "d": "2026-12-29",
+  "h": "be42567505bf63238a7126161da6519d95839980"
+ },
+ "web/terms/征信修复骗局.html": {
+  "d": "2026-12-29",
+  "h": "cd5619cb945c0247cc754fe9fb63df3af72abf95"
+ },
+ "web/terms/征信异议申诉.html": {
+  "d": "2026-12-29",
+  "h": "349fb1a52bb96ea7ad980ee94441a465c4a62adf"
+ },
+ "web/terms/征信报告.html": {
+  "d": "2026-12-29",
+  "h": "10a234a593f38f0b8a0e2a9074d7db2b8f461099"
+ },
+ "web/terms/征信查询渠道.html": {
+  "d": "2026-12-29",
+  "h": "2418c57e794641f5d68049839c8ad2f22ee46b9b"
+ },
+ "web/terms/微信分付.html": {
+  "d": "2026-12-29",
+  "h": "9391a9e6798002d94bbf65eac80fab3993752a51"
+ },
+ "web/terms/微盘股.html": {
+  "d": "2026-12-29",
+  "h": "075ca77f5c2abacdb2df9c568b09a35f76f2112e"
+ },
+ "web/terms/微笑曲线.html": {
+  "d": "2026-12-29",
+  "h": "a1919d1d3ed0ea52d3fa6afb3f370bafe8bed188"
+ },
+ "web/terms/心理账户.html": {
+  "d": "2026-12-29",
+  "h": "c689a263fc35c4e0a0fd3a2793db5fdb635f101d"
+ },
+ "web/terms/恐贪指数.html": {
+  "d": "2026-12-29",
+  "h": "1b8fa6e120d65c2aa191fa24d21f132e6880bb25"
+ },
+ "web/terms/恒生指数.html": {
+  "d": "2026-12-29",
+  "h": "c8967b6186c5ccd9bb9a5bcb99209e4f9c5fced8"
+ },
+ "web/terms/恒生科技指数.html": {
+  "d": "2026-12-29",
+  "h": "b374e8b94098e722d3fbf5e0c81e4ee573db1aef"
+ },
+ "web/terms/恩格尔系数.html": {
+  "d": "2026-12-29",
+  "h": "319ae8ca6d8f80e7d4da3d8de0e59d046a23a8c7"
+ },
+ "web/terms/恶性通胀.html": {
+  "d": "2026-12-29",
+  "h": "d213ed3534995f7e30d8b5b545f4b9d139c8072c"
+ },
+ "web/terms/情绪价值 _ 悦己消费.html": {
+  "d": "2026-12-29",
+  "h": "37608645b08e7fa304a8e4fb920175c8200aa6f8"
+ },
+ "web/terms/惠民保.html": {
+  "d": "2026-12-29",
+  "h": "2ad680b66df4b9001fe4a81b656804c7d05bc7ee"
+ },
+ "web/terms/意定监护.html": {
+  "d": "2026-12-29",
+  "h": "f00e8bd150bb56387b97cae1ea391aee1e63d163"
+ },
+ "web/terms/慈善信托.html": {
+  "d": "2026-12-29",
+  "h": "d04dee7fc5b00890b5d171e188b60c4c6d6a5fa0"
+ },
+ "web/terms/慢性病报销.html": {
+  "d": "2026-12-29",
+  "h": "53986cf6b6e31cc626c0d49b67f1001576169b46"
+ },
+ "web/terms/慢牛 _ 快牛 _ 疯牛.html": {
+  "d": "2026-12-29",
+  "h": "6ffac536ea604a54bf99617038c4ab99b2a8ba56"
+ },
+ "web/terms/懒人经济 _ 单身经济 _ 银发经济 _ 她经济 _ 宠物经济 _ 谷子经济.html": {
+  "d": "2026-12-29",
+  "h": "04106a0b001017351dff5ad360d43c0ce49cd9d0"
+ },
+ "web/terms/成交量（缩量 _ 放量）.html": {
+  "d": "2026-12-29",
+  "h": "3daaa7c4c15ded958ea586d3a69a488b454a729b"
+ },
+ "web/terms/成品油调价.html": {
+  "d": "2026-12-29",
+  "h": "08b58f84457b655783355b25b6d22554c94980cb"
+ },
+ "web/terms/成长投资（买的是明天的故事）.html": {
+  "d": "2026-12-29",
+  "h": "024e9dc33bc09363421636c8a228b88888bcc39b"
+ },
+ "web/terms/成长股 _ 价值股.html": {
+  "d": "2026-12-29",
+  "h": "ed363c1dc2f9add710048223b19cff8d191cb27c"
+ },
+ "web/terms/战略石油储备.html": {
+  "d": "2026-12-29",
+  "h": "a1fda6c01bbd932b29341a039cc1529def774e27"
+ },
+ "web/terms/戴维斯双击.html": {
+  "d": "2026-12-29",
+  "h": "367f3a749358cab6284b8beba9bf4004c847399b"
+ },
+ "web/terms/戴维斯双杀.html": {
+  "d": "2026-12-29",
+  "h": "b293c6300bc428311f158153320605a98a5340f0"
+ },
+ "web/terms/房产交易税费（契税_增值税_个税）.html": {
+  "d": "2026-12-29",
+  "h": "9269193a02a4f82db76938dc0de4a1c37db0c621"
+ },
+ "web/terms/房产税（持有环节的税）.html": {
+  "d": "2026-12-29",
+  "h": "dd978d783d84a642356ad88eea0942c39b935805"
+ },
+ "web/terms/房价.html": {
+  "d": "2026-12-29",
+  "h": "9499bcad17df8675e8925e910451e1b801a36b9f"
+ },
+ "web/terms/房价收入比.html": {
+  "d": "2026-12-29",
+  "h": "1564d3842d73c386f5473914e56ba9fd81984bca"
+ },
+ "web/terms/房地产发展新模式.html": {
+  "d": "2026-12-29",
+  "h": "555f35b7d674b85ad285e942027c282885db5ebf"
+ },
+ "web/terms/房地产周期.html": {
+  "d": "2026-12-29",
+  "h": "c20ab30d5fdbe6b4388ae087440e670a1cb0cffe"
+ },
+ "web/terms/房地产投资.html": {
+  "d": "2026-12-29",
+  "h": "655f6eb14305ed28c022313be1e948e119812c4b"
+ },
+ "web/terms/房贷利率 _ 首付比例.html": {
+  "d": "2026-12-29",
+  "h": "b4b8a64955f56ef79e94955dcf6dcc05228bd656"
+ },
+ "web/terms/房贷利率重定价日.html": {
+  "d": "2026-12-29",
+  "h": "93e2a05103ba7c7c6a145e812e4108502136b852"
+ },
+ "web/terms/房贷（商贷 _ 公积金 _ 组合贷）.html": {
+  "d": "2026-12-29",
+  "h": "8dec093c263364212f2fc916eb97e1ca85748f99"
+ },
+ "web/terms/打板 _ 连板 _ 炸板 _ 天地板.html": {
+  "d": "2026-12-29",
+  "h": "fa0f621f1d05811e1b6f350e418cd8e17a026275"
+ },
+ "web/terms/扣非净利润（扣除非经常性损益）.html": {
+  "d": "2026-12-29",
+  "h": "f28a7ed88fb7eddb0524b913a69631ff1b8d05c1"
+ },
+ "web/terms/扫码支付 _ 免密支付 _ 快捷支付.html": {
+  "d": "2026-12-29",
+  "h": "7b1f2e2a62fdd46471d664b5b16af057fc00e83c"
+ },
+ "web/terms/承接.html": {
+  "d": "2026-12-29",
+  "h": "c542a74312be290a1c1febd50cedbdc76434cc97"
+ },
+ "web/terms/技术分析.html": {
+  "d": "2026-12-29",
+  "h": "508bd488dcee21b8220404d23310ba6b9e5b424c"
+ },
+ "web/terms/技术性熊市.html": {
+  "d": "2026-12-29",
+  "h": "819dd98393b95a04368862e44df0810df7516d7f"
+ },
+ "web/terms/技术面分析.html": {
+  "d": "2026-12-29",
+  "h": "c6f1d900441e032656905354f6582b57d7adc717"
+ },
+ "web/terms/技术风险.html": {
+  "d": "2026-12-29",
+  "h": "cc244a21c0d4d8d2077bf04717d3e1de5d4904da"
+ },
+ "web/terms/抄底（接飞刀）.html": {
+  "d": "2026-12-29",
+  "h": "e0cd89032eab2e3563e75df2e951531f2c36f4df"
+ },
+ "web/terms/投资体系 _ 交易体系.html": {
+  "d": "2026-12-29",
+  "h": "7d128e78d63c0d52e4aa07a3628c2c7a89dd98e6"
+ },
+ "web/terms/投连险.html": {
+  "d": "2026-12-29",
+  "h": "5d61008f41d38a9e77fd9d1b1f2f9e85ca5dc14d"
+ },
+ "web/terms/抗量子密码.html": {
+  "d": "2026-12-25",
+  "h": "28726adcea577de79f15a312da6ba360584a107e"
+ },
+ "web/terms/抚养比 _ 赡养率.html": {
+  "d": "2026-12-29",
+  "h": "1b7e6a20457c2354025d7216e937fe5a29f1d0f5"
+ },
+ "web/terms/护城河.html": {
+  "d": "2026-12-29",
+  "h": "d920a2719fbf5df87602d3d3a0b067562947101a"
+ },
+ "web/terms/护城河（好公司持续赚钱的壁垒）.html": {
+  "d": "2026-12-29",
+  "h": "8834c69a53ec4dfb1dbed54620fef740f5e8e7bb"
+ },
+ "web/terms/护盘.html": {
+  "d": "2026-12-29",
+  "h": "1cc307fc2efa7f1941b329bb3726c4ec70350e8b"
+ },
+ "web/terms/护盘式回购.html": {
+  "d": "2026-12-29",
+  "h": "f61f9f28b391864af8d746899ceca443d9a207b6"
+ },
+ "web/terms/报复性消费.html": {
+  "d": "2026-12-29",
+  "h": "510057d9bfce42876b4151f5706f8c4ffbde2476"
+ },
+ "web/terms/抱团股.html": {
+  "d": "2026-12-29",
+  "h": "41ef9b772a51c5efb4819d0ebbd467748a354478"
+ },
+ "web/terms/担保品.html": {
+  "d": "2026-12-29",
+  "h": "df1715c86d3ab3015e9aeabf69520398048db863"
+ },
+ "web/terms/拉高 _ 砸盘 _ 护盘 _ 洗盘.html": {
+  "d": "2026-12-29",
+  "h": "39a57a682466c47e6e047f51ec78173723e75950"
+ },
+ "web/terms/拉高出货.html": {
+  "d": "2026-12-29",
+  "h": "0407c9ba2adb638e400540785bc4baf4cda77f32"
+ },
+ "web/terms/拖延症.html": {
+  "d": "2026-12-29",
+  "h": "cdd367d3b2be57f770322dece7f53c1992117b92"
+ },
+ "web/terms/招生诈骗.html": {
+  "d": "2026-12-29",
+  "h": "075ae2cd7a56e65707091e2ab61cc8b0635b7844"
+ },
+ "web/terms/择时.html": {
+  "d": "2026-12-29",
+  "h": "c4706bf0d9900e48baeaaeb31587383b23c7859d"
+ },
+ "web/terms/拿铁因子.html": {
+  "d": "2026-12-29",
+  "h": "2f66816c159c3d9e4985056e81059bd5f23070a6"
+ },
+ "web/terms/持有期收益率.html": {
+  "d": "2026-12-29",
+  "h": "f2320544f60e85a4b4bcb6c032342989268c08b5"
+ },
+ "web/terms/指数化投资.html": {
+  "d": "2026-12-29",
+  "h": "d564de63d91e1247d3ab782a055a48e5319caac6"
+ },
+ "web/terms/指数基金（宽基指数 vs 行业指数）.html": {
+  "d": "2026-12-29",
+  "h": "a6ac8cc627839c736b18cb5f37163b66208710f3"
+ },
+ "web/terms/指数增强基金.html": {
+  "d": "2026-12-29",
+  "h": "9536a7d27ca1ed702c2168304122f3f0c6e68939"
+ },
+ "web/terms/指数成分股.html": {
+  "d": "2026-12-29",
+  "h": "b1b84c18d6f89cfc59bd1b694e5eee84c1be85a7"
+ },
+ "web/terms/指数样本调整.html": {
+  "d": "2026-12-29",
+  "h": "828dedb4e1e217bcaeaf4cc4cf7d26207f68e34d"
+ },
+ "web/terms/指数调样.html": {
+  "d": "2026-12-25",
+  "h": "4f3299a48cbedf4636ccfbe4e4501ad16a768038"
+ },
+ "web/terms/挖矿.html": {
+  "d": "2026-12-29",
+  "h": "7fcd4d41de2b32e0b00334094b4823e733bb9838"
+ },
+ "web/terms/挤兑（银行挤兑）.html": {
+  "d": "2026-12-29",
+  "h": "0f8d130ba7c6c92a0a30ab188458ba500a62b731"
+ },
+ "web/terms/损失厌恶（亏1块的痛 _ 赚1块的乐）.html": {
+  "d": "2026-12-29",
+  "h": "90f1775a9cea0519ad9dffb5ee2bb48762f42272"
+ },
+ "web/terms/换手率（活跃度指标）.html": {
+  "d": "2026-12-29",
+  "h": "921952f1db7e1faf6322a4a52d07e6c1a689bb6b"
+ },
+ "web/terms/换股吸收合并.html": {
+  "d": "2026-12-29",
+  "h": "a350cd9ea1f725bc4a8370d793b4da357a6a0127"
+ },
+ "web/terms/授信额度.html": {
+  "d": "2026-12-29",
+  "h": "b8c8116b3f45350c28bfb5ac75e1bd446f866a7b"
+ },
+ "web/terms/接力贷.html": {
+  "d": "2026-12-29",
+  "h": "e30e80ecd915b1fb2da8682e3da0bcbe59b4f57a"
+ },
+ "web/terms/接盘侠（高位接盘）.html": {
+  "d": "2026-12-29",
+  "h": "78c2e28098ce2a1fe9e26b4df8b4e338c0bf2d5c"
+ },
+ "web/terms/提前还贷（违约金 _ 划算吗）.html": {
+  "d": "2026-12-29",
+  "h": "3602f4f12636a2b8f7c5ec46ca698fc1b7435026"
+ },
+ "web/terms/摇号买房.html": {
+  "d": "2026-12-29",
+  "h": "b665f6d1152d3bea5926153cc935330fa66c4b6f"
+ },
+ "web/terms/摊余成本法.html": {
+  "d": "2026-12-29",
+  "h": "7270ffbe59fbb040d27ede40162954015daba6d2"
+ },
+ "web/terms/摊大饼策略.html": {
+  "d": "2026-12-29",
+  "h": "a668320bc6b6e2eecd5ad17ca602f9658ca40105"
+ },
+ "web/terms/摘帽 _ 戴帽.html": {
+  "d": "2026-12-29",
+  "h": "c97e9e9e7df1985239a46b00c13b4e63a59eef9e"
+ },
+ "web/terms/撤单 _ 废单.html": {
+  "d": "2026-12-29",
+  "h": "c278375dabd57415e48222f0f59fec526aaabbd2"
+ },
+ "web/terms/操作风险.html": {
+  "d": "2026-12-29",
+  "h": "06456b7ed25eb5f8e78f7e3697afe8a5d2bb8567"
+ },
+ "web/terms/支付限额 _ 大额转账.html": {
+  "d": "2026-12-29",
+  "h": "7dc3328c249616d37eb81d05a44fbf2f165a0eab"
+ },
+ "web/terms/支撑位 _ 压力位.html": {
+  "d": "2026-12-29",
+  "h": "f56698c88d3d4f5a9377922c1b67645d9a8fb5e4"
+ },
+ "web/terms/收入支出表（现金流表）.html": {
+  "d": "2026-12-29",
+  "h": "5e51b8d1fda37cbfb3f0357d00ee1b8220eae63f"
+ },
+ "web/terms/收入负债比.html": {
+  "d": "2026-12-29",
+  "h": "1a2b63d57a8e635c1564defcdabbe52a8250a114"
+ },
+ "web/terms/收益凭证.html": {
+  "d": "2026-12-29",
+  "h": "355350067c1ec238057dc443f8b0fa02bd4d61c9"
+ },
+ "web/terms/收益率曲线.html": {
+  "d": "2026-12-29",
+  "h": "f706652cc63f3d9cfd58a59afddbc3dcf806ca8c"
+ },
+ "web/terms/收盘集合竞价.html": {
+  "d": "2026-12-29",
+  "h": "c0c85a123575449ddd1ab0f48f92b47113dda4b9"
+ },
+ "web/terms/放量 _ 缩量.html": {
+  "d": "2026-12-29",
+  "h": "e969614e0d2f5671e94f74669d29a94db9c4469b"
+ },
+ "web/terms/放量上涨 _ 缩量下跌.html": {
+  "d": "2026-12-29",
+  "h": "810dbcc2fdc7fdad6151d215eafb8cd407f58c23"
+ },
+ "web/terms/政策利率.html": {
+  "d": "2026-12-29",
+  "h": "95d18c20c83b484447fd7bd6c16aa729bd2ef5bb"
+ },
+ "web/terms/政策底 _ 市场底.html": {
+  "d": "2026-12-29",
+  "h": "b758fe7626896a64a83da24c2d53d712725c7681"
+ },
+ "web/terms/政策底 _ 市场底（双底）.html": {
+  "d": "2026-12-29",
+  "h": "402847b05b18612470579066d5cd974747ca6fc3"
+ },
+ "web/terms/政策性金融工具.html": {
+  "d": "2026-12-29",
+  "h": "42248f10e71300df0454149d1b7783b6f9e71b86"
+ },
+ "web/terms/政策风险.html": {
+  "d": "2026-12-29",
+  "h": "a649c51ed09ab46a3dba56bd58003aee8230f0ee"
+ },
+ "web/terms/教育金保险 _ 婚嫁金保险.html": {
+  "d": "2026-12-29",
+  "h": "8d3d062139244965778971d0530759694ae1d175"
+ },
+ "web/terms/教育金（规划）.html": {
+  "d": "2026-12-29",
+  "h": "fd389285d4911280fdd242a0c7b9a02747be2013"
+ },
+ "web/terms/数字人民币.html": {
+  "d": "2026-12-29",
+  "h": "8e3c68eb05e8d353913b2abe3717e9dac0fa3583"
+ },
+ "web/terms/数字藏品 _ 数交所.html": {
+  "d": "2026-12-29",
+  "h": "8ec64ec343961ffdf2ffdc297f68d1fecad0b63a"
+ },
+ "web/terms/数字货币.html": {
+  "d": "2026-12-29",
+  "h": "d0064de270abb42ad23ae1ccb2eae7ce1a1a7ef5"
+ },
+ "web/terms/数据中心（IDC）.html": {
+  "d": "2026-12-29",
+  "h": "21eb21d3eae5bc8039a58e09c90349ff1b243ada"
+ },
+ "web/terms/数据产权.html": {
+  "d": "2026-12-29",
+  "h": "7b1d943d45630ef00626b2e5025517621be77c59"
+ },
+ "web/terms/断供（及法拍房）.html": {
+  "d": "2026-12-29",
+  "h": "d299aec1234f00f13687e78a20788c65596e977a"
+ },
+ "web/terms/断卡行动.html": {
+  "d": "2026-12-29",
+  "h": "6f7e66f9ee13579bd289748124860448907a3f97"
+ },
+ "web/terms/断舍离消费.html": {
+  "d": "2026-12-29",
+  "h": "815f1a3523bad9f1e368f92f4d5c9a4c841641c0"
+ },
+ "web/terms/新三板.html": {
+  "d": "2026-12-29",
+  "h": "6d14599d2edd2a32ea53bab1fe804d08b17bed8e"
+ },
+ "web/terms/新三板门槛.html": {
+  "d": "2026-12-29",
+  "h": "94152d2e12002f1ffe8081b76d8da9a342fd9a03"
+ },
+ "web/terms/新兴市场风险.html": {
+  "d": "2026-12-29",
+  "h": "ce36d4951e71fc327bfaed3418bd3299c2f72cfd"
+ },
+ "web/terms/新型储能.html": {
+  "d": "2026-12-29",
+  "h": "a4815a49dfa6396b3d54a743d5cf2244d6ff95ca"
+ },
+ "web/terms/新增信贷.html": {
+  "d": "2026-12-29",
+  "h": "466ae9d35427ff2bfc3a657bf4e19f9b93be4267"
+ },
+ "web/terms/新增开户数.html": {
+  "d": "2026-12-29",
+  "h": "3cff38ec99601ecfa98e97badb160a3865edefe7"
+ },
+ "web/terms/新股（IPO _ 打新）.html": {
+  "d": "2026-12-29",
+  "h": "25a324217e428fdd82f2742c70392a144bd4d5e1"
+ },
+ "web/terms/新能源汽车.html": {
+  "d": "2026-12-29",
+  "h": "59bb12dfec496fb2cc39d9d95e64d9749630a307"
+ },
+ "web/terms/新质生产力.html": {
+  "d": "2026-12-29",
+  "h": "d438945e845509b9a67bf2867212e982c82fc763"
+ },
+ "web/terms/旅游险 _ 航延险.html": {
+  "d": "2026-12-29",
+  "h": "b0b02dbfc9033bdb782d360dbf8cda1b6c806c1c"
+ },
+ "web/terms/无感借贷.html": {
+  "d": "2026-12-29",
+  "h": "09ffe0132dcb9b64ceb336f395326b34a417980d"
+ },
+ "web/terms/无风险利率（十年期国债收益率）.html": {
+  "d": "2026-12-29",
+  "h": "56b357d53a5ce48fb75876a85d1fef7c24583272"
+ },
+ "web/terms/日元.html": {
+  "d": "2026-12-29",
+  "h": "8235986887a23d04e0cf4b21af03eb94114da005"
+ },
+ "web/terms/日历效应（春节 _ 年末）.html": {
+  "d": "2026-12-29",
+  "h": "9a70f8f3cdc7f093e2f3af6fb7b30b6eb1cf68ba"
+ },
+ "web/terms/日息 _ 年化真实利率.html": {
+  "d": "2026-12-29",
+  "h": "a8ac936cbf40d64eee961305cd5aa81f41db3141"
+ },
+ "web/terms/日息 _ 月息 _ 年息换算（别被“日息万五”骗了）.html": {
+  "d": "2026-12-29",
+  "h": "7ca0afb4970d19844380763ebaf2a7a2a62d3c72"
+ },
+ "web/terms/日本失去的三十年.html": {
+  "d": "2026-12-29",
+  "h": "ca0b07c0c06d5e149844b27a83c693b1407ad61b"
+ },
+ "web/terms/日经225.html": {
+  "d": "2026-12-29",
+  "h": "3989fca5ee6e2f0cfe981ea36da951066b21a183"
+ },
+ "web/terms/时间偏好 _ 双曲贴现.html": {
+  "d": "2026-12-29",
+  "h": "7304aac202e58ed63d8539c16932832d9faa8dee"
+ },
+ "web/terms/时间换钱.html": {
+  "d": "2026-12-29",
+  "h": "afecd4f8c1505e407911a16202d4442acd8ef4a3"
+ },
+ "web/terms/明斯基时刻.html": {
+  "d": "2026-12-29",
+  "h": "c4bf480bdabcf0d6a5637667ba5cebf3d85d13df"
+ },
+ "web/terms/智商税.html": {
+  "d": "2026-12-29",
+  "h": "f1890f8d7aa495629b955e10c0e80be6da4d0a52"
+ },
+ "web/terms/智能定投 _ 估值定投.html": {
+  "d": "2026-12-29",
+  "h": "a66f517eea0789ff49a91eee7ab9610a23aab6f9"
+ },
+ "web/terms/智能家居.html": {
+  "d": "2026-12-29",
+  "h": "e196c7e034105c8518270b33fcef7fb23e3f70dd"
+ },
+ "web/terms/最低还款额（及其利息陷阱）.html": {
+  "d": "2026-12-29",
+  "h": "d342a7d006746982f75ec18ee1f7594d636d5b37"
+ },
+ "web/terms/最大回撤（跌得最深的一次）.html": {
+  "d": "2026-12-29",
+  "h": "e9f0cadf011f785512d9dbabe81e863972312498"
+ },
+ "web/terms/最小变动价位.html": {
+  "d": "2026-12-29",
+  "h": "9aa768c7641220adeeb85792d8c0040fc1a71675"
+ },
+ "web/terms/月供占收入比.html": {
+  "d": "2026-12-29",
+  "h": "fcfcbdd6f9d277fdf062337758fac46f9ec356f4"
+ },
+ "web/terms/月光族.html": {
+  "d": "2026-12-29",
+  "h": "a279f659038b3506c5c297dc1342fb438b90afee"
+ },
+ "web/terms/有效市场假说.html": {
+  "d": "2026-12-29",
+  "h": "25a541c0d4fdf976e45187b44a54e189cbcc4f50"
+ },
+ "web/terms/服务消费.html": {
+  "d": "2026-12-29",
+  "h": "9ee6ef97af484172b33e2a52f56725033bb057e2"
+ },
+ "web/terms/服务贸易.html": {
+  "d": "2026-12-29",
+  "h": "1b5890b05ba0295aed2737553b9c15fbf6e8db20"
+ },
+ "web/terms/期指升贴水 _ 基差.html": {
+  "d": "2026-12-29",
+  "h": "732e5a1a69613b83d553cfec1851c009364b248f"
+ },
+ "web/terms/期望值.html": {
+  "d": "2026-12-29",
+  "h": "a9bdcd1c5c8a9ea688c45c987e8ba17bb28363da"
+ },
+ "web/terms/期权到期日 _ 行权.html": {
+  "d": "2026-12-29",
+  "h": "ec4d400fad11be77c32e6ddc60011baed2da8a67"
+ },
+ "web/terms/期权卖方风险.html": {
+  "d": "2026-12-29",
+  "h": "471c37cb059d2f1c83c021c81470d724886f695e"
+ },
+ "web/terms/期权定价 _ Black-Scholes.html": {
+  "d": "2026-12-29",
+  "h": "71ad9807dff3fbaaafbaee78deeb31fb51083777"
+ },
+ "web/terms/期权（看涨期权 _ 看跌期权）.html": {
+  "d": "2026-12-29",
+  "h": "1f84a444b8fa0646f85dd1d6ece89855798d6326"
+ },
+ "web/terms/期现套利 _ 跨期套利 _ 蝶式套利.html": {
+  "d": "2026-12-29",
+  "h": "11ceaf8dd3185c0e7fc82f5342b336c7a8ba5838"
+ },
+ "web/terms/期货（股指期货_商品期货）.html": {
+  "d": "2026-12-29",
+  "h": "925d2ba218ecee89dd6be9098ff3e7e5e280a2f5"
+ },
+ "web/terms/期限利差.html": {
+  "d": "2026-12-29",
+  "h": "cd0e79ad1f353811d69ea2e047e5b1f77859e717"
+ },
+ "web/terms/期限错配.html": {
+  "d": "2026-12-29",
+  "h": "b504b57bb84876607021f57fb11d6754e4de3f83"
+ },
+ "web/terms/朱格拉周期.html": {
+  "d": "2026-12-29",
+  "h": "656ff72bde4f9fcb6dce53208645cbc80540f464"
+ },
+ "web/terms/机会成本.html": {
+  "d": "2026-12-29",
+  "h": "6a0e8bf4d7c702791681599b56901158f954df9d"
+ },
+ "web/terms/机构调研.html": {
+  "d": "2026-12-29",
+  "h": "789e05a0fd23544f3a7c69d0118dd183efb60e85"
+ },
+ "web/terms/杀估值 _ 杀业绩 _ 杀逻辑.html": {
+  "d": "2026-12-29",
+  "h": "8a919b18cae771ed791a1809ac1b35d3a6c9bfba"
+ },
+ "web/terms/杀熟（熟人推荐最危险）.html": {
+  "d": "2026-12-29",
+  "h": "b523a667ad9e35fe1c44e811fbd0132e57268c88"
+ },
+ "web/terms/杀猪盘（情感+投资诈骗）.html": {
+  "d": "2026-12-29",
+  "h": "255c2c9a33833cbcb297a26c65e8b7f4b881b20c"
+ },
+ "web/terms/杀鱼盘.html": {
+  "d": "2026-12-29",
+  "h": "a63c15c31e78e2535851f7898451a1fb7cf288c1"
+ },
+ "web/terms/杀鸟盘.html": {
+  "d": "2026-12-29",
+  "h": "fe5659d975c0fee16b19db4b5387852bfab51bb0"
+ },
+ "web/terms/权证（港股常见）.html": {
+  "d": "2026-12-29",
+  "h": "77b5ec1ac4167c54a3a91125a91e4ec7fc982d22"
+ },
+ "web/terms/杠杆ETF.html": {
+  "d": "2026-12-29",
+  "h": "c97a44fd7dd23f9acd351678c6ce6bf27295508e"
+ },
+ "web/terms/杠杆债基.html": {
+  "d": "2026-12-29",
+  "h": "68b65daacf640bd3ddf101e245cdfd18a36ef743"
+ },
+ "web/terms/杠杆风险.html": {
+  "d": "2026-12-29",
+  "h": "855b9d081b1a52de706f579c6c6cdd124726f868"
+ },
+ "web/terms/杠铃策略.html": {
+  "d": "2026-12-29",
+  "h": "c3ab3b66f7ab40d4dffda3cb5a62a64f51c96fe1"
+ },
+ "web/terms/极端风险.html": {
+  "d": "2026-12-29",
+  "h": "4be3a2c8c68322d98f7e046eed2cad553b6192ac"
+ },
+ "web/terms/标普500 _ 纳斯达克 _ 道琼斯.html": {
+  "d": "2026-12-29",
+  "h": "19d4bbbad8ec00b063b81cf9c3118be502af0adf"
+ },
+ "web/terms/校园贷.html": {
+  "d": "2026-12-29",
+  "h": "0f44be79875e4f4796e9932adfe33b40800e6ddb"
+ },
+ "web/terms/样本外测试.html": {
+  "d": "2026-12-29",
+  "h": "2a8d65d131e3c9fbdc5f73f3563e656a77275a68"
+ },
+ "web/terms/核准制.html": {
+  "d": "2026-12-29",
+  "h": "f6c3d455817a75c9a6e099a622ad2eb1ffa3d8f6"
+ },
+ "web/terms/核心CPI.html": {
+  "d": "2026-12-29",
+  "h": "27489217e71e9d26c7df3b15a8ea061909201b82"
+ },
+ "web/terms/核心PCE.html": {
+  "d": "2026-12-29",
+  "h": "858d6ac439d85cb804dab46c708957e7040833d8"
+ },
+ "web/terms/核心一级资本（银行的本钱）.html": {
+  "d": "2026-12-29",
+  "h": "c1b6acf59d69ad74963627ec2bf30413efd411d0"
+ },
+ "web/terms/核心一级资本（银行补血）.html": {
+  "d": "2026-12-29",
+  "h": "1483168b7714f9a3254956fe6163eb558bb8325a"
+ },
+ "web/terms/格雷厄姆指数.html": {
+  "d": "2026-12-29",
+  "h": "f6f08c28404aee27c5f3101ff8823b365cd46e39"
+ },
+ "web/terms/框架效应（换个说法，换个决定）.html": {
+  "d": "2026-12-29",
+  "h": "838a13b60d1953478601d4fe92d8fbea0f73fa48"
+ },
+ "web/terms/棘轮效应（由俭入奢易）.html": {
+  "d": "2026-12-29",
+  "h": "27e8e380aa26aa4458a82b9def2c4e021009a65a"
+ },
+ "web/terms/模型风险.html": {
+  "d": "2026-12-29",
+  "h": "3ad4796bd1da05ae0c84e2490f03852cc0c36bd4"
+ },
+ "web/terms/模拟盘.html": {
+  "d": "2026-12-29",
+  "h": "c7327d61018ccb0d6a4865c9722d2e3706c1599f"
+ },
+ "web/terms/次新股.html": {
+  "d": "2026-12-29",
+  "h": "1b06cc4b5b096ec662fe3257223a659787b16c16"
+ },
+ "web/terms/次级债.html": {
+  "d": "2026-12-29",
+  "h": "9bbda2bcfbac6e6c04ec3eb365c333728fd239bb"
+ },
+ "web/terms/止损（止损线）.html": {
+  "d": "2026-12-29",
+  "h": "4bd3419ac779834e42543d1b9045bc551a566e41"
+ },
+ "web/terms/止盈（止盈线 _ 分批止盈）.html": {
+  "d": "2026-12-29",
+  "h": "67f5c42c3a1455a360cfcc91f27e4ea5cb8e6b53"
+ },
+ "web/terms/母子基金 _ 伞形基金.html": {
+  "d": "2026-12-29",
+  "h": "c56b82d5ba3819d9b10da556d63e5db6fb193ade"
+ },
+ "web/terms/每股净资产.html": {
+  "d": "2026-12-29",
+  "h": "bb47d02075e2690268afc82e25901ed50a399c55"
+ },
+ "web/terms/每股收益（EPS）.html": {
+  "d": "2026-12-29",
+  "h": "7f73d79cd757407061f8483b21fc1c3bcc81476a"
+ },
+ "web/terms/比特币ETF（现货_期货）.html": {
+  "d": "2026-12-29",
+  "h": "2de411225599e9dbc0e461cf6cd3c77722466e23"
+ },
+ "web/terms/比特币（加密货币）.html": {
+  "d": "2026-12-29",
+  "h": "8f5debdf23dda21e9d04d163b49005b50ba8af2e"
+ },
+ "web/terms/毛利率 _ 净利率.html": {
+  "d": "2026-12-29",
+  "h": "0c2d1bacbc99b46fd752b696d126d846803d58ca"
+ },
+ "web/terms/民间投资.html": {
+  "d": "2026-12-29",
+  "h": "b07d9cbdad76113b9f420f2b0a302d042be36b35"
+ },
+ "web/terms/水贝金价.html": {
+  "d": "2026-12-29",
+  "h": "a3ee6eb71480ecf64b8deb554cb07af1ebc4ef97"
+ },
+ "web/terms/永续债.html": {
+  "d": "2026-12-29",
+  "h": "514f07c6c25bf06285c9faabd2d48aed1a8b9e2f"
+ },
+ "web/terms/汇率风险.html": {
+  "d": "2026-12-29",
+  "h": "f9d03a0a46a4e8c52b50f265afa65b0ea0cf4cec"
+ },
+ "web/terms/汇率（人民币升值_贬值）.html": {
+  "d": "2026-12-29",
+  "h": "0617131abdf88fb1708222b627a88834e392c5dc"
+ },
+ "web/terms/汽车出口.html": {
+  "d": "2026-12-29",
+  "h": "bee17a08f53e5b1e7d4a11c2a280dc87579b891c"
+ },
+ "web/terms/汽车召回.html": {
+  "d": "2026-12-29",
+  "h": "0784fcaae3b7f57a2e0d6576e10391d2441f6b33"
+ },
+ "web/terms/沉没成本.html": {
+  "d": "2026-12-29",
+  "h": "7a6c952ad313073c8142cd3d71f0204e3d506db8"
+ },
+ "web/terms/沉没成本谬误.html": {
+  "d": "2026-12-29",
+  "h": "a4f898c871be0f0e6a1361e24c124e8a0a355550"
+ },
+ "web/terms/沪深300.html": {
+  "d": "2026-12-29",
+  "h": "d16a643e8f528f4f49a40977d41b81a26be01c59"
+ },
+ "web/terms/沪深港通.html": {
+  "d": "2026-12-29",
+  "h": "d73f7eeca8176b31f74ef974fec671b06138c209"
+ },
+ "web/terms/沪股通 _ 深股通（北向资金通道）.html": {
+  "d": "2026-12-29",
+  "h": "8a0b5fd70850d63b6c6e852b01d5d32bead7b8da"
+ },
+ "web/terms/油价（原油价格）.html": {
+  "d": "2026-12-29",
+  "h": "8b3547a9d1ad2a58d6371ff4e70feacfa1f64067"
+ },
+ "web/terms/法币.html": {
+  "d": "2026-12-29",
+  "h": "73a72ce3afe82e2420f08d7f29000b9786d16796"
+ },
+ "web/terms/法德国债利差.html": {
+  "d": "2026-12-29",
+  "h": "d4c042811a3eb6b61e149e9ef81f6fc583839a43"
+ },
+ "web/terms/法拍房.html": {
+  "d": "2026-12-29",
+  "h": "133662f48bf27097e46921ec69529da5c73e36e5"
+ },
+ "web/terms/泡沫破裂.html": {
+  "d": "2026-12-29",
+  "h": "43c2a0a9fdd176abd2204391cf64f4362243a653"
+ },
+ "web/terms/波动率.html": {
+  "d": "2026-12-29",
+  "h": "9ea00bbe689d17a8bdccd3b2976eb4d9babc1aaf"
+ },
+ "web/terms/波段操作.html": {
+  "d": "2026-12-29",
+  "h": "50f2e1862e585cb828c3f9ec565bcb52d90e17a5"
+ },
+ "web/terms/注册制.html": {
+  "d": "2026-12-29",
+  "h": "bfe1831310060d8c9e637e51687fe1818a9da718"
+ },
+ "web/terms/注销账户骗局.html": {
+  "d": "2026-12-29",
+  "h": "57990b7c039a2fe52e7639e4f6e9819b11ca73bf"
+ },
+ "web/terms/注销贷款账户骗局.html": {
+  "d": "2026-12-29",
+  "h": "8d8f39c99fc2321e3234bab1cd06a11ef3257910"
+ },
+ "web/terms/洗盘.html": {
+  "d": "2026-12-29",
+  "h": "3b9c5953a2e0eab34182b4c829731b784fac47bd"
+ },
+ "web/terms/洗钱 _ 帮信罪.html": {
+  "d": "2026-12-29",
+  "h": "557453ca916113475eb726b964b5406f08ecf431"
+ },
+ "web/terms/流动性陷阱.html": {
+  "d": "2026-12-29",
+  "h": "ec43424baafc9e731780d2cf42bfc7d468b397a2"
+ },
+ "web/terms/流动性风险.html": {
+  "d": "2026-12-29",
+  "h": "4bf45b99942ad983ead508b9e52a11a1f73374d4"
+ },
+ "web/terms/流动比率 _ 速动比率（短期偿债能力）.html": {
+  "d": "2026-12-29",
+  "h": "dbee9c21507da76d9cda724d1bd1e157d9d6b8eb"
+ },
+ "web/terms/海南自贸港封关.html": {
+  "d": "2026-12-29",
+  "h": "76cdd7a166f7a06569a8594e751cb947174c76da"
+ },
+ "web/terms/海外房产.html": {
+  "d": "2026-12-29",
+  "h": "af3d59d8121bd5bd46c7138bf6d9a9b2ea39adf7"
+ },
+ "web/terms/海外收入申报.html": {
+  "d": "2026-12-29",
+  "h": "9220c2d97034b4b17c83efc9ecc940bb27f4cf3f"
+ },
+ "web/terms/海外配置.html": {
+  "d": "2026-12-29",
+  "h": "d5ba4aca36911c5b527cec0e67e3be5c908aedf7"
+ },
+ "web/terms/消息面 _ 政策面 _ 资金面 _ 情绪面.html": {
+  "d": "2026-12-29",
+  "h": "ba97b003a87d7ad556b081d14d6f08996ca1b593"
+ },
+ "web/terms/消费主义陷阱.html": {
+  "d": "2026-12-29",
+  "h": "61b8659c456a268e48b5cc61b85df966da331d9e"
+ },
+ "web/terms/消费信心指数.html": {
+  "d": "2026-12-29",
+  "h": "c453204b90cf2358fcbc9def730c22c95bb71204"
+ },
+ "web/terms/消费税（征收环节后移）.html": {
+  "d": "2026-12-29",
+  "h": "b9b4b5bac52ac6df6ab7d3d3a1593b3472ef1e8b"
+ },
+ "web/terms/消费金融公司（微粒贷_招联_捷信）.html": {
+  "d": "2026-12-29",
+  "h": "b3e413a4e30af71b9858ca6c2db520bdce8d710b"
+ },
+ "web/terms/涨停敢死队.html": {
+  "d": "2026-12-29",
+  "h": "f359b2fb876f00f7e59c4f545006a5f734d0a82b"
+ },
+ "web/terms/涨停板 _ 跌停板.html": {
+  "d": "2026-12-29",
+  "h": "623bc8dc2c6973c517ba88a37b3c11450235bd14"
+ },
+ "web/terms/涨跌幅限制.html": {
+  "d": "2026-12-29",
+  "h": "4c225a0f18a474429164d27c67cb95c6e30c111d"
+ },
+ "web/terms/液冷.html": {
+  "d": "2026-12-29",
+  "h": "c0c27423cf2c413f05460a199e25117ac4bbfb44"
+ },
+ "web/terms/深V _ 反弹 _ 反转 _ 企稳.html": {
+  "d": "2026-12-29",
+  "h": "a9bd376c6d5fd2113e7ab9ae4ecdaed64f018463"
+ },
+ "web/terms/深证成指.html": {
+  "d": "2026-12-29",
+  "h": "d7f4a835d2adf43d411e3be878ded5f0e2542ae7"
+ },
+ "web/terms/混合基金.html": {
+  "d": "2026-12-29",
+  "h": "fafdb68130da8e206820e480936b4729fb5d8f96"
+ },
+ "web/terms/混币器 _ 暗网风险.html": {
+  "d": "2026-12-29",
+  "h": "4244c5a57087e7162b9c8306d3a7c1a0deefde45"
+ },
+ "web/terms/清欠.html": {
+  "d": "2026-12-29",
+  "h": "94ae11a16014154668eb2152ce584f5c9a3f732a"
+ },
+ "web/terms/港口费（船舶港口费）.html": {
+  "d": "2026-12-29",
+  "h": "5b4ccad0436ebf2961267e35989b536029e72269"
+ },
+ "web/terms/港美股打新.html": {
+  "d": "2026-12-29",
+  "h": "04908d6d05462319212f5ad81bedceb59d149961"
+ },
+ "web/terms/港股通 _ 南向资金.html": {
+  "d": "2026-12-29",
+  "h": "5dc3985a83d4b04079832323ee1250a8d13efc0e"
+ },
+ "web/terms/港股通ETF.html": {
+  "d": "2026-12-29",
+  "h": "23d3cfb5fcb3a7b005fe8563f4c4ebcafa940049"
+ },
+ "web/terms/港股通（人民币柜台）.html": {
+  "d": "2026-12-29",
+  "h": "c44f19d280a53b9806d6ab76bb9a946fdab35181"
+ },
+ "web/terms/游资（热钱 _ 短线资金）.html": {
+  "d": "2026-12-29",
+  "h": "050b35192d19452fdfa7e59bfe6ec1de9ddaa0ab"
+ },
+ "web/terms/溢缴款.html": {
+  "d": "2026-12-29",
+  "h": "4acb3cb65b34a7e8233d6bd73d94215df550073f"
+ },
+ "web/terms/滑点.html": {
+  "d": "2026-12-29",
+  "h": "c4731cd4e99eaccb2bfa78a3e7c9c26d669da7c6"
+ },
+ "web/terms/滞胀.html": {
+  "d": "2026-12-29",
+  "h": "6bb41840291e0191c3dc52cda12c9599fbe69564"
+ },
+ "web/terms/满二唯一 _ 满五唯一.html": {
+  "d": "2026-12-29",
+  "h": "42cbb9b42ca73b39da167eef6fab26cd8ae4a003"
+ },
+ "web/terms/满仓 _ 清仓 _ 半仓.html": {
+  "d": "2026-12-29",
+  "h": "eba1fba982657058e29ac3213dfe06f57dcfb403"
+ },
+ "web/terms/灰度信托.html": {
+  "d": "2026-12-29",
+  "h": "f726e1cb80f8a8b8a95b016aa6f00ef45247d686"
+ },
+ "web/terms/灰犀牛事件.html": {
+  "d": "2026-12-29",
+  "h": "0a58a1ddf13b44542e26314b5aef7fc8e97967e6"
+ },
+ "web/terms/点心债 _ 美元债.html": {
+  "d": "2026-12-29",
+  "h": "955d36ea59e753fcd3ae6b81a47ce41fbca6a8da"
+ },
+ "web/terms/热手谬误.html": {
+  "d": "2026-12-29",
+  "h": "40bb9c06f7ff8431ade3ff508889635098a9dfaf"
+ },
+ "web/terms/熊猫债.html": {
+  "d": "2026-12-29",
+  "h": "0753293cb885d01b9e1db5ec7c7df357c1c9d509"
+ },
+ "web/terms/熔断.html": {
+  "d": "2026-12-29",
+  "h": "8a7433d5eb93c2ef92cbd7d69de35697ea03c087"
+ },
+ "web/terms/燃油附加费.html": {
+  "d": "2026-12-29",
+  "h": "4ac64d29e8b930b5df693164ba3be3f066023f01"
+ },
+ "web/terms/爆仓 _ 穿仓.html": {
+  "d": "2026-12-29",
+  "h": "1dad43b49e71da62a0dfda55f05869bc319addc3"
+ },
+ "web/terms/牛市 _ 熊市 _ 震荡市.html": {
+  "d": "2026-12-29",
+  "h": "26c854cb647264707c7d3bc4cac964b16fdaefb6"
+ },
+ "web/terms/物业费 _ 维修基金.html": {
+  "d": "2026-12-29",
+  "h": "3547cdd3a10d9b98af102d142e5fb616a67bd6c9"
+ },
+ "web/terms/物流景气指数.html": {
+  "d": "2026-12-29",
+  "h": "fffbb65b3b54daea64d3f08d6a1a412d53da97b2"
+ },
+ "web/terms/物理AI.html": {
+  "d": "2026-12-29",
+  "h": "24728a4cef591a8e2b648fade34b9f66d298a421"
+ },
+ "web/terms/特别国债.html": {
+  "d": "2026-12-29",
+  "h": "819ac7c8de791a9e881ff78137911c665cc0477a"
+ },
+ "web/terms/特别提款权SDR.html": {
+  "d": "2026-12-29",
+  "h": "2da42d340762e0cc69c8e768bebc0b6afa59b21a"
+ },
+ "web/terms/犹豫期 _ 宽限期.html": {
+  "d": "2026-12-29",
+  "h": "1c98d9c69740118612cd04180d74dc88c9d57aee"
+ },
+ "web/terms/狄德罗效应 _ 鸟笼效应.html": {
+  "d": "2026-12-29",
+  "h": "c6fe8c680f8762133a16f150684df69e5acac2c9"
+ },
+ "web/terms/猪周期.html": {
+  "d": "2026-12-29",
+  "h": "9e419467571c15233572cc98e594b2e9778b31c8"
+ },
+ "web/terms/现房销售.html": {
+  "d": "2026-12-29",
+  "h": "33bb2091e385fecae59e128adadfa6394ab9994c"
+ },
+ "web/terms/现状偏差.html": {
+  "d": "2026-12-29",
+  "h": "7b799f790fa1d2d5928296ac958738cac680ce1c"
+ },
+ "web/terms/现金为王.html": {
+  "d": "2026-12-29",
+  "h": "ba3107758522579e8677a629e78c0ff3ee26aa94"
+ },
+ "web/terms/现金价值（退保能拿回多少）.html": {
+  "d": "2026-12-29",
+  "h": "1c79aabee5f64422a69f70fc604191db9d43d5e1"
+ },
+ "web/terms/现金分期.html": {
+  "d": "2026-12-29",
+  "h": "a111a64cd034b057f8144d23f1658867a6e816e8"
+ },
+ "web/terms/现金流.html": {
+  "d": "2026-12-29",
+  "h": "7c616a28a4596dfacd7d32ae32a9c06092b0f00c"
+ },
+ "web/terms/理财金字塔.html": {
+  "d": "2026-12-29",
+  "h": "b935204d36e062217bd80cb35b18e075f8356923"
+ },
+ "web/terms/理赔时效.html": {
+  "d": "2026-12-29",
+  "h": "5ec842edc36d1df8aec1b558d44d14d7ca1adc63"
+ },
+ "web/terms/理赔流程.html": {
+  "d": "2026-12-29",
+  "h": "061d2548a27086f9593fe0ed29d77da599771767"
+ },
+ "web/terms/生前契约.html": {
+  "d": "2026-12-29",
+  "h": "ca7e2c07d1ce8f88320a5d73a08cdf2030683cf1"
+ },
+ "web/terms/生猪期货.html": {
+  "d": "2026-12-29",
+  "h": "66529f52b0daaff6999480e05fd7b743c9b8e321"
+ },
+ "web/terms/生育津贴.html": {
+  "d": "2026-12-29",
+  "h": "d350ccdf81e054f6ce126c859807990fe150ba5a"
+ },
+ "web/terms/用电量 _ 铁路货运量（克强指数三大件）.html": {
+  "d": "2026-12-29",
+  "h": "13cea1ed5db4c0b22a669a809f7b415ca4fff527"
+ },
+ "web/terms/申购 _ 认购.html": {
+  "d": "2026-12-29",
+  "h": "5540e6857cbd068057a806be159a5826c4033a43"
+ },
+ "web/terms/电信诈骗.html": {
+  "d": "2026-12-29",
+  "h": "d876621db1b70ac848f1bb6bc9e84c68ac83f4f4"
+ },
+ "web/terms/电子信息制造业.html": {
+  "d": "2026-12-29",
+  "h": "92ca4a0fa157c566af084cab8b823ddbd70fe8c1"
+ },
+ "web/terms/电子支付.html": {
+  "d": "2026-12-29",
+  "h": "c6a1c7e61986bcd21e6aafbbabf75a9155aa77f7"
+ },
+ "web/terms/白户 _ 花户.html": {
+  "d": "2026-12-29",
+  "h": "7d28e2bca87560527c5a9be932b2d416fad69131"
+ },
+ "web/terms/白皮书.html": {
+  "d": "2026-12-29",
+  "h": "3db0c5ee8e97420f0533041815464c4e0c1e1cbe"
+ },
+ "web/terms/白银 _ 铂金 _ 钯金.html": {
+  "d": "2026-12-29",
+  "h": "65a7fe06c1cc1b96156b4a17bce094687a75e030"
+ },
+ "web/terms/百万医疗险.html": {
+  "d": "2026-12-29",
+  "h": "7327140d6828a25bfcaa1d540a6018648cd30772"
+ },
+ "web/terms/监管沙盒.html": {
+  "d": "2026-12-29",
+  "h": "67f42aa3fc74174ef3eddd85711e25f5b5403a5c"
+ },
+ "web/terms/盘口 _ 五档.html": {
+  "d": "2026-12-29",
+  "h": "921122ec61fed3cd367f1c0ce4851b767644e656"
+ },
+ "web/terms/盘后定价交易.html": {
+  "d": "2026-12-29",
+  "h": "4998df83f73d2b6c8adc25358a99221ebb56f368"
+ },
+ "web/terms/盘后总结.html": {
+  "d": "2026-12-29",
+  "h": "ad94e6c87a68adddadc4159a53b6b722d8a8301e"
+ },
+ "web/terms/目标日期 _ 目标风险.html": {
+  "d": "2026-12-29",
+  "h": "59831ddde9be5f63110f26ced84d6e77f22fcd66"
+ },
+ "web/terms/直接融资.html": {
+  "d": "2026-12-29",
+  "h": "9123fea6641eda5a3ec39cc5565f970ad2ffd7f8"
+ },
+ "web/terms/相关性系数（资产同涨同跌还是跷跷板）.html": {
+  "d": "2026-12-29",
+  "h": "42f829eaa11d7f8f4ba8f8166a1b8079fbc4a822"
+ },
+ "web/terms/短融 _ 超短融.html": {
+  "d": "2026-12-29",
+  "h": "f956fb94a035151f3384f995de0c972886518b4e"
+ },
+ "web/terms/矿工费.html": {
+  "d": "2026-12-29",
+  "h": "49f7b437aadabbf3d392a1373df15e35feecdf77"
+ },
+ "web/terms/矿难 _ 显卡价格.html": {
+  "d": "2026-12-29",
+  "h": "290548b2ac72c1f387423516f0c13bac2b0260ed"
+ },
+ "web/terms/砍头息.html": {
+  "d": "2026-12-29",
+  "h": "e24450253510ec999682e38ea0af2f6d3fcf27fb"
+ },
+ "web/terms/破净.html": {
+  "d": "2026-12-29",
+  "h": "7e393323c3be348f7433676297967a7a149051b1"
+ },
+ "web/terms/破净率.html": {
+  "d": "2026-12-29",
+  "h": "34d06e4220b2aa1546927ea60b09eb0688fcd742"
+ },
+ "web/terms/破发.html": {
+  "d": "2026-12-29",
+  "h": "c62b1ef25399c53531b627ae1ac4b741c351670b"
+ },
+ "web/terms/砸盘.html": {
+  "d": "2026-12-29",
+  "h": "d6075e654568b98f4781791ebfa99298b7cb71d4"
+ },
+ "web/terms/硅光芯片.html": {
+  "d": "2026-12-26",
+  "h": "148bd52ddb0fdc0da04666488230b614aad6cc26"
+ },
+ "web/terms/硬查询.html": {
+  "d": "2026-12-29",
+  "h": "f6bc1e1f293e4535d18480595aa54fde1c508cc3"
+ },
+ "web/terms/确认偏误（只看自己想看的）.html": {
+  "d": "2026-12-29",
+  "h": "ffbf7fe4d36042eab7627fa76ab8f687a755fb0a"
+ },
+ "web/terms/碳排放权.html": {
+  "d": "2026-12-29",
+  "h": "ec8f48ecbf6c6c45fc2614d5d1cf6f472c0a141b"
+ },
+ "web/terms/碳边境调节机制.html": {
+  "d": "2026-12-29",
+  "h": "ac5a45349ebad804acc56c631d3d13cb76aa3498"
+ },
+ "web/terms/社保 vs 商保.html": {
+  "d": "2026-12-29",
+  "h": "33aa2a0b79a07b7ac59f8ab75222cb1889414ff9"
+ },
+ "web/terms/社保养老金（现收现付制）.html": {
+  "d": "2026-12-29",
+  "h": "23f8c80cd3bd8279d46ced28147f7047522391d9"
+ },
+ "web/terms/社保卡 _ 医保码.html": {
+  "d": "2026-12-29",
+  "h": "59f3d83e80a49a63814c9e313d75d5658c8c50b7"
+ },
+ "web/terms/社保基金投资管理办法.html": {
+  "d": "2026-12-29",
+  "h": "dbed40879747b1a732af46ed2c132c8dc5b64282"
+ },
+ "web/terms/社保并轨.html": {
+  "d": "2026-12-29",
+  "h": "8ccd36a3e18d49e37fab3093b1625c7d208b34be"
+ },
+ "web/terms/社保断缴影响（买房_摇号）.html": {
+  "d": "2026-12-29",
+  "h": "a6280cd8a5bc4bdf46ac091c64c7d8275d7b5630"
+ },
+ "web/terms/社保缴费基数 _ 缴费比例.html": {
+  "d": "2026-12-29",
+  "h": "be2eb1122ac7f637f7a0c851d10555a2ff6b8744"
+ },
+ "web/terms/社保转移.html": {
+  "d": "2026-12-29",
+  "h": "229c183de28a60323cde02510f6e2d51bf1d5c7c"
+ },
+ "web/terms/社融（社会融资规模）.html": {
+  "d": "2026-12-29",
+  "h": "be8e0bb6a93b46d4936167c88a78c1210e022f6c"
+ },
+ "web/terms/社零（社会消费品零售总额）.html": {
+  "d": "2026-12-29",
+  "h": "f38e7f3dc03b7edbc5da1860c6b5f2490aadc947"
+ },
+ "web/terms/票息.html": {
+  "d": "2026-12-29",
+  "h": "31787bd3de6ee240e05bd4913343cd2ee5cbe9d5"
+ },
+ "web/terms/禀赋效应（我的东西更值钱）.html": {
+  "d": "2026-12-29",
+  "h": "fd08c0b019f5ce76076e3e3ced30f4d731c96aad"
+ },
+ "web/terms/离岸人民币 _ 在岸人民币.html": {
+  "d": "2026-12-29",
+  "h": "943b5150005be90f14657e429a43131a670b38da"
+ },
+ "web/terms/离岸央票.html": {
+  "d": "2026-12-29",
+  "h": "3fd199d3fca9b5f6366f5dce19d169b96106fb52"
+ },
+ "web/terms/离岸金融.html": {
+  "d": "2026-12-29",
+  "h": "23f54e52cd073b5a4e5c7e95f0b6db75464e16d9"
+ },
+ "web/terms/私募股权基金（PE_VC，高风险高门槛）.html": {
+  "d": "2026-12-29",
+  "h": "419af565312640e791bc8414a9743f8b9bc7c84e"
+ },
+ "web/terms/私钥 _ 助记词.html": {
+  "d": "2026-12-29",
+  "h": "fa5ac571b7c76585efc8cad4a35891d9ce79993d"
+ },
+ "web/terms/科创50.html": {
+  "d": "2026-12-29",
+  "h": "aea91382256e04ba9b79ad3cae95a0a1926ed3d8"
+ },
+ "web/terms/科创门槛（50万_2年）.html": {
+  "d": "2026-12-29",
+  "h": "328fd9c36b547350ccb27024924c63203355093d"
+ },
+ "web/terms/移仓换月.html": {
+  "d": "2026-12-29",
+  "h": "6b68612a2f85ebb0193e5b12a301e98c5605eccb"
+ },
+ "web/terms/稀土永磁.html": {
+  "d": "2026-12-29",
+  "h": "5b30c8dfe132ba9f3fa7f293c9ca6152e768896d"
+ },
+ "web/terms/稀缺效应.html": {
+  "d": "2026-12-29",
+  "h": "8e08c3420f8499d9ff39cc8b6401c8207b579bc7"
+ },
+ "web/terms/税延养老.html": {
+  "d": "2026-12-29",
+  "h": "4e17ae6fa40aea8edcf222d1c1b794ef9e5143ef"
+ },
+ "web/terms/税收政策.html": {
+  "d": "2026-12-29",
+  "h": "c8f6a9f94d1b2bf0cd6801c21627343aec7076bf"
+ },
+ "web/terms/稳定币（USDT_USDC）.html": {
+  "d": "2026-12-29",
+  "h": "f6ca68608e7784dcec133e96a77e977b6ecec46f"
+ },
+ "web/terms/空仓.html": {
+  "d": "2026-12-29",
+  "h": "64ea29d433f41dbf171c4de821c7fe3a91fa0c03"
+ },
+ "web/terms/空投.html": {
+  "d": "2026-12-29",
+  "h": "9489dc9840e48f883012e5c2e91b21a0698ef6cd"
+ },
+ "web/terms/立减金.html": {
+  "d": "2026-12-29",
+  "h": "f3e442ead0f9bb7f71e5fa5a3c0c397b02b52c1c"
+ },
+ "web/terms/站岗.html": {
+  "d": "2026-12-29",
+  "h": "6458b2de856918393846558424f3c5c28348d29d"
+ },
+ "web/terms/第三方支付（微信支付 _ 支付宝）.html": {
+  "d": "2026-12-29",
+  "h": "52ab0230a2152a5ac5cce6f16aebcfe07ddd5a60"
+ },
+ "web/terms/第三方销售平台.html": {
+  "d": "2026-12-29",
+  "h": "4d1809114f86ff7741a8f676e067914da0be5630"
+ },
+ "web/terms/等待期 _ 观察期.html": {
+  "d": "2026-12-29",
+  "h": "7cd00bc2c8e0e1d8e6a96c51fc9acc0541e0a283"
+ },
+ "web/terms/等额本息 vs 等额本金.html": {
+  "d": "2026-12-29",
+  "h": "61bcd855b8dc6cde5b33d152463cb4e64ab62d3a"
+ },
+ "web/terms/等额本金 vs 等额本息（提前还贷选哪个）.html": {
+  "d": "2026-12-29",
+  "h": "e5dfd66eca516def7e1e9590ba5af0634adb5db2"
+ },
+ "web/terms/策略指数 _ Smart Beta.html": {
+  "d": "2026-12-29",
+  "h": "b12de08b3f32ca8628af77eec292c9da5d4f7aa8"
+ },
+ "web/terms/筹码分布.html": {
+  "d": "2026-12-29",
+  "h": "3ba7accdabfc7e05b4bf74c8990a61cf2106d40a"
+ },
+ "web/terms/算力网.html": {
+  "d": "2026-12-29",
+  "h": "902cd75babceabda28fd4ed5fe4e4bb22cd4dd70"
+ },
+ "web/terms/算力贷.html": {
+  "d": "2026-12-29",
+  "h": "49d4bc27b8a2e353c33bc5a7518550b43c1a31fb"
+ },
+ "web/terms/管理层质量.html": {
+  "d": "2026-12-29",
+  "h": "bb2e0f6af4e978fb65bf1fa48872e152bb98700f"
+ },
+ "web/terms/箱体 _ 通道.html": {
+  "d": "2026-12-29",
+  "h": "99f3821733a96bf36e492196665339609631c7de"
+ },
+ "web/terms/类平准基金.html": {
+  "d": "2026-12-29",
+  "h": "a5a7a9f790615f53fa146f5d17bae5e2293b43a1"
+ },
+ "web/terms/粮价（全球食品价格）.html": {
+  "d": "2026-12-29",
+  "h": "281dd6945bda4b9ddc14cb85a96e1fb36e5433ca"
+ },
+ "web/terms/索提诺比率.html": {
+  "d": "2026-12-29",
+  "h": "3c1eb52cbc2e08e7322420ea9422a69bd9404bf3"
+ },
+ "web/terms/累进税率 _ 速算扣除数.html": {
+  "d": "2026-12-29",
+  "h": "762961e205ea5d25d7b717ff1e886bae90b40ecc"
+ },
+ "web/terms/红利低波.html": {
+  "d": "2026-12-29",
+  "h": "8f8e51866c9caf1952046abe2687bd9f98f6682d"
+ },
+ "web/terms/红利指数基金.html": {
+  "d": "2026-12-29",
+  "h": "32c61557574562de39ead5aab9bc3904f241ca5f"
+ },
+ "web/terms/红十月行情.html": {
+  "d": "2026-12-29",
+  "h": "237d38a4ec68f4dfa87bc6bb2dcfb0e7386a0465"
+ },
+ "web/terms/红头文件骗局.html": {
+  "d": "2026-12-29",
+  "h": "9c5042f996fcc93e89a578ea8e2d25e827e1913c"
+ },
+ "web/terms/红筹股.html": {
+  "d": "2026-12-29",
+  "h": "9c5be9dc65f6950532d9044bf02ae97a0211502c"
+ },
+ "web/terms/纪念币 _ 收藏品.html": {
+  "d": "2026-12-29",
+  "h": "c3b36dc465a0e93ee670149ff0dba21e84d9f73f"
+ },
+ "web/terms/纸黄金.html": {
+  "d": "2026-12-29",
+  "h": "f1da894ddf01947dba731906824e541ccee92535"
+ },
+ "web/terms/终点利率.html": {
+  "d": "2026-12-29",
+  "h": "0b10afe3448b5acfe1b2aa0f50a3cde98490c96e"
+ },
+ "web/terms/经常项目 _ 资本项目.html": {
+  "d": "2026-12-29",
+  "h": "b1b48f18cbf737de028859f65d2cce7caced8930"
+ },
+ "web/terms/经常项目外汇管理.html": {
+  "d": "2026-12-29",
+  "h": "9271641274c8e2716811a022a4a6f8bb3e57ee21"
+ },
+ "web/terms/经济三季报.html": {
+  "d": "2026-12-29",
+  "h": "ef2435f03e9ac1cd33c91e701d05a66efe38601d"
+ },
+ "web/terms/经济周期（复苏 _ 繁荣 _ 衰退 _ 萧条）.html": {
+  "d": "2026-12-29",
+  "h": "2fcea243a7778f67f4b6cbe261e768ab6ab63008"
+ },
+ "web/terms/经济韧性.html": {
+  "d": "2026-12-29",
+  "h": "11376ffb9e04b5fb0cc1c84ddaa7eab60e96d052"
+ },
+ "web/terms/经营所得.html": {
+  "d": "2026-12-29",
+  "h": "8121241264dc206d36f5a4e7eb8fbb99a421e03c"
+ },
+ "web/terms/经营现金流（比净利润更真实）.html": {
+  "d": "2026-12-29",
+  "h": "884e6d24eaa1ef8b0dd19e473c31df2f6b4b63b0"
+ },
+ "web/terms/经营贷 _ 消费贷（及违规挪用风险）.html": {
+  "d": "2026-12-29",
+  "h": "ec95b0b162fcaad38df9b685f753401199956324"
+ },
+ "web/terms/经营风险.html": {
+  "d": "2026-12-29",
+  "h": "dcaf84ad3f0579004fd54d104b7b04d8edaf6ef0"
+ },
+ "web/terms/结构化产品.html": {
+  "d": "2026-12-29",
+  "h": "d6f5dd6f0bccdadc739e5c3db6bfc8675c657b27"
+ },
+ "web/terms/结构性存款.html": {
+  "d": "2026-12-29",
+  "h": "0a3fc94ea948b80a85d8404e4d8c6eb52919b683"
+ },
+ "web/terms/结构性行情.html": {
+  "d": "2026-12-29",
+  "h": "9337df835f3b03bc999c666d82b48e5fb8d420e7"
+ },
+ "web/terms/结算风险.html": {
+  "d": "2026-12-29",
+  "h": "3c90a27f70789eee88b5272f0c0a67fa29448904"
+ },
+ "web/terms/综合所得.html": {
+  "d": "2026-12-29",
+  "h": "7dd4a240ec4d978d08b9f2995fd026cb1266ded9"
+ },
+ "web/terms/绿鞋机制.html": {
+  "d": "2026-12-29",
+  "h": "fe2b984b23219d399e6bb5b3a26b016cbc7bb776"
+ },
+ "web/terms/缩表（美联储缩表）.html": {
+  "d": "2026-12-29",
+  "h": "747dccf19ef8eba9ebbea3eb880f777a71f673ce"
+ },
+ "web/terms/网格交易.html": {
+  "d": "2026-12-29",
+  "h": "d0ba54353c7ea7a01333981f9ff5d9b2f8af8ecb"
+ },
+ "web/terms/网签 _ 过户.html": {
+  "d": "2026-12-29",
+  "h": "57efbb5af560a7f826493260567f3f6689607e34"
+ },
+ "web/terms/羊群效应（跟风）.html": {
+  "d": "2026-12-29",
+  "h": "5f19a112374d06bca113d83ecc7b421444d631f7"
+ },
+ "web/terms/美债收益率.html": {
+  "d": "2026-12-29",
+  "h": "56f706ac16982b45082cf72d7cb5d06b136d20b1"
+ },
+ "web/terms/美元指数.html": {
+  "d": "2026-12-29",
+  "h": "039405f3f00a7e3e493d3450bfbd84f41d9e66c6"
+ },
+ "web/terms/美元霸权 _ 去美元化.html": {
+  "d": "2026-12-29",
+  "h": "f0228bd2989174d75404d44c6889c4b80a101aab"
+ },
+ "web/terms/美国CPI.html": {
+  "d": "2026-12-29",
+  "h": "e4189fdb1259b80de456d95f1bb06a1020344ad6"
+ },
+ "web/terms/美林时钟.html": {
+  "d": "2026-12-29",
+  "h": "2d5ac9c3fa06cb154fcd09e1b3c7dbfefa97759e"
+ },
+ "web/terms/美联储会议纪要（FOMC Minutes）.html": {
+  "d": "2026-12-29",
+  "h": "70c88a864db4176e64768d922ddab1807c028c15"
+ },
+ "web/terms/美联储利率决议.html": {
+  "d": "2026-12-29",
+  "h": "beb07e857f3deff97f62ba240f8ec88c941ef33b"
+ },
+ "web/terms/美联储点阵图.html": {
+  "d": "2026-12-29",
+  "h": "70ff0f1f9fa17e49a696f450c0ebd755b09819ba"
+ },
+ "web/terms/美股交易时间.html": {
+  "d": "2026-12-29",
+  "h": "860793ebfa7f55bb4fda0b0ef0d34344c7a4f7f0"
+ },
+ "web/terms/美股夜盘交易.html": {
+  "d": "2026-12-29",
+  "h": "d34c047e3eae5ac19fb0c366ac94f9263967a673"
+ },
+ "web/terms/老三板.html": {
+  "d": "2026-12-29",
+  "h": "91cd2afad3981fce07dea060722f6f21961d2446"
+ },
+ "web/terms/老年理财陷阱.html": {
+  "d": "2026-12-29",
+  "h": "80428d839f0276034a2a8f44bdfb08c208b76a28"
+ },
+ "web/terms/老破小 _ 次新房 _ 笋盘.html": {
+  "d": "2026-12-29",
+  "h": "640e65515bbf2016e839c82916d1af9429e2f4a8"
+ },
+ "web/terms/老鼠仓.html": {
+  "d": "2026-12-29",
+  "h": "bfe0b319af744cbc45a901cfe2dbe2f1a91a3668"
+ },
+ "web/terms/耐心资本.html": {
+  "d": "2026-12-29",
+  "h": "4ba9105dda0a89d241e74ead7b60f2c39ea7c210"
+ },
+ "web/terms/股东减持.html": {
+  "d": "2026-12-29",
+  "h": "799dea5c7a3cb51a675c1bdfcce4c38be05a8a7b"
+ },
+ "web/terms/股债平衡.html": {
+  "d": "2026-12-29",
+  "h": "c02095eb8df31c9228cb5332c347a0c973f80463"
+ },
+ "web/terms/股债性价比（ERP）.html": {
+  "d": "2026-12-29",
+  "h": "1d0a90a809691ef7e3295bc7d6071802d96cfed0"
+ },
+ "web/terms/股债恒定比例指数基金.html": {
+  "d": "2026-12-29",
+  "h": "08674deddc57e4a7246e4d837322d78fb9c7c654"
+ },
+ "web/terms/股债跷跷板.html": {
+  "d": "2026-12-29",
+  "h": "54a33a149f4af1d88154573719c79ee62f4f3d0a"
+ },
+ "web/terms/股息率.html": {
+  "d": "2026-12-29",
+  "h": "3bdf9ff5ecf54a2e4230c6305942802073a9d97c"
+ },
+ "web/terms/股息率策略.html": {
+  "d": "2026-12-29",
+  "h": "381f1b8ec25b647bb0269746fa338d97d7657d7d"
+ },
+ "web/terms/股息红利税.html": {
+  "d": "2026-12-29",
+  "h": "3effe4139f4f2ea2bf41b1397bfdb99d1d4f4f29"
+ },
+ "web/terms/股指交割日.html": {
+  "d": "2026-12-29",
+  "h": "fe47a16580ddb8db9ab4566daed1bba46cb3f299"
+ },
+ "web/terms/股本 _ 流通盘（流通市值）.html": {
+  "d": "2026-12-29",
+  "h": "203991d5a28bc924545dfdb674148c361bd4d58a"
+ },
+ "web/terms/股权结构.html": {
+  "d": "2026-12-29",
+  "h": "86c74e54596b189f8d9549add17b45eef7af6e01"
+ },
+ "web/terms/股权质押.html": {
+  "d": "2026-12-29",
+  "h": "ad9f4542758798311487388e90aafebe6cc39b9a"
+ },
+ "web/terms/股票代码 _ 板块.html": {
+  "d": "2026-12-29",
+  "h": "02c12eeb938b8f458416c9278cefc9e2c8112094"
+ },
+ "web/terms/股票回购增持再贷款.html": {
+  "d": "2026-12-29",
+  "h": "dd2519db7badf5021c75dc0fcb82da7f7a89ef9a"
+ },
+ "web/terms/股票基金.html": {
+  "d": "2026-12-29",
+  "h": "f579c972ab52cb417626dce8bba86101be694efc"
+ },
+ "web/terms/股票（普通股 _ 优先股）.html": {
+  "d": "2026-12-29",
+  "h": "9a6ebaec9eaf0b2a1e93f977ada234d2c62e68bb"
+ },
+ "web/terms/育儿成本.html": {
+  "d": "2026-12-29",
+  "h": "8a09e182e736c1736b8bf503a32afb2c9d36d1fa"
+ },
+ "web/terms/胜率 _ 赔率.html": {
+  "d": "2026-12-29",
+  "h": "ebba1bed93a364e6849a5a30c34f773db2e42873"
+ },
+ "web/terms/胜率 vs 赔率.html": {
+  "d": "2026-12-29",
+  "h": "10ffd459d4f23105132e5f0ef03f17b76961cdd5"
+ },
+ "web/terms/能力圈（只投你懂的东西）.html": {
+  "d": "2026-12-29",
+  "h": "2c1bdad249dd5945d863352c8420c0edb759ba81"
+ },
+ "web/terms/自动续费陷阱.html": {
+  "d": "2026-12-29",
+  "h": "10a2a4b9d03bd3348dcfb4b343dbc36e575e7465"
+ },
+ "web/terms/自由现金流.html": {
+  "d": "2026-12-29",
+  "h": "9a90ddac9af4d1d8253ab7f1aa18413e5283c8e7"
+ },
+ "web/terms/花呗 _ 借呗 _ 白条.html": {
+  "d": "2026-12-29",
+  "h": "040477b9d5e96fc3f52965823b844ac0b7ba446e"
+ },
+ "web/terms/英伟达（AI芯片巨头）.html": {
+  "d": "2026-12-29",
+  "h": "730887be7acd0087b953509e4d9871b63ed60717"
+ },
+ "web/terms/茅指数 _ 宁组合.html": {
+  "d": "2026-12-29",
+  "h": "e31c14c11329bd843d83dfcbfcf9c05fac93a359"
+ },
+ "web/terms/荐股群 _ 喊单带单.html": {
+  "d": "2026-12-29",
+  "h": "0ed2c2cde2973e82944fe23413f53d5c33fd0a6e"
+ },
+ "web/terms/营收（营业收入）.html": {
+  "d": "2026-12-29",
+  "h": "8567c144eb70296985bd4d1ad3bba4560f52f91b"
+ },
+ "web/terms/蒙特卡洛模拟.html": {
+  "d": "2026-12-29",
+  "h": "0cece703553900179133fb05142c2edd101dd0a2"
+ },
+ "web/terms/蓝筹股 _ 白马股.html": {
+  "d": "2026-12-29",
+  "h": "a3a9aebb3bc3dccc5d9b3681294a382be4c6bcab"
+ },
+ "web/terms/虚拟币合约诈骗.html": {
+  "d": "2026-12-29",
+  "h": "2307e9b8b13b1306317d97c87e15d841349b0de0"
+ },
+ "web/terms/虚拟电厂.html": {
+  "d": "2026-12-29",
+  "h": "4b000e05bf8f7d3bccb406c367f5feac957727f5"
+ },
+ "web/terms/虚拟盘.html": {
+  "d": "2026-12-29",
+  "h": "26ac43370dba6b45947ec9cafba6a0d28ce88f3b"
+ },
+ "web/terms/融资 _ 融券（加杠杆和做空）.html": {
+  "d": "2026-12-29",
+  "h": "12dfe134307415340df8932c0d96b3390e2675b7"
+ },
+ "web/terms/融资余额 _ 融券余量（市场情绪温度计）.html": {
+  "d": "2026-12-29",
+  "h": "d9f26907996a424ba3bf26449fdaecd63e885a4f"
+ },
+ "web/terms/融资保证金比例.html": {
+  "d": "2026-12-29",
+  "h": "8162fee883b95cf48924f9170daf65ddd1222db0"
+ },
+ "web/terms/螺纹钢 _ 铁矿石.html": {
+  "d": "2026-12-29",
+  "h": "b2d4b0ff630483803c3e9d3660c9a3f0ebcb4fcd"
+ },
+ "web/terms/行业板块 _ 概念板块.html": {
+  "d": "2026-12-29",
+  "h": "536be8ee0c3bc4269c811e23794dacc55bc5a49b"
+ },
+ "web/terms/补偿性消费.html": {
+  "d": "2026-12-29",
+  "h": "4cec31ee32c95f20cf983a71112ca864cb91a59b"
+ },
+ "web/terms/补充公积金.html": {
+  "d": "2026-12-29",
+  "h": "8891a3ee8c133a09e25b973806d8b93a645e672f"
+ },
+ "web/terms/补充医疗保险.html": {
+  "d": "2026-12-29",
+  "h": "7640890b4153126d2b42fedde06e3da8a069ab2d"
+ },
+ "web/terms/补涨.html": {
+  "d": "2026-12-29",
+  "h": "ea1e9c3cee1380a1be74c396450fa63a46c548d6"
+ },
+ "web/terms/被动投资.html": {
+  "d": "2026-12-29",
+  "h": "fe58b21c008b41e1075d9e77862919d2907b0ce0"
+ },
+ "web/terms/被动指数基金.html": {
+  "d": "2026-12-29",
+  "h": "1e816d47331ed36791a2736cca84e861e374db87"
+ },
+ "web/terms/被动收入（睡后收入）.html": {
+  "d": "2026-12-29",
+  "h": "18cad94fb8b627f53e60ebd838dbf37f357cd1e5"
+ },
+ "web/terms/被套（套牢）.html": {
+  "d": "2026-12-29",
+  "h": "2062763a30c551a66cc71df4c1c42fc415dea0c3"
+ },
+ "web/terms/裸贷.html": {
+  "d": "2026-12-29",
+  "h": "8ac42af441b70ce54f35da787488018f40dd42cd"
+ },
+ "web/terms/要约收购.html": {
+  "d": "2026-12-29",
+  "h": "689e24ac9d84a1485cc6125000d59cbea9ece73b"
+ },
+ "web/terms/规模以上工业企业利润.html": {
+  "d": "2026-12-28",
+  "h": "643626faaa48c9e05cad6ca861ccfa77bcd9e56c"
+ },
+ "web/terms/规模效应 _ 网络效应 _ 转换成本.html": {
+  "d": "2026-12-29",
+  "h": "8e9282f474b222cad07351fed798e0df48e31c01"
+ },
+ "web/terms/规模魔咒.html": {
+  "d": "2026-12-29",
+  "h": "526b201aed831395f033ba443bf54148d2d5ebd0"
+ },
+ "web/terms/视同缴费年限.html": {
+  "d": "2026-12-29",
+  "h": "84296723ad840bc45169f522f6f8fab318cbf7a4"
+ },
+ "web/terms/解禁.html": {
+  "d": "2026-12-29",
+  "h": "67b68c8edc4263eb3b92bc0074eb6cff932208ec"
+ },
+ "web/terms/记账.html": {
+  "d": "2026-12-29",
+  "h": "d5f80583b985e5849723a8d36e34d214bb2ddffb"
+ },
+ "web/terms/证券交易印花税.html": {
+  "d": "2026-12-29",
+  "h": "891f19fb54796c418b9f8ca53a1c39adc7ed9edc"
+ },
+ "web/terms/证券私募（阳光私募）.html": {
+  "d": "2026-12-29",
+  "h": "0a72e6bd781b8b35edc13015101fde1a0f15d81f"
+ },
+ "web/terms/词元.html": {
+  "d": "2026-12-29",
+  "h": "6bb258e45890ec63f3c7fba1e9c758bb4012a8ae"
+ },
+ "web/terms/诱多 _ 诱空.html": {
+  "d": "2026-12-29",
+  "h": "0564fc72646f9c48ac28e4aee61fe8723c12c543"
+ },
+ "web/terms/负债率（资产负债率）.html": {
+  "d": "2026-12-29",
+  "h": "bfdf52e0db657466114f3676ceb0f4620fe5ad8f"
+ },
+ "web/terms/负债（良性负债 vs 恶性负债）.html": {
+  "d": "2026-12-29",
+  "h": "c4c950d4d12e93ff2bb04721909ff50201517b92"
+ },
+ "web/terms/负利率.html": {
+  "d": "2026-12-29",
+  "h": "d2f8a6c580b6a3508a03745eb46b83a17968909f"
+ },
+ "web/terms/财务分析.html": {
+  "d": "2026-12-29",
+  "h": "a54f800b1299f515cf55410ba4b10d7ead9e2ded"
+ },
+ "web/terms/财务自由（4%法则）.html": {
+  "d": "2026-12-29",
+  "h": "62acace0efefae97b63e5f713df6f85f10dad302"
+ },
+ "web/terms/财务造假识别.html": {
+  "d": "2026-12-29",
+  "h": "b799b9b6e37b12ee2bb2e7ef895f731e0e7f0e2d"
+ },
+ "web/terms/财务风险.html": {
+  "d": "2026-12-29",
+  "h": "55950002a54da6bee0cb822781f4a7be0f90efec"
+ },
+ "web/terms/财富传承.html": {
+  "d": "2026-12-29",
+  "h": "316cb9566022e9892150aa4aec883e3d16751133"
+ },
+ "web/terms/财报（季报 _ 业绩报告）.html": {
+  "d": "2026-12-29",
+  "h": "4952cfcb161685e1ad8b8cac1f3774a84d4f4f06"
+ },
+ "web/terms/财政政策 vs 货币政策.html": {
+  "d": "2026-12-29",
+  "h": "90606cd584967fce4669d8c95a9fab40f5987137"
+ },
+ "web/terms/财政赤字 _ 赤字率（3%警戒线）.html": {
+  "d": "2026-12-29",
+  "h": "4d5a02279db353d0cfa6fb231ae5775561cd5570"
+ },
+ "web/terms/账单分期.html": {
+  "d": "2026-12-29",
+  "h": "e0c7f51103dcfa3862f46b6c785a0c1c4f54b8b5"
+ },
+ "web/terms/账单日 _ 还款日 _ 免息期.html": {
+  "d": "2026-12-29",
+  "h": "b6fd02916ccb55a0c4ec1615b0fd93b8bc8b2cf7"
+ },
+ "web/terms/账户贵金属.html": {
+  "d": "2026-12-29",
+  "h": "fa722f4bc0fa9184816f7680b5b0de6827ddf196"
+ },
+ "web/terms/货币.html": {
+  "d": "2026-12-29",
+  "h": "b08aac7b4ee9fcd77d8318fb3a19e2ca64f6fd94"
+ },
+ "web/terms/货币乘数.html": {
+  "d": "2026-12-29",
+  "h": "74994afc0ead1905087ffebfa9f11c76488aa4a1"
+ },
+ "web/terms/货币供应量（M0_ M1_ M2）.html": {
+  "d": "2026-12-29",
+  "h": "c3dfab24935ca93a2a97f50c249c1844aa3007a7"
+ },
+ "web/terms/货币基金（余额宝_零钱通）.html": {
+  "d": "2026-12-29",
+  "h": "cb63105925114aee308cc88dc15f26c227862157"
+ },
+ "web/terms/货币幻觉（名义 vs 实际）.html": {
+  "d": "2026-12-29",
+  "h": "6adeafe1b3ac4236c955e3dc064573ecdf6cc5ed"
+ },
+ "web/terms/货币政策工具.html": {
+  "d": "2026-12-29",
+  "h": "35ad2953c307aefc1c2b6c9be6874189a62cfe1c"
+ },
+ "web/terms/货币时间价值.html": {
+  "d": "2026-12-29",
+  "h": "d25139789d1bf62d4ba3d72cf148ef169a22e777"
+ },
+ "web/terms/货物贸易进出口.html": {
+  "d": "2026-12-29",
+  "h": "2a17828e7c93e27234d167df8ce63652f47eb947"
+ },
+ "web/terms/贪婪 vs 恐惧（市场两大驱动力）.html": {
+  "d": "2026-12-29",
+  "h": "9c83633d5e3b12477a8842f04c93859b4e443161"
+ },
+ "web/terms/购买力.html": {
+  "d": "2026-12-29",
+  "h": "7ea42a02b226e2195fdd9881f442b92236e5e454"
+ },
+ "web/terms/购房贷款贴息.html": {
+  "d": "2026-12-29",
+  "h": "14dc4ce60aa58111b79c6c9d6e0362a1f715036f"
+ },
+ "web/terms/贵州茅台（增收不增利）.html": {
+  "d": "2026-12-29",
+  "h": "73eda4409972aa559216247edd55d5c53aa4fe41"
+ },
+ "web/terms/贸易摩擦.html": {
+  "d": "2026-12-29",
+  "h": "0235208ffedceb7647a63ff4c4cb7d07334acd56"
+ },
+ "web/terms/贸易顺差.html": {
+  "d": "2026-12-29",
+  "h": "cccdbd951ee73cfbe0c77787a8624df693ac625d"
+ },
+ "web/terms/费前 _ 费后收益.html": {
+  "d": "2026-12-29",
+  "h": "53bbd2f8c57113ab664ae8302c1e4f29cc97e73d"
+ },
+ "web/terms/资产 _ 负债.html": {
+  "d": "2026-12-29",
+  "h": "5330d961c4eafb4c25cfd4b73fb3e76d95427d81"
+ },
+ "web/terms/资产泡沫.html": {
+  "d": "2026-12-29",
+  "h": "f710c2170eecd45e139fd99e8fbf5d84ae131574"
+ },
+ "web/terms/资产负债率（公司负债水平）.html": {
+  "d": "2026-12-29",
+  "h": "33384cfc2f9cadfa54f2374d0e458132a850358d"
+ },
+ "web/terms/资产负债表.html": {
+  "d": "2026-12-29",
+  "h": "afcc5b313e8026c6b8ccb090e9964c194bdd3d5f"
+ },
+ "web/terms/资产负债表衰退.html": {
+  "d": "2026-12-29",
+  "h": "43f9743194e48da7acbd07d788dfe91d2dcc6178"
+ },
+ "web/terms/资产配置（核心-卫星策略）.html": {
+  "d": "2026-12-29",
+  "h": "0ee24008899d1086169bf6df0dc3eb10e0c691eb"
+ },
+ "web/terms/资产（金融资产 _ 实物资产 _ 无形资产）.html": {
+  "d": "2026-12-29",
+  "h": "e7ecbf9a625ff9072023940ab0f5f31d8e5c8740"
+ },
+ "web/terms/资本充足率.html": {
+  "d": "2026-12-29",
+  "h": "bf735c84cdbd2bd9f8778e6c5424d950157c7e93"
+ },
+ "web/terms/资本利得税.html": {
+  "d": "2026-12-29",
+  "h": "1c3981bd4f0062d1cdf99d53440839b21f40c03e"
+ },
+ "web/terms/资本市场稳市机制.html": {
+  "d": "2026-12-29",
+  "h": "a305317fde8e981978c2a69f4e367545e845d6d2"
+ },
+ "web/terms/资本开支.html": {
+  "d": "2026-12-29",
+  "h": "f446833f014de4ecd08b0170f6872dbe50283f7e"
+ },
+ "web/terms/资金盘（传销式理财）.html": {
+  "d": "2026-12-29",
+  "h": "be8ad82c7f732772d829ad62d76a8a74f645456f"
+ },
+ "web/terms/赌徒谬误.html": {
+  "d": "2026-12-29",
+  "h": "4f4684393482708685f6605ff84ca5e182e096e0"
+ },
+ "web/terms/赎回规则（T+N）.html": {
+  "d": "2026-12-29",
+  "h": "45f3e4104530da9112bf3b1e0e686878b1428482"
+ },
+ "web/terms/赛道 _ 景气度.html": {
+  "d": "2026-12-29",
+  "h": "c3e850ae35ee453913b4182845e4897e0cb36029"
+ },
+ "web/terms/赠与税.html": {
+  "d": "2026-12-29",
+  "h": "7b239fb230eaaeb31781800585f3035c0dac9781"
+ },
+ "web/terms/超储率（超额准备金率，资金面温度计）.html": {
+  "d": "2026-12-29",
+  "h": "695cf0a682be8b7c3db1e3fbada8ea57f556bba4"
+ },
+ "web/terms/超节点.html": {
+  "d": "2026-12-29",
+  "h": "d54ff43dd562f605990dc40c132af75896640dac"
+ },
+ "web/terms/超跌反弹.html": {
+  "d": "2026-12-29",
+  "h": "5f25a380b073ac27c9679c5938ee78fc3cc0c9d7"
+ },
+ "web/terms/超长期特别国债.html": {
+  "d": "2026-12-29",
+  "h": "cc815679685e466d060b5b568c1c2f2876705cca"
+ },
+ "web/terms/超额准备金.html": {
+  "d": "2026-12-29",
+  "h": "8bfdea251c24e88994065621a4a10ff1f5df8995"
+ },
+ "web/terms/超额收益（跑赢基准的部分）.html": {
+  "d": "2026-12-29",
+  "h": "91e7e1114131f07ed27a0d38e24b400ea62b0589"
+ },
+ "web/terms/超额配售.html": {
+  "d": "2026-12-29",
+  "h": "fb82f82cd03379b587e01706c2173df0af53c62e"
+ },
+ "web/terms/趋势投资.html": {
+  "d": "2026-12-29",
+  "h": "df212b59e2e65e78816a4b65927362ae0db0db37"
+ },
+ "web/terms/趋势策略.html": {
+  "d": "2026-12-29",
+  "h": "b25bcd5e0ce6cd326f2c968d27c9ebb5224349a7"
+ },
+ "web/terms/趋势线 _ 颈线.html": {
+  "d": "2026-12-29",
+  "h": "7f018218b56c5d94e7043b2ebfccf25b54613761"
+ },
+ "web/terms/跟单软件 _ EA.html": {
+  "d": "2026-12-29",
+  "h": "8b36da874c9f749244e59fcb13644b731d6188bf"
+ },
+ "web/terms/跟踪误差.html": {
+  "d": "2026-12-29",
+  "h": "81cc4f22fc99a7f8b95e191c8f69d2962f7d0280"
+ },
+ "web/terms/跨境支付.html": {
+  "d": "2026-12-29",
+  "h": "92f6e2f0cb8df592d3637428d0f9796a1c4f2084"
+ },
+ "web/terms/跨境汇款.html": {
+  "d": "2026-12-29",
+  "h": "59dbb719d1b3571c033ee274a07a4c1b67f680bc"
+ },
+ "web/terms/跨境理财通.html": {
+  "d": "2026-12-29",
+  "h": "82036849c096e04a34b043003c6d7dea91fe2216"
+ },
+ "web/terms/跨年行情.html": {
+  "d": "2026-12-29",
+  "h": "e4bf57091c9cb4e14b43d1e99b7d888568769cb2"
+ },
+ "web/terms/跨链桥.html": {
+  "d": "2026-12-29",
+  "h": "a84a4f8e78be9fbab5fc02de24461bdf90b2a058"
+ },
+ "web/terms/路径依赖.html": {
+  "d": "2026-12-29",
+  "h": "bc1ae57690088b6719baed010b8fd393d665f851"
+ },
+ "web/terms/跳空缺口.html": {
+  "d": "2026-12-29",
+  "h": "1c3d4c527eab3a0ac4f79db5f4bff1ef617a29a8"
+ },
+ "web/terms/踏空（看着涨没买）.html": {
+  "d": "2026-12-29",
+  "h": "c7d9b66325c412fab2313fbe46e9d519efa25258"
+ },
+ "web/terms/车贷 _ 装修贷.html": {
+  "d": "2026-12-29",
+  "h": "41ed3f57bd221334e98f5d9392ad93199f986a1e"
+ },
+ "web/terms/车险（交强险 _ 商业险）.html": {
+  "d": "2026-12-29",
+  "h": "7159c34aeda57644336664701f94ae92c53ef0d0"
+ },
+ "web/terms/转债下修 _ 回售.html": {
+  "d": "2026-12-29",
+  "h": "0f37c6ab1d3b78103758f3bd620fb7b502533c42"
+ },
+ "web/terms/转债强赎.html": {
+  "d": "2026-12-29",
+  "h": "d321d800c7f7c4b9164b11b44122bbcb23f00eff"
+ },
+ "web/terms/转板.html": {
+  "d": "2026-12-29",
+  "h": "1b2a6abda6e7184595db6be3c464d958fa7a86a5"
+ },
+ "web/terms/转融通.html": {
+  "d": "2026-12-29",
+  "h": "c13cde4c3f2d759440449102e9b6da97ef668636"
+ },
+ "web/terms/轮动 _ 高低切.html": {
+  "d": "2026-12-29",
+  "h": "a0afa575be96b0c5c412751f96c434164529f7ca"
+ },
+ "web/terms/软着陆 _ 硬着陆.html": {
+  "d": "2026-12-29",
+  "h": "3884109452c7fa407a31b71ae708f9bf1406db4f"
+ },
+ "web/terms/轻仓 _ 重仓.html": {
+  "d": "2026-12-29",
+  "h": "50454681258ac71ecb3cb43557dc33c830a4dddf"
+ },
+ "web/terms/边际效用.html": {
+  "d": "2026-12-29",
+  "h": "9e0bf4d5684494be8384ff11d68ada991b888dc6"
+ },
+ "web/terms/达克效应.html": {
+  "d": "2026-12-29",
+  "h": "2c0b60651bb10ae7edee0b6ec0e484fc1e31ba9d"
+ },
+ "web/terms/过度自信（频繁交易）.html": {
+  "d": "2026-12-29",
+  "h": "daffab252500c9e7888024d91e6587c7092a5a23"
+ },
+ "web/terms/过拟合.html": {
+  "d": "2026-12-29",
+  "h": "f0e7a4abd7eb0fca2ac13b03b5b6659a3e747e01"
+ },
+ "web/terms/过热.html": {
+  "d": "2026-12-29",
+  "h": "0648970865a41a7cf48f93edc951f09d9201c3dc"
+ },
+ "web/terms/返还型 vs 消费型保险.html": {
+  "d": "2026-12-29",
+  "h": "fc05bd5890a5aaf640af3fdce42fa90a8f67f6e9"
+ },
+ "web/terms/远期合约.html": {
+  "d": "2026-12-29",
+  "h": "ce00532c02abf13fbc6f98c46bee3238a16a379d"
+ },
+ "web/terms/迷你基金（5000万成立门槛）.html": {
+  "d": "2026-12-29",
+  "h": "169e40d48c536232b8ecd66eaab1290241d4b687"
+ },
+ "web/terms/追涨杀跌.html": {
+  "d": "2026-12-29",
+  "h": "92ed7f1945306cb31bc64d9641968a9863e4616c"
+ },
+ "web/terms/退休收入测算.html": {
+  "d": "2026-12-29",
+  "h": "880eba89a3d6f6d48b6db57686c5139a70d886ea"
+ },
+ "web/terms/退市.html": {
+  "d": "2026-12-29",
+  "h": "876167a8b72ded6e2925934bfeca95b5b0acb66b"
+ },
+ "web/terms/退市整理期.html": {
+  "d": "2026-12-29",
+  "h": "cc749955d5195f9a75a58ff46cfa6ff8302a4c44"
+ },
+ "web/terms/退税 _ 补税.html": {
+  "d": "2026-12-29",
+  "h": "83dc0754e688166e005acc207e7048027b385ab3"
+ },
+ "web/terms/退货运费险.html": {
+  "d": "2026-12-29",
+  "h": "bfb4580e2516cd9889814dae043f8c7ecbb8bc0b"
+ },
+ "web/terms/适度宽松货币政策.html": {
+  "d": "2026-12-29",
+  "h": "34c7f15066981fdd54329f6e23dcbf25336b3f07"
+ },
+ "web/terms/逃顶.html": {
+  "d": "2026-12-29",
+  "h": "9a16aa30dd875569afa22841552828737e08cf5c"
+ },
+ "web/terms/逆向思维（别人恐惧我贪婪）.html": {
+  "d": "2026-12-29",
+  "h": "f5848905a46e1f25699aade90c84592e9164a731"
+ },
+ "web/terms/逆向选择.html": {
+  "d": "2026-12-29",
+  "h": "9a0307632d9e61d362f6c6ac3df99d9048b874de"
+ },
+ "web/terms/选股.html": {
+  "d": "2026-12-29",
+  "h": "c7f9e5c6b3302d1925bdeb02bf588257fb48dd68"
+ },
+ "web/terms/通胀与养老.html": {
+  "d": "2026-12-29",
+  "h": "540cd76d6c23a864d5fc0da5457021a32c3d298d"
+ },
+ "web/terms/通胀交易 _ 复苏交易.html": {
+  "d": "2026-12-29",
+  "h": "334867115b9ac2c2dd42bbe9d1e87e7fef29c024"
+ },
+ "web/terms/通胀目标制.html": {
+  "d": "2026-12-29",
+  "h": "7ec414226f9c26e873ced9fc19aabfb4ff8a88de"
+ },
+ "web/terms/通胀预期.html": {
+  "d": "2026-12-29",
+  "h": "a9ebc83e2046d6034836b062058f3b2c643cccea"
+ },
+ "web/terms/通胀风险.html": {
+  "d": "2026-12-29",
+  "h": "d5252bb0c049a111121624442794882906fa7f4c"
+ },
+ "web/terms/通货紧缩.html": {
+  "d": "2026-12-29",
+  "h": "1b1e4446e1053fd8f7ab86c6037266979e329e55"
+ },
+ "web/terms/通货膨胀（CPI）.html": {
+  "d": "2026-12-29",
+  "h": "bb18e6624296e8b911554abe871debc55ba9abac"
+ },
+ "web/terms/逾期 _ 连三累六.html": {
+  "d": "2026-12-29",
+  "h": "339458be69717b5bba49ad2114e8ec6de475dd91"
+ },
+ "web/terms/逾期罚息.html": {
+  "d": "2026-12-29",
+  "h": "01b0d76548d30e1cbfa1a9e961e0c679f733c005"
+ },
+ "web/terms/道德风险.html": {
+  "d": "2026-12-29",
+  "h": "7ffdd3b641b0308b2eaeb4ce294e50d35c312968"
+ },
+ "web/terms/遗产税（国内暂无，富人会考虑）.html": {
+  "d": "2026-12-29",
+  "h": "2b8b42d1e703f6bf93202199a57d2667b215be73"
+ },
+ "web/terms/遗嘱 _ 遗赠.html": {
+  "d": "2026-12-29",
+  "h": "42def1790c01cae788f39078c4a327cae01897b0"
+ },
+ "web/terms/配售（新股配售）.html": {
+  "d": "2026-12-29",
+  "h": "7bf1746be6f64fdc47a76b4f83df37f591e7afff"
+ },
+ "web/terms/配股.html": {
+  "d": "2026-12-29",
+  "h": "6fbcf9ecd691365cd1a6db5480f694b93aa94ebc"
+ },
+ "web/terms/重疾险.html": {
+  "d": "2026-12-29",
+  "h": "549a5cb617de5a6a72602c8d1cc27337ef3b9ef6"
+ },
+ "web/terms/重疾险保额（30万_50万）.html": {
+  "d": "2026-12-29",
+  "h": "98816cb9b3defb349695a9bcc4064fba749e0bac"
+ },
+ "web/terms/量化交易.html": {
+  "d": "2026-12-29",
+  "h": "ecfebfe2a8e0ae5cc74327ded3a082056ab03189"
+ },
+ "web/terms/量化基金.html": {
+  "d": "2026-12-29",
+  "h": "545adf283d37be7a5387e5075b8f9453d4bdab15"
+ },
+ "web/terms/量化宽松（QE _ 放水）.html": {
+  "d": "2026-12-29",
+  "h": "9cf0ddf59692696a92fb25f81fa7a991b3651a7f"
+ },
+ "web/terms/量比.html": {
+  "d": "2026-12-29",
+  "h": "9cdbd582d25bfdcf9ccbae87d7c6cccad7338fce"
+ },
+ "web/terms/金字塔加仓 _ 倒金字塔加仓.html": {
+  "d": "2026-12-29",
+  "h": "88c4c9e8c3204024f6cdf2ebe70791e17eb5dd7c"
+ },
+ "web/terms/金字塔策略.html": {
+  "d": "2026-12-29",
+  "h": "2994694efab571195b9ae75ccfda9ce97e6c70a3"
+ },
+ "web/terms/金本位 _ 布雷顿森林体系.html": {
+  "d": "2026-12-29",
+  "h": "444720cbb79c1e6bca6f3069269774ec7a61a824"
+ },
+ "web/terms/金融债 _ 政策性金融债.html": {
+  "d": "2026-12-29",
+  "h": "790a6aadb3c978baefafa8a0cd0adc400edefa6e"
+ },
+ "web/terms/金融街论坛年会.html": {
+  "d": "2026-12-29",
+  "h": "984b4943926d5147db9b75ccbee8486bf839240b"
+ },
+ "web/terms/金饰消费.html": {
+  "d": "2026-12-29",
+  "h": "92d79bca040b006c9d537321740863f843edd9e2"
+ },
+ "web/terms/钱包助记词诈骗.html": {
+  "d": "2026-12-29",
+  "h": "23b9ff1da2105507f6fd71c889359026ad7669e2"
+ },
+ "web/terms/钱包（冷_热）.html": {
+  "d": "2026-12-29",
+  "h": "de379ab562caacaaae27608d7e94d8e66a887615"
+ },
+ "web/terms/钱荒 _ 流动性紧张.html": {
+  "d": "2026-12-29",
+  "h": "fec61df3dcabd56787a68886b6511857933ca864"
+ },
+ "web/terms/铜价（铜博士）.html": {
+  "d": "2026-12-29",
+  "h": "c7e08318ec0407a29382768479bcfcfdee1ee489"
+ },
+ "web/terms/银联 _ 网联.html": {
+  "d": "2026-12-29",
+  "h": "ee82fadd85c4db0dca29afd2963ae167ba0a2926"
+ },
+ "web/terms/银行中期分红.html": {
+  "d": "2026-12-29",
+  "h": "1ec2894b201dfd5c2c5db0e0b7b9462ebe83d6a9"
+ },
+ "web/terms/银行净息差.html": {
+  "d": "2026-12-29",
+  "h": "8fa5ec147639905214f0b9c4c465506e39d3a185"
+ },
+ "web/terms/银行理财（净值型 _ 预期收益型）.html": {
+  "d": "2026-12-29",
+  "h": "091dc4494c74dbbd7fd8db51ede3b17fbc8dcd7c"
+ },
+ "web/terms/银行股.html": {
+  "d": "2026-12-29",
+  "h": "0d48be9e83b203baddbc89d9da3808ef7a53fc82"
+ },
+ "web/terms/银证转账.html": {
+  "d": "2026-12-29",
+  "h": "966cab148e1e095e3f62feeca2388cf6ec0f4f89"
+ },
+ "web/terms/铸币税.html": {
+  "d": "2026-12-29",
+  "h": "9eb93f8d0eb0a9527d7548c8fedce0381bb8a231"
+ },
+ "web/terms/链上数据.html": {
+  "d": "2026-12-29",
+  "h": "371fc763ca1d431966931389b898f776a25f024d"
+ },
+ "web/terms/销售误导.html": {
+  "d": "2026-12-29",
+  "h": "4510797b0a773768d57d45c11e7cf1f63cac0c06"
+ },
+ "web/terms/锚定效应（被成本价“焊死”）.html": {
+  "d": "2026-12-29",
+  "h": "8a80583c579131fce77e6613361684311ca0362b"
+ },
+ "web/terms/长周期 _ 短周期（康波 vs 基钦）.html": {
+  "d": "2026-12-29",
+  "h": "658855814a328e93d7c5250099c9a8a4e820e38a"
+ },
+ "web/terms/长寿风险.html": {
+  "d": "2026-12-29",
+  "h": "24386f7c8213c03077eb61795007f682a97933f0"
+ },
+ "web/terms/长时储能.html": {
+  "d": "2026-12-29",
+  "h": "7806dc00227b593e8df6f27d478bbd0a15a8db98"
+ },
+ "web/terms/长期主义（用时间换复利）.html": {
+  "d": "2026-12-29",
+  "h": "9900791698047562b4f646cfd9b7dbfdcee11729"
+ },
+ "web/terms/长期国债收益率.html": {
+  "d": "2026-12-29",
+  "h": "e0cf550b1b5656cf7c30e2e3b220a4dfb04c6816"
+ },
+ "web/terms/长期护理险.html": {
+  "d": "2026-12-29",
+  "h": "87b9681c75328838b89222a70baa642b60c0325a"
+ },
+ "web/terms/长租公寓 _ 租金贷.html": {
+  "d": "2026-12-29",
+  "h": "92decbb12f9f7bf5cf54a568e3b5055dc4cef429"
+ },
+ "web/terms/门诊统筹 _ 住院报销.html": {
+  "d": "2026-12-29",
+  "h": "f708a53c6a4b1c850e485569660e863a0ca497f2"
+ },
+ "web/terms/阴跌 _ 急跌.html": {
+  "d": "2026-12-29",
+  "h": "6f17275cdc307f4d2a8b8480605ce9750b11f3db"
+ },
+ "web/terms/阴阳合同.html": {
+  "d": "2026-12-29",
+  "h": "5702b3f2404a5e511d84bc4647b7064582e0b177"
+ },
+ "web/terms/阿尔法（α） vs 贝塔（β）.html": {
+  "d": "2026-12-29",
+  "h": "6bdb5adc1134e40ebe5d72a4e01c78e1b96b8cf1"
+ },
+ "web/terms/陆股通.html": {
+  "d": "2026-12-29",
+  "h": "34bd70cf3c8f157b5aa797ffd4ddc1694b996027"
+ },
+ "web/terms/降准（存款准备金率下调）.html": {
+  "d": "2026-12-29",
+  "h": "bc610cd8dfae4d87d5e91b3ee2dc7b9fe9b9792a"
+ },
+ "web/terms/降息 _ 加息.html": {
+  "d": "2026-12-29",
+  "h": "fdb342b6d014b1478d52dae08c604dab30fb2285"
+ },
+ "web/terms/限售股.html": {
+  "d": "2026-12-29",
+  "h": "49f4ca340529bb1c78ae20d1dca3d51c0f4dc101"
+ },
+ "web/terms/限购 _ 限贷 _ 限售.html": {
+  "d": "2026-12-29",
+  "h": "c407c164aa4e9dc28952d3e657e168f1a47fd95a"
+ },
+ "web/terms/除权 _ 除息.html": {
+  "d": "2026-12-29",
+  "h": "74f8bea6065ad84120f13dacfbece3622366b978"
+ },
+ "web/terms/险资 _ 社保入市.html": {
+  "d": "2026-12-29",
+  "h": "2bfbc2bf9ca8872f4e88b5f5f7fdf0b7b8be9aa4"
+ },
+ "web/terms/隔夜委托.html": {
+  "d": "2026-12-29",
+  "h": "8361ebf1a19cf43041d2f35dee610192671f322f"
+ },
+ "web/terms/隔夜逆回购.html": {
+  "d": "2026-12-29",
+  "h": "33e9ef5e71b8f6c145fa332ffb8896ccdfc81aca"
+ },
+ "web/terms/集中度风险.html": {
+  "d": "2026-12-29",
+  "h": "3ab0337903e0a63c046ca206e0706bee9f5f3e34"
+ },
+ "web/terms/集合竞价 vs 连续竞价（开盘价_收盘价怎么来的）.html": {
+  "d": "2026-12-29",
+  "h": "8544b532a4d1b96ed774362aa6e85d685c478895"
+ },
+ "web/terms/集成电路（半导体）.html": {
+  "d": "2026-12-29",
+  "h": "c2087298f3b8a9a2785ff9e72fbcf62ccd0f41b2"
+ },
+ "web/terms/雇主责任险.html": {
+  "d": "2026-12-29",
+  "h": "df7669dc7e9b504c2763524d56f3d173438f43cb"
+ },
+ "web/terms/雪球产品.html": {
+  "d": "2026-12-29",
+  "h": "01b1449739d0de821a0db8cb0ffa9985d6da0502"
+ },
+ "web/terms/零利率.html": {
+  "d": "2026-12-29",
+  "h": "552c5875165776c310cc7150bf32b77300e4fc55"
+ },
+ "web/terms/零钱通 _ 余额宝（货币基金包装）.html": {
+  "d": "2026-12-29",
+  "h": "d53116c0fc050cb8a0f80fed16afa89f9961ed34"
+ },
+ "web/terms/需求侧管理.html": {
+  "d": "2026-12-29",
+  "h": "82069880b2e19e061e21c89be1b5dc13b3f81394"
+ },
+ "web/terms/震仓.html": {
+  "d": "2026-12-29",
+  "h": "816601d3b1a399eeda4f26c19ced9abd7c54ded9"
+ },
+ "web/terms/霍尔木兹海峡.html": {
+  "d": "2026-12-29",
+  "h": "62065917828f9e3bde3ab44355170c41c469009e"
+ },
+ "web/terms/非农就业.html": {
+  "d": "2026-12-29",
+  "h": "3c2b2f0317ed437714e755abeb03f7047298532b"
+ },
+ "web/terms/非法集资（高息揽储）.html": {
+  "d": "2026-12-29",
+  "h": "4ff413e6d5273e630c34d932988fc977965e2243"
+ },
+ "web/terms/面值退市.html": {
+  "d": "2026-12-29",
+  "h": "0ee85ea1c998f2e5f8099268cc444202594bc377"
+ },
+ "web/terms/面子消费（社交货币）.html": {
+  "d": "2026-12-29",
+  "h": "b9f542f53de9cf319bc504115d1e2491e1399b97"
+ },
+ "web/terms/韭菜（反复被收割的散户）.html": {
+  "d": "2026-12-29",
+  "h": "90de592bcf4ff04d15b9af2a6b4a6b027169039f"
+ },
+ "web/terms/项目制融资.html": {
+  "d": "2026-12-29",
+  "h": "df60c6d10bc4bc312d6e335a8ac42f1ae0821de4"
+ },
+ "web/terms/顺周期 _ 逆周期.html": {
+  "d": "2026-12-29",
+  "h": "3faba97bd03fbcf35978362c4532cf04976a151a"
+ },
+ "web/terms/预收款 _ 合同负债（未来收入的蓄水池）.html": {
+  "d": "2026-12-29",
+  "h": "f03bb20aca4d66f24eb78a7c8c4ab497f1534ab6"
+ },
+ "web/terms/领先指标 _ 同步指标 _ 滞后指标.html": {
+  "d": "2026-12-29",
+  "h": "20b37f4f9d13b031a56ec5672320552311f51c8a"
+ },
+ "web/terms/题材股 _ 概念股.html": {
+  "d": "2026-12-29",
+  "h": "8d615327d0ca6fe386921f3c77a2cff0393cf642"
+ },
+ "web/terms/风格切换.html": {
+  "d": "2026-12-29",
+  "h": "495b90d16b68b85f6d63e990acec3d2d88349207"
+ },
+ "web/terms/风格漂移.html": {
+  "d": "2026-12-29",
+  "h": "092b8c75c32378d43410ba9db0a1fdba58dd7731"
+ },
+ "web/terms/风险平价.html": {
+  "d": "2026-12-29",
+  "h": "918e924adddd6226e91cf74c93ad2cb16d095e84"
+ },
+ "web/terms/风险等级（R1-R5）.html": {
+  "d": "2026-12-29",
+  "h": "8c0162262d8a8d26e0ff445d4cc57b947acfa7ea"
+ },
+ "web/terms/风险预算.html": {
+  "d": "2026-12-29",
+  "h": "57dd2547155c7fe1500b8fe4090c01a29ba0adc9"
+ },
+ "web/terms/风险（系统性风险 vs 非系统性风险）.html": {
+  "d": "2026-12-29",
+  "h": "b3bb41996aea2ed034caba5859aff160279e0d31"
+ },
+ "web/terms/食品价格 _ 菜篮子.html": {
+  "d": "2026-12-29",
+  "h": "e2b5441acf659ad64f4e88a9b0e0f8c5dff634ce"
+ },
+ "web/terms/首付贷.html": {
+  "d": "2026-12-29",
+  "h": "16ebfe7e7ef9c03b13b027e328f200ca1e195ee7"
+ },
+ "web/terms/香港保险.html": {
+  "d": "2026-12-29",
+  "h": "7fc4e4b2520763bd619a56d3496cdf84796810a7"
+ },
+ "web/terms/骑乘策略.html": {
+  "d": "2026-12-29",
+  "h": "6472acf05ba9351736d98be063a2efb8f05e1034"
+ },
+ "web/terms/高利贷（年利率超过法定上限）.html": {
+  "d": "2026-12-29",
+  "h": "914fd7f1e16c9af4e560061d934e5c559a736836"
+ },
+ "web/terms/高息揽储.html": {
+  "d": "2026-12-29",
+  "h": "95ba4c99e0b76286117a6814d2c27cc1c4ef4ad0"
+ },
+ "web/terms/高抛低吸.html": {
+  "d": "2026-12-29",
+  "h": "1f4a2daf84576f0c8ac3fa0a6495381d9dec07a0"
+ },
+ "web/terms/高股息策略.html": {
+  "d": "2026-12-29",
+  "h": "a26d3ec7f56e9e70d2ddd23821c1a61d04ade22d"
+ },
+ "web/terms/高送转.html": {
+  "d": "2026-12-29",
+  "h": "1c236174c826f1b58d646487a31fdda0151b6e68"
+ },
+ "web/terms/鸵鸟效应.html": {
+  "d": "2026-12-29",
+  "h": "ed7094be5d6b2e343a0c6a3f6372bdc254ca1f31"
+ },
+ "web/terms/鹰派 _ 鸽派.html": {
+  "d": "2026-12-29",
+  "h": "9277c9a5aff96fa7a52d7de895fe2484b312e771"
+ },
+ "web/terms/黄金ETF.html": {
+  "d": "2026-12-29",
+  "h": "dba87acd39eba4355a73dd4033c57808d0172a7e"
+ },
+ "web/terms/黄金价格.html": {
+  "d": "2026-12-29",
+  "h": "3596260017009bcf74e4cdcc39d76c8694e50747"
+ },
+ "web/terms/黄金储备.html": {
+  "d": "2026-12-29",
+  "h": "6750917c2319335e021d8df11f28108be4660e19"
+ },
+ "web/terms/黄金分割 _ 斐波那契.html": {
+  "d": "2026-12-29",
+  "h": "90501d3d44985c4cae758359ad09d2dc8b5a01cd"
+ },
+ "web/terms/黄金期货.html": {
+  "d": "2026-12-29",
+  "h": "078cd757f47b480e94c04c827c73ab1f5f225743"
+ },
+ "web/terms/黄金（避险资产）.html": {
+  "d": "2026-12-29",
+  "h": "ee07a5fd3b617a1832bdf3173f5ca593063ba4b0"
+ },
+ "web/terms/黑名单.html": {
+  "d": "2026-12-29",
+  "h": "3936a1b52ff1950512bad4214c7351ded8a6bba8"
+ },
+ "web/terms/黑天鹅.html": {
+  "d": "2026-12-29",
+  "h": "f9974d174906a0acf85ade45cf9555881d0ccb15"
+ },
+ "web/terms/黑天鹅事件.html": {
+  "d": "2026-12-29",
+  "h": "b87dd099f65707013686f515da13257c9ee25458"
+ },
+ "web/terms/默认选项 _ 助推.html": {
+  "d": "2026-12-29",
+  "h": "d836a452b8b29bf9ba389fb41c9c77a4d66a8a8b"
+ },
+ "web/terms/龙头股.html": {
+  "d": "2026-12-29",
+  "h": "a40c4ad7547cbc0b9b33620e81e971215d3e8a01"
+ },
+ "web/terms/龙虎榜（游资与机构席位）.html": {
+  "d": "2026-12-29",
+  "h": "73429c164b4f963e3c379b8f55c78bbad99105b9"
+ }
+}
