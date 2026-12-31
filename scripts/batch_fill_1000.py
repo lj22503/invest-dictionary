@@ -301,13 +301,13 @@ def render_html(title, cards, related):
         tpl = tpl[:m.start(2)] + '\n\n  ' + middle + '\n\n' + tpl[m.start(3):]
 
     # related
-    related_html = ' · '.join(f'<a href="https://dictionary.mangofolio.com/terms/{urllib.parse.quote(r)}.html">{r}</a>' for r in related)
+    related_html = ' · '.join(f'<a href="{urllib.parse.quote(r)}">{r}</a>' for r in related)
     tpl = re.sub(r'<div class="related-links">.*?</div>',
                  f'<div class="related-links">{related_html}</div>', tpl, flags=re.DOTALL)
 
     # pager（新增的都先 disabled + next 是 related[0]）
     next_link = related[0] if related else ''
-    next_html = f'<a href="https://dictionary.mangofolio.com/terms/{urllib.parse.quote(next_link)}.html">{next_link} →</a>' if next_link else '<span class="pager-disabled">无 →</span>'
+    next_html = f'<a href="{urllib.parse.quote(next_link)}">{next_link} →</a>' if next_link else '<span class="pager-disabled">无 →</span>'
     tpl = re.sub(r'<nav class="term-pager">.*?</nav>',
                  f'<nav class="term-pager"><span class="pager-disabled">← 无</span>{next_html}</nav>',
                  tpl, flags=re.DOTALL)
