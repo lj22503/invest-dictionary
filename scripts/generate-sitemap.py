@@ -13,6 +13,7 @@ generate-sitemap.py —— 由 dictionary.json 同源生成 web/sitemap.xml
 """
 import os
 import json
+import re
 import sys
 import time
 from urllib.parse import quote
@@ -48,9 +49,50 @@ def block(url, freq, pri, lastmod=None):
             f'    <priority>{pri}</priority>\n  </url>\n')
 
 
+_PAGE_DATE_RES = (
+    re.compile(r'最后更新：(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"'),
+)
+
+
+def page_date(path):
+    """读页面自己写的「最后更新日」。
+
+    sitemap 的 lastmod 必须服从页面，不能另算一套日期——否则同一 URL 在页面里是
+    12-29、在 sitemap 里是今天，爬虫无从判断哪个可信。页面日期已由
+    stamp-freshness.py 的内容指纹台账驱动（内容真变才前进），是唯一真相源。
+    """
+    if not path or not path.endswith(".html"):
+        return None
+    try:
+        with open(path, encoding="utf-8", errors="replace") as f:
+            text = f.read()
+    except Exception:
+        return None
+    for rx in _PAGE_DATE_RES:
+        m = rx.search(text)
+        if m:
+            return m.group(1)
+    return None
+
+
 def mdate(*paths):
-    """取这组路径里最新的「真实变更日期」（主页面只有 HTML，词条页还会传 md）。"""
+    """取这组路径里最新的「真实变更日期」（主页面只有 HTML，词条页还会传 md）。
+
+    口径：先读页面自身的日期戳（与词条页 dateModified 天然一致）；页面没有
+    日期戳时才回退 stamp_date()（git 提交时间优先，回退 mtime）。
+    回退分支曾是全站 lastmod 漂移到「今天」的旧路：本机 PATH 无 git 时
+    git_mtimes() 静默失败，日期整体退回 mtime，而重建脚本每天重写页面，
+    mtime 天天是当天 —— 于是 1227 条 URL 全被标成今天更新。
+    """
     best = None
+    for p in paths:
+        if p and os.path.exists(p):
+            d = page_date(p)
+            if d and (best is None or d > best):
+                best = d
+    if best:
+        return best
     for p in paths:
         if p and os.path.exists(p):
             d = stamp_date(p)
@@ -73,6 +115,7 @@ def main():
             block(BASE + "/cheatsheet", "weekly", "0.9", mdate(os.path.join(WEB, "cheatsheet.html"))),
             block(BASE + "/guide", "monthly", "0.7", mdate(os.path.join(WEB, "guide.html"))),
             block(BASE + "/about", "yearly", "0.5", mdate(os.path.join(WEB, "about.html"))),
+            block(BASE + "/changelog", "monthly", "0.6", mdate(os.path.join(WEB, "changelog.html"))),
             block(BASE + "/privacy", "yearly", "0.2", mdate(os.path.join(WEB, "privacy.html"))),
             block(BASE + "/terms-of-service", "yearly", "0.2",
                   mdate(os.path.join(WEB, "terms-of-service.html")))]

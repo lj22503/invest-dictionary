@@ -51,6 +51,33 @@ def ymd(ts):
 _git_cache = None
 
 
+def _git_exe():
+    """定位 git 可执行文件。
+
+    踩过的坑：本机 PATH 里没有 git，subprocess(["git", ...]) 直接抛
+    FileNotFoundError，异常被静默吞掉后日期整体退回 mtime —— 而重建脚本
+    每天重写全部页面，mtime 天天是当天，于是全站日期被伪造成「今天」。
+    先按 PATH 找，再按盘符扫常见安装路径，最后才退回裸命令名。
+    注意：git 不一定在 C 盘（本机就在 D:\Program Files\Git），所以不能只写 C。
+    """
+    import shutil
+    found = shutil.which("git")
+    if found:
+        return found
+    rels = (r"Program Files\Git\cmd\git.exe",
+            r"Program Files (x86)\Git\cmd\git.exe",
+            r"Git\cmd\git.exe")
+    for drive in "CDEFGH":
+        for rel in rels:
+            cand = drive + ":\\" + rel
+            if os.path.exists(cand):
+                return cand
+    user_level = os.path.expanduser(r"~\AppData\Local\Programs\Git\cmd\git.exe")
+    if os.path.exists(user_level):
+        return user_level
+    return "git"
+
+
 def git_mtimes():
     """一次性取全库「每个文件最后一次被提交改动的时间」。
     git log 默认按时间倒序，因此每个路径只记第一次出现即可。
@@ -62,7 +89,7 @@ def git_mtimes():
     try:
         import subprocess
         out = subprocess.run(
-            ["git", "-C", ROOT, "log", "--pretty=format:T\t%ct", "--name-only"],
+            [_git_exe(), "-C", ROOT, "log", "--pretty=format:T\t%ct", "--name-only"],
             capture_output=True, text=True, encoding="utf-8", errors="replace",
             timeout=180)
         cur = None
@@ -71,8 +98,9 @@ def git_mtimes():
                 cur = int(line[2:].strip() or 0)
             elif line.strip() and cur and line not in _git_cache:
                 _git_cache[line.strip()] = cur
-    except Exception:
-        pass
+    except Exception as exc:
+        # 不再静默：日期口径一旦退回 mtime，就是「每天全站翻新」的来源，必须能被看见
+        print("[warn] git 读取失败，日期将回退 mtime：%s" % exc, file=sys.stderr)
     return _git_cache
 
 
