@@ -8,6 +8,12 @@
  * 公共属性（OPA 事实标准）：
  *   page_referrer  来源页面路径（同源）
  *   utm_source / utm_medium / utm_campaign / utm_term / utm_content
+ *
+ * 上报策略（2026-12-30 收敛 · P0-4）：
+ *   1. 爬虫/无头浏览器不采集、不发请求（navigator.webdriver + UA 特征）
+ *   2. 事件先进内存队列，2s 内合并为一次 POST /api/events（{events:[...]} 批量）
+ *   3. pagehide / visibilitychange=hidden 强制 flush（移动端 beforeunload 不触发）
+ *   4. 滚动深度只保留最大值，离场时合并上报一条，不再逐次上报
  */
 (function () {
   'use strict';
@@ -17,8 +23,30 @@
   var MAX_EVENTS = 1000;
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
 
+  /* === 上报节流参数 === */
+  var FLUSH_DELAY_MS = 2000;   /* 攒批窗口 */
+  var FLUSH_MAX_BATCH = 15;    /* 单批上限，远低于 sendBeacon 64KB 限制 */
+  var BOT_RE = /bot|crawler|spider|crawl|headless|phantom|slurp|bingpreview|facebookexternalhit|meta-webindexer|python-requests|python-urllib|curl\/|wget|go-http-client|node-fetch|axios|scrapy|puppeteer|playwright|googlebot|bingbot|baiduspider|yandex/i;
+
   var writeTimer = null;
   var pendingWrite = null;
+  var sendQueue = [];
+  var flushTimer = null;
+  var disabled = false;
+
+  /* === 爬虫识别 === */
+  function isBot() {
+    try {
+      if (navigator.webdriver) return true;
+      var ua = navigator.userAgent || '';
+      if (!ua) return true;
+      return BOT_RE.test(ua);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  /* === 事件存储 === */
 
   function loadEvents() {
     try {
@@ -38,6 +66,7 @@
     }
   }
 
+  /* 500ms 防抖写入 */
   function debouncedSave(events) {
     pendingWrite = events;
     if (writeTimer) return;
@@ -50,10 +79,79 @@
     }, DEBOUNCE_MS);
   }
 
-  function parseUrl(s) {
-    try { return new URL(s); } catch (e) { return null; }
+  /* === 批量上报（一个批次 = 一次请求） === */
+
+  function flushEvents() {
+    if (flushTimer) {
+      clearTimeout(flushTimer);
+      flushTimer = null;
+    }
+    if (!sendQueue.length) return;
+    var batch = sendQueue;
+    sendQueue = [];
+    var body;
+    try {
+      body = JSON.stringify({ events: batch });
+    } catch (e) {
+      return;
+    }
+    var sent = false;
+    try {
+      if (navigator.sendBeacon) {
+        sent = navigator.sendBeacon('/api/events', new Blob([body], { type: 'application/json' }));
+      }
+    } catch (e) {
+      sent = false;
+    }
+    if (sent) return;
+    try {
+      fetch('/api/events', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: body,
+        keepalive: true
+      }).catch(function () {});
+    } catch (e2) {
+      /* 上报失败静默 */
+    }
   }
 
+  function enqueue(entry) {
+    if (disabled || !entry) return;
+    sendQueue.push(entry);
+    if (sendQueue.length >= FLUSH_MAX_BATCH) {
+      flushEvents();
+      return;
+    }
+    if (!flushTimer) flushTimer = setTimeout(flushEvents, FLUSH_DELAY_MS);
+  }
+
+  function pushEvent(eventName, params) {
+    if (disabled) return;
+    var events = loadEvents();
+    var common = readCommon();
+    var merged = {};
+    var k;
+    for (k in common) merged[k] = common[k];
+    if (params) for (k in params) merged[k] = params[k];
+    events.push({
+      event: eventName,
+      params: merged,
+      timestamp: Date.now(),
+      page: location.pathname
+    });
+    debouncedSave(events);
+    /* 入队合并上报（kv.rpush 接收 e/p/t/d 简化结构） */
+    var entry = { e: eventName, p: location.pathname, t: Date.now() };
+    var d = {};
+    for (var key in merged) {
+      if (merged[key] !== undefined) d[key] = merged[key];
+    }
+    if (Object.keys(d).length) entry.d = d;
+    enqueue(entry);
+  }
+
+  /* OPA 标准：公共属性（page_referrer 同源 + utm_* 透传） */
   function readCommon() {
     var out = {};
     try {
@@ -78,37 +176,8 @@
     return out;
   }
 
-  function pushEvent(eventName, params) {
-    var events = loadEvents();
-    var common = readCommon();
-    var merged = {};
-    var k;
-    for (k in common) merged[k] = common[k];
-    if (params) for (k in params) merged[k] = params[k];
-    events.push({
-      event: eventName,
-      params: merged,
-      timestamp: Date.now(),
-      page: location.pathname
-    });
-    debouncedSave(events);
-    /* 上报到 Vercel KV（kv.rpush 接收 e/p/t/d 简化结构） */
-    try {
-      var entry = { e: eventName, p: location.pathname, t: Date.now() };
-      var d = {};
-      for (var key in merged) {
-        if (merged[key] !== undefined) d[key] = merged[key];
-      }
-      if (Object.keys(d).length) entry.d = d;
-      var body = JSON.stringify(entry);
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon('/api/events', new Blob([body], { type: 'application/json' }));
-      } else {
-        fetch('/api/events', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true });
-      }
-    } catch (e) {
-      /* 上报失败静默 */
-    }
+  function parseUrl(s) {
+    try { return new URL(s); } catch (e) { return null; }
   }
 
   /* === 公开 API === */
@@ -132,38 +201,42 @@
   /* === 声明式绑定 === */
 
   function bindDataTrack() {
-    var elements = document.querySelectorAll('[data-track]');
-    for (var i = 0; i < elements.length; i++) {
-      var el = elements[i];
+    var nodes = document.querySelectorAll('[data-track]');
+    for (var i = 0; i < nodes.length; i++) {
       (function (el) {
-        var eventName = el.getAttribute('data-track');
         el.addEventListener('click', function () {
-          var paramsStr = el.getAttribute('data-track-params');
-          var params = {};
-          if (paramsStr) {
-            try { params = JSON.parse(paramsStr); } catch (e) { /* ignore */ }
+          var eventName = el.getAttribute('data-track');
+          if (!eventName) return;
+          var params = null;
+          var raw = el.getAttribute('data-track-params');
+          if (raw) {
+            try { params = JSON.parse(raw); } catch (e) { params = null; }
           }
           pushEvent(eventName, params);
         });
-      })(el);
+      })(nodes[i]);
     }
   }
 
   /* === 页面追踪 === */
+
+  function isLandingPage() {
+    return location.pathname === '/' || location.pathname.endsWith('/index.html');
+  }
 
   function trackPageView() {
     pushEvent('page_view', {
       page_title: document.title,
       page_location: location.href
     });
-    if (location.pathname === '/' || location.pathname.endsWith('/index.html')) {
+    if (isLandingPage()) {
       pushEvent('landing_view', { scroll_depth: 0 });
     }
   }
 
-  /* 滚动深度追踪 */
+  /* 滚动深度：只记录最大值，不逐次上报 */
   var maxScrollDepth = 0;
-  var scrollTimer = null;
+  var scrollReported = false;
 
   function trackScroll() {
     var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
@@ -171,13 +244,32 @@
     if (docHeight <= 0) return;
     var depth = Math.round((scrollTop / docHeight) * 100);
     depth = Math.min(100, Math.max(0, depth));
-    if (depth > maxScrollDepth) {
-      maxScrollDepth = depth;
-      clearTimeout(scrollTimer);
-      scrollTimer = setTimeout(function () {
-        pushEvent('landing_view', { scroll_depth: maxScrollDepth });
-      }, 500);
+    if (depth > maxScrollDepth) maxScrollDepth = depth;
+  }
+
+  function reportScroll() {
+    if (scrollReported || maxScrollDepth <= 0) return;
+    scrollReported = true;
+    pushEvent('landing_view', { scroll_depth: maxScrollDepth });
+  }
+
+  /* === 离场收敛：补写 localStorage + 补报滚动深度 + 冲刷队列 === */
+
+  function onHide() {
+    try {
+      if (writeTimer) {
+        clearTimeout(writeTimer);
+        writeTimer = null;
+        if (pendingWrite) {
+          saveEvents(pendingWrite);
+          pendingWrite = null;
+        }
+      }
+      if (isLandingPage()) reportScroll();
+    } catch (e) {
+      /* ignore */
     }
+    flushEvents();
   }
 
   /* === 初始化 === */
@@ -186,19 +278,21 @@
     bindDataTrack();
     trackPageView();
 
-    if (location.pathname === '/' || location.pathname.endsWith('/index.html')) {
+    if (isLandingPage()) {
       window.addEventListener('scroll', trackScroll, { passive: true });
     }
 
-    window.addEventListener('beforeunload', function () {
-      if (writeTimer) {
-        clearTimeout(writeTimer);
-        if (pendingWrite) saveEvents(pendingWrite);
-      }
+    window.addEventListener('beforeunload', onHide);
+    window.addEventListener('pagehide', onHide);
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden') onHide();
     });
   }
 
-  if (document.readyState === 'loading') {
+  if (isBot()) {
+    /* 爬虫/无头浏览器：保留 API 空实现（页面会直接调用 window.track），但不采集、不发请求 */
+    disabled = true;
+  } else if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {
     init();

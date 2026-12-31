@@ -61,6 +61,27 @@ function normalize(body) {
   };
 }
 
+/**
+ * 批量归一：兼容三种形态
+ *   { events: [{e,p,t,d}, ...] }  ← tracker.js 2026-12-30 起批量发送
+ *   [ {e,p,t,d}, ... ]
+ *   { e, p, t, d }                ← 旧客户端单条，保持兼容
+ * 单批最多 50 条，超出的丢弃（防刷）。
+ */
+function normalizeBatch(body) {
+  if (!body || typeof body !== 'object') return [];
+  let list;
+  if (Array.isArray(body)) list = body;
+  else if (Array.isArray(body.events)) list = body.events;
+  else list = [body];
+  const out = [];
+  for (let i = 0; i < list.length && out.length < 50; i++) {
+    const rec = normalize(list[i]);
+    if (rec) out.push(rec);
+  }
+  return out;
+}
+
 function dayKey(ts) {
   return `evt:${SITE}:${new Date(ts).toISOString().slice(0, 10)}`;
 }
@@ -143,23 +164,39 @@ export default async function handler(req) {
     return json({ error: 'invalid json' }, 400);
   }
 
-  const entry = normalize(body);
-  if (!entry) return json({ error: 'bad_request' }, 400);
-
-  const record = { e: entry.e, p: entry.p, t: entry.t, ...(entry.d ? { d: entry.d } : {}) };
+  // 批量优先：一次请求写入多条，避免 tracker 每个事件都触发一次函数调用
+  const entries = normalizeBatch(body);
+  if (!entries.length) return json({ error: 'bad_request' }, 400);
 
   try {
-    const key = dayKey(entry.t);
-    await kv.rpush(key, JSON.stringify(record));
-    await kv.expire(key, 60 * 60 * 24 * 30);
+    // 按自然日分组（跨零点的一批事件分别落 key）
+    const groups = new Map();
+    for (const entry of entries) {
+      const key = dayKey(entry.t);
+      const record = { e: entry.e, p: entry.p, t: entry.t, ...(entry.d ? { d: entry.d } : {}) };
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(JSON.stringify(record));
+    }
+
+    let lastKey = null;
+    let accepted = 0;
+    for (const [key, records] of groups) {
+      await kv.rpush(key, ...records);
+      await kv.expire(key, 60 * 60 * 24 * 30);
+      lastKey = key;
+      accepted += records.length;
+    }
+
     // 返回当日累计条数：用于自检「数据真的进库了」，不含任何内容
     let n = null;
-    try {
-      n = await kv.llen(key);
-    } catch (e) {
-      n = null;
+    if (lastKey) {
+      try {
+        n = await kv.llen(lastKey);
+      } catch (e) {
+        n = null;
+      }
     }
-    return json({ ok: true, n });
+    return json({ ok: true, n, accepted });
   } catch (e) {
     return json({ ok: false, error: 'kv' }, 502);
   }
