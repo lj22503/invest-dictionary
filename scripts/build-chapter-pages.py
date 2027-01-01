@@ -264,7 +264,7 @@ def main():
 <link rel="manifest" href="/manifest.json">
 <style>
 {PAGE_CSS}</style>
-<script defer data-site="a7s_IKhubrquCXoLVqQaKfLIxlIIwzkalZhLpJLOIpzBRqtxQJJUuWyPEvXnmJbLrHER" data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>
+<script defer data-site="s_xo2g89h3" data-scroll-depth data-outbound-links data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>
 </head>
 <body class="chapter-page">
 {SITE_HEADER}
