@@ -1,0 +1,14 @@
+name = "dictionary-a7s-crawler"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+account_id = "1d599ec88799dbc6df7d1901e1ca5d88"
+workers_dev = true
+
+# Route binding: all requests to the site pass through this Worker,
+# which forwards them to the origin and reports automated clients to A7s.
+routes = [
+  { pattern = "dictionary.mangofolio.com/*", zone_name = "mangofolio.com" }
+]
+
+# A7S_SECRET_KEY is never written here.
+# Set it with: wrangler secret put A7S_SECRET_KEY

@@ -56,3 +56,7 @@ _archive/
 
 # seo 体检报告：随时可重跑，是运行产物，不进仓库
 seo-audit/
+
+# Cloudflare Worker local (never commit secrets or build cache)
+.dev.vars
+.wrangler/
